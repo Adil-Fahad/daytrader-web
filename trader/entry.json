@@ -1,70 +1,34 @@
 {
-  "symbol": "MOTHERSON",
+  "symbol": "KOTYARK",
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T16:18:45.037940+05:30",
+  "updated_ist": "2026-12-09T16:27:01.861059+05:30",
   "session_date": "2026-12-09",
   "opening_range": {
-    "high": 165.55,
-    "low": 163.99,
-    "midpoint": 164.77
+    "high": 39.0,
+    "low": 37.61,
+    "midpoint": 38.31
   },
   "triggered": true,
-  "triggered_at_ist": "2026-12-09 10:00 IST",
-  "trigger_price": 165.8,
-  "latest_price": 169.8,
+  "triggered_at_ist": "2026-12-09 15:25 IST",
+  "trigger_price": 39.75,
+  "latest_price": 39.75,
   "news": {
     "google_news_india": {
       "items": [
         {
-          "title": "Samvardhana Motherson International (NSEI:MOTHERSON) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHN5RkNaby1fVzAtZThWWlNzd3k1ODJRMnQ2ekl4ZnJ2RDFJcElNNmJWaEtKcDlsWmNnUGVVRTB0LWN4RUVRVnBIOHFBTl9mLS1PRTlMM19PbDRnYmpRXzk4U3Q3QTJLYk5SOWNtdV9nc2U3dXF3VWZzYkNsdGtaTG5wMmVXcDVSZlJhX0tDc2ZBSGxLazRrZ0xweE03ZHc0V1ViYVRnT1prcE0?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "Samvardhana Motherson cancels Nov 26 board meet, reopens trading window - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTBJTENNMmlrR2ZJdWdxcjl4cW9rYlRfR0RQNW00c3hWNTFWMzBHNEJfOEZmTm1rTkhpbjZpcEg5NlJEVmRqMmdnRzNwdWlnRHl4V25CM2kzVzFiWDVsRzVicHZhUlZJU3pmcC1KYndfUEpoYWZXalJMUmk0QkVjeG1tdEtfckEteFl0UVB6b1V5emRZMzVXRHdOLTZjWkdFWHhHUHF1ZW1kZWZoNDlVUy03WGx6dDhNaGVjdl9Sb1VGRENpN3c?oc=5",
-          "published": "Thu, 26 Nov 2026 07:52:13 GMT",
+          "title": "Kotyark Industries promoter reduces stake to 5.47% - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0JGT3VnU3RCR3c2a2VhVXFOS19rYTF3NHFpRGJHbTR2dUhsQ3NTRHNvMV9hMEp0b29QQ0FKMlJiWnZJRzBNR3ZfSmQ2LWJpdHl3SHJUQXprWkxsdEJLdGViNjE1U2pqYVVVcnE3TlNhYmJvWnNVZXJEdFhZb2QyQlFweUFPWmQtUnVIcUE4ZV9mY2FWMm1NTGlWM0ZycG9UbURnd0tPM2c4UmFmQllldG9UU3dSb0NzSEpVTlo1NjYzQnZQbGJXSg?oc=5",
+          "published": "Sun, 29 Nov 2026 08:15:16 GMT",
           "source": "scanx.trade"
         },
         {
-          "title": "Motherson NSE:MOTHERSON Analyst Meetings December 2026 - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG1BVEl1YTdpV3I5RFdHT2ZZNzdvX012blRIRGp1N0FGMG8yQ3l6di1MTE1ZcHpmaVJSQkxYbGgteUJYWFRwVWowa1FENzI0VVNwUGZ3UElwOTNDbVBaaS04QVFkLXNQeWZ0VVRiN05KVmEtVWlSblRBdFVnSWx1d2M5NWVNYVM3bFNJWWNnUFNKVWxxNzZXRG8yTXVUQ09YRmRiUkI4WlNNOHE4YXZrWHpxN1dpc1ZydDBrSzhJVFZhU09ucF9VN1ZGS3lZVTFQ?oc=5",
-          "published": "Tue, 08 Dec 2026 14:11:00 GMT",
-          "source": "Kalkine India"
-        },
-        {
-          "title": "J.P. Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026 - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWRmQXRtWGtJcjVxUnJtb3JhWHItaTMtanZUcll1emlBaUFzZU1Eay11ZV9neGRlVnRKMXlMNDVnTDkwMDdjeHVMcUJhRldlUnVzZy11Q2ZYT05Mb3ZZWGRYSDFKT0dtM0t4Z2IweGpmZDZKR2pOSjRHSW5KRE1JQXpWX1VBRlpWTDgtdllpNFprV3RjTUYwWkZFSGo4cEJ3dDlaeUNYU0s4dm9DYUNhWV9qdGRfTUFqUkpDaA?oc=5",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "source": "Reuters"
-        },
-        {
-          "title": "Samvardhana Motherson Share Price News and Fundamental View - Univest",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2RDWXhLVHpaTnYxWjh2WDFLNjkta3ZyMmZJZzhENi1KZXRZNTFzd0pGLTBjS0x3cnFNNGxMOHYxVE1yUGY2Y280enFLT1M5bXd6d1M0aWFRRHJocmxtckFwR3NpQkZEd0lnY21mVUNaaFhheWtQZjdvWi0xTlc4UEdfQkJUQjYzcEhrUTN6b2Nsc3hGbkJtb3RWZ2Y?oc=5",
-          "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "source": "Univest"
-        },
-        {
-          "title": "Airtel, Laurus among 6 large, mid & small-cap stock ideas by Motilal Oswal - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTVqMG1uOXBQajRRTkg2Zm40MWVoMUFQUXFuYXM0ZkYyc0ZwN0xqeTVYYTBFOHFDM1lId0tMRUtxYWFUNzBOOHgzTm1MUTZRaWlnLU1SdDlac2RsVUpwbXBraFU5YTR0MWd6X0JWR1pHUFdTTWpHZElzRDRXMHUxeHNOa3VYcm5FOWpxc19pMG9ocWs1VmR6M1cxaExNQWd6RFVfOGhMUWZyVzJRZmhpODU2M0RhTWl1SlB1V01ZMHJURVZGbnVhX1ZfYzRubE13OS1LV2dyYXFGQTFrVFZ4N0psLVByM3g1Q3hTNHdB0gHzAUFVX3lxTE1RNmdSZ19vTlNOdi1BeXdFSi1yaWFmc1EtQVlLbVowdFBnNHhCZFZnS29lM21HaDlPbWZUM0cwVUJmQWV2TF9uVlRKQXZBSlFKSlRFODlfTzdOYnp1RUNwdHk1YjVKS2RKOWtVT2lhdVJERFRTa3V4ZE0wOXo2aGh3VkJ5LTlZYXRDbUJnaE9mYW5jclZoTlFsM0Q0cW84NHdkWFVOOGJ2cjlMdVJqRFZFUXFYU19xcWVtam52cmhXM21MXzVtNGFTWWxsbjc0ZDF6SnFEbXBpMl9pTnVIeHREc25CZ3ZUUkhTR1o4Y1RHU2Zucw?oc=5",
-          "published": "Fri, 27 Nov 2026 02:14:10 GMT",
-          "source": "Business Standard"
-        },
-        {
-          "title": "AUTOMOTIVE STAMP Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWXNOR05vUTgtemNlcXEzX0JaUndGakRwMXAyaWxKTVVwcGU5ZXZ3VHIyOUZCeE1zVW5EamVxeXgycVNtbXpvS0M3ekxVa2Q0Q1UxZ1pJdnhqSUZIWUdWVjZrUE5udzAyWlZoaUtRWThvaURUdlJhYVdqbkhwdDZENWMybTFyLWtZcXZKRzk4WjdqSFpQSGJ3ME92THFkd09ZVmNsemJ2bWN1eGdFNXJvN1BIcDlJaWQxRTcxNEFqQllnUUItT3BCM1hDME1BN2lFTnY5am1JSlVRQkZuVW8tS0lRV2c3cEh4b2pwMTVTcmIxRHNEcVpCeEVHWEYwSjRFMFJzRUpjMXhaSVZGMnJMVzc1STlSQnFWM095ZjctaEs4b3JwM2ZWWE4wemIyS201dXNERW85bDNZXzBJb1BMX2JCVXk0ZmFBQWlsZDVZX3kxdw?oc=5",
-          "published": "Fri, 04 Dec 2026 16:18:41 GMT",
-          "source": "Equitymaster"
-        },
-        {
-          "title": "Wheels India Share Price - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SUh6MEtjQzh6cnhIbWxFZGE2VEFZT2xaTWhSLUljSWNNN05sQmxmTWotOFItV1pBWUY2SUh1UE1vbjRJZFBlTE51eW4xVE1hajE4Z2E0Y21ieE1KV0RTWEw3MWMzZw?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "source": "Upstox"
+          "title": "Kotyark Industries IPO Date, Price Band, Issue Size - IPO Watch",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04WDhrRE1XOElNZWdCMU5YN1lid0tHb3FFb1RlaW5jaXlqY3BNMFlGb19KQm85aEh1XzRTWVFNTGF6bjZRTGp1bmlDYnQ4WGhmYlBaR2N2LUJoZFBOUEdHaQ?oc=5",
+          "published": "Wed, 09 Dec 2026 04:59:10 GMT",
+          "source": "IPO Watch"
         }
       ]
     }
   },
-  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AKOTYARK"
 }
