@@ -1,2 +1,5 @@
-=== Action: plan-and-size (2026-12-09 15:53:11 IST) ===
-[2026-12-09 15:53:12 IST] Plan saved for OLAELEC: PASS; 904 CNC shares, capital ₹30,600.40
+=== Action: daily (2026-12-09 15:54:59 IST) ===
+[2026-12-09 15:54:59 IST] Scanning 92 NSE cash equities on 3-month daily bars
+[2026-12-09 15:54:59 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
+[2026-12-09 15:55:01 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
+[2026-12-09 15:55:01 IST] Daily scan complete: 9 setups; watchlist sorted by turnover (₹ Cr)
