@@ -3,29 +3,46 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0f172a" />
-  <title>NSE Cash-Equity Mobile Hub</title>
+  <title>NSE Cash-Equity Hub (₹)</title>
   <style>
-    :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --green:#22c55e; --red:#ef4444; --blue:#3b82f6; --amber:#f59e0b; }
+    :root {
+      --bg: #0f172a; --card: #1e293b; --panel: #0b1120; --border: #334155;
+      --text: #f8fafc; --muted: #94a3b8; --green: #22c55e; --red: #ef4444;
+      --blue: #3b82f6; --amber: #f59e0b;
+    }
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); padding: 14px; max-width: 1050px; margin-inline: auto; }
-    h1 { font-size: 1.2rem; margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 12px; }
-    .card { min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    h1 { font-size: 1.2rem; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(315px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
     .card h2 { font-size: 0.9rem; margin: 0 0 10px; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
     .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
-    input, select { min-width: 0; background: #0f172a; border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; }
+    input, select { background: var(--panel); border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; }
     button { background: var(--blue); color: white; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
     button.green { background: var(--green); color: #052e16; }
     button.amber { background: var(--amber); color: #451a03; }
-    pre { background: #020617; border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 260px; white-space: pre-wrap; overflow-wrap: anywhere; color: #cbd5e1; margin: 6px 0 0; }
-    .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: #0f172a; border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; text-decoration: none; color: var(--text); }
+    .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: var(--panel); border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; cursor: pointer; }
     .pill:hover { border-color: var(--blue); color: var(--blue); }
-    .status { font-size: 0.82rem; color: var(--amber); margin-bottom: 8px; }
+    .status { font-size: 0.82rem; color: var(--amber); margin-bottom: 10px; }
     a.tv { color: var(--green); font-size: 0.85rem; text-decoration: none; font-weight: 600; }
-    .hint { font-size: 0.78rem; color: var(--muted); }
-    .gate { font-weight: 800; }
-    @media (max-width: 480px) { body { padding: 10px; } .card { padding: 11px; } h1 { font-size: 1.05rem; } }
+
+    /* Clean Visual Output Boxes */
+    .visual-box { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-top: 6px; }
+    .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; }
+    .badge-pass { background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid #22c55e; }
+    .badge-warn { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid #f59e0b; }
+    .badge-block { background: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid #ef4444; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 8px 0; }
+    .metric { background: var(--card); padding: 7px 8px; border-radius: 6px; border: 1px solid var(--border); }
+    .metric span { display: block; font-size: 0.7rem; color: var(--muted); }
+    .metric strong { font-size: 0.9rem; color: var(--text); }
+    .news-list { list-style: none; padding: 0; margin: 8px 0 0; max-height: 210px; overflow-y: auto; }
+    .news-list li { padding: 7px 0; border-bottom: 1px solid #1e293b; font-size: 0.82rem; line-height: 1.35; }
+    .news-list li:last-child { border-bottom: none; }
+    .news-list a { color: #e2e8f0; text-decoration: none; }
+    .news-list a:hover { color: var(--blue); text-decoration: underline; }
+    .news-meta { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+    pre { background: var(--panel); border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 220px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
   </style>
 </head>
 <body>
@@ -33,60 +50,70 @@
     <span>NSE Cash-Equity Hub (₹)</span>
     <button onclick="loadState()">Reload</button>
   </h1>
-  <div id="status_bar" class="status">Ready · NSE session 09:15–15:30 IST.</div>
+  <div id="status_bar" class="status">Ready (NSE IST 09:15–15:30).</div>
 
   <div class="grid">
-    <section class="card">
+    <!-- 1. MOBILE TRIGGER -->
+    <div class="card">
       <h2>1. Mobile GitHub Trigger</h2>
       <div class="row">
-        <input id="gh_pat" type="password" autocomplete="off" placeholder="GitHub PAT (workflow access)" aria-label="GitHub Personal Access Token" style="flex:1" />
-        <button class="green" onclick="savePat()">Save on phone</button>
+        <input id="gh_pat" type="password" placeholder="GitHub PAT (Actions: Read & Write)" style="flex:1" />
+        <button class="green" onclick="savePat()">Save</button>
       </div>
-      <div class="hint">The token is stored only in this browser's localStorage. Configure TRADER_BUDGET_INR and TRADER_MAX_LOSS_INR as repository Actions secrets.</div>
-    </section>
+      <div style="font-size:0.78rem; color:var(--muted);">
+        Stored on this phone only. Set <code>TRADER_BUDGET_INR</code> & <code>TRADER_MAX_LOSS_INR</code> in GitHub Repo Secrets.
+      </div>
+    </div>
 
-    <section class="card">
+    <!-- 2. SCANNER -->
+    <div class="card">
       <h2>2. Nifty 500 Scanner</h2>
       <div class="row">
         <button onclick="dispatchAction('universe')">Universe</button>
         <button onclick="dispatchAction('daily')">Daily scan</button>
-        <input id="orb_time" type="text" inputmode="numeric" value="09:45" aria-label="ORB cutoff in IST" style="width:78px" />
+        <input id="orb_time" type="text" value="09:45" style="width:72px" />
         <button class="amber" onclick="dispatchAction('orb')">ORB</button>
       </div>
-      <div id="watchlist_pills" aria-live="polite"></div>
-    </section>
+      <div id="watchlist_pills" style="max-height:115px; overflow-y:auto;"></div>
+    </div>
 
-    <section class="card">
+    <!-- 3. CLEAN RESEARCH & ENTRY CARD (NO RAW JSON) -->
+    <div class="card">
       <h2>3. NSE Filings & Entry</h2>
       <div class="row">
-        <input id="ticker" type="text" placeholder="RELIANCE" aria-label="NSE ticker" maxlength="30" style="width:125px; text-transform:uppercase;" oninput="updateTvLink()" />
+        <input id="ticker" type="text" placeholder="RELIANCE" style="width:115px; text-transform:uppercase;" oninput="updateTvLink()" />
         <button onclick="dispatchAction('research')">Research</button>
-        <a id="tv_link" class="tv" href="https://www.tradingview.com/chart/?symbol=NSE%3ARELIANCE" target="_blank" rel="noopener noreferrer">Chart ↗</a>
+        <a id="tv_link" class="tv" href="https://www.tradingview.com/chart/?symbol=NSE%3ARELIANCE" target="_blank">Chart ↗</a>
       </div>
-      <pre id="entry_out">Research a ticker for NSE corporate announcements, India news, and the 09:15–09:30 opening range.</pre>
-    </section>
+      <div id="entry_visual" class="visual-box">
+        <div style="color:var(--muted); font-size:0.82rem;">Tap a stock pill above and click Research to see entry levels & news headlines.</div>
+      </div>
+    </div>
 
-    <section class="card">
+    <!-- 4. CLEAN INR SIZING & ODDS CARD (NO RAW JSON) -->
+    <div class="card">
       <h2>4. INR Sizing, Odds & Risk Gate</h2>
       <div class="row">
-        <select id="target_r" aria-label="Target risk multiple">
+        <select id="target_r">
           <option value="2R" selected>2R target</option>
           <option value="1R">1R target</option>
         </select>
         <button class="green" onclick="dispatchAction('plan-and-size')">Plan · 5k replays · size</button>
       </div>
-      <div id="risk_verdict" class="status gate">Risk gate: awaiting data</div>
-      <pre id="plan_out">Plan uses delivery-only CNC sizing, cash budget and a ₹-denominated risk cap.</pre>
-    </section>
+      <div id="plan_visual" class="visual-box">
+        <div style="color:var(--muted); font-size:0.82rem;">Awaiting plan data. Calculates CNC cash-only quantity & ₹ risk gate.</div>
+      </div>
+    </div>
 
-    <section class="card" style="grid-column: 1 / -1;">
+    <!-- 5. ALERTS & LOGS -->
+    <div class="card" style="grid-column: 1 / -1;">
       <h2>5. Alerts & Last Action Log</h2>
       <div class="row">
         <button class="amber" onclick="dispatchAction('alerts')">Check stop / target / 15:15 exit</button>
-        <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" rel="noopener noreferrer" class="tv">GitHub Action runs ↗</a>
+        <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" style="color:var(--blue); font-size:0.85rem;">GitHub Action runs ↗</a>
       </div>
-      <pre id="log_out">Waiting for the first NSE scan...</pre>
-    </section>
+      <pre id="log_out">Waiting for action log...</pre>
+    </div>
   </div>
 
   <script>
@@ -98,46 +125,118 @@
 
     function savePat() {
       localStorage.setItem("gh_trader_pat", document.getElementById("gh_pat").value.trim());
-      setStatus("Saved GitHub token in this browser.");
+      setStatus("Saved GitHub token on phone.");
     }
 
-    function setStatus(message) {
-      document.getElementById("status_bar").textContent = message;
+    function setStatus(msg) {
+      document.getElementById("status_bar").textContent = msg;
     }
 
     function updateTvLink() {
-      const symbol = document.getElementById("ticker").value.trim().toUpperCase() || "RELIANCE";
-      document.getElementById("tv_link").href = `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(symbol)}`;
+      const sym = (document.getElementById("ticker").value.trim().toUpperCase()) || "RELIANCE";
+      document.getElementById("tv_link").href = `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(sym)}`;
     }
 
     async function fetchFile(path) {
       try {
-        const response = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) return null;
-        return path.endsWith(".json") ? await response.json() : await response.text();
-      } catch {
-        return null;
-      }
+        const res = await fetch(`${path}?t=${Date.now()}`);
+        if (!res.ok) return null;
+        return path.endsWith(".json") ? await res.json() : await res.text();
+      } catch { return null; }
     }
 
-    function renderWatchlist(watchlist) {
-      const container = document.getElementById("watchlist_pills");
-      container.replaceChildren();
-      for (const hit of (watchlist?.hits || []).slice(0, 60)) {
-        if (!hit.symbol) continue;
-        const link = document.createElement("a");
-        link.className = "pill";
-        link.href = hit.tradingview || `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(hit.symbol)}`;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.textContent = `${hit.symbol} ₹${hit.price ?? "—"}`;
-        link.title = `${(hit.setups || []).join(", ")} · ₹${hit.turnover_cr ?? "—"} Cr turnover`;
-        container.appendChild(link);
+    function renderEntryCard(entry) {
+      const box = document.getElementById("entry_visual");
+      if (!entry) return;
+
+      const sym = entry.symbol || "";
+      if (sym && !document.getElementById("ticker").value) {
+        document.getElementById("ticker").value = sym;
+        updateTvLink();
       }
+
+      const isTriggered = entry.triggered === true || entry.status === "TRIGGERED";
+      const badgeClass = isTriggered ? "badge-pass" : "badge-warn";
+      const badgeText = isTriggered ? "Triggered — Breakout Confirmed" : "Not Triggered — Waiting";
+
+      const orHigh = entry.opening_range?.high ?? entry.or_high ?? "—";
+      const orLow = entry.opening_range?.low ?? entry.or_low ?? "—";
+      const ltp = entry.latest_price ?? entry.entry_price ?? "—";
+
+      // Support both nested news object and flat headlines array
+      const nseItems = entry.news?.nse_corporate_announcements?.items || [];
+      const googleItems = entry.news?.google_news_india?.items || entry.headlines || [];
+      const allNews = [
+        ...nseItems.map(i => ({ title: i.title || i.desc || "NSE Filing", link: i.link || i.url || "#", source: "NSE Filing", published: i.time || "" })),
+        ...googleItems.map(i => ({ title: i.title, link: i.link || i.url || "#", source: i.source || "News", published: (i.published || i.time || "").slice(0, 16) }))
+      ];
+
+      const newsHtml = allNews.length
+        ? `<ul class="news-list">${allNews.slice(0, 6).map(n => `
+            <li>
+              <a href="${n.link}" target="_blank" rel="noopener">${n.title}</a>
+              <div class="news-meta">${n.source}${n.published ? " · " + n.published : ""}</div>
+            </li>`).join("")}</ul>`
+        : `<div style="color:var(--muted); font-size:0.8rem; margin-top:6px;">No recent headlines returned.</div>`;
+
+      box.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+          <strong style="font-size:1rem;">${sym}</strong>
+          <span class="badge ${badgeClass}">${badgeText}</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><span>Latest LTP</span><strong>₹${ltp}</strong></div>
+          <div class="metric"><span>OR High (09:30)</span><strong>₹${orHigh}</strong></div>
+          <div class="metric"><span>OR Low (09:15)</span><strong>₹${orLow}</strong></div>
+        </div>
+        <div style="font-size:0.75rem; color:var(--blue); font-weight:600; text-transform:uppercase; margin-top:4px;">Latest Catalysts & Headlines</div>
+        ${newsHtml}
+      `;
+    }
+
+    function renderPlanCard(plan, tm, risk, orders) {
+      const box = document.getElementById("plan_visual");
+      if (!plan && !risk) return;
+
+      const verdict = (risk?.verdict || "PENDING").toUpperCase();
+      const badgeClass = verdict === "PASS" ? "badge-pass" : (verdict === "BLOCK" ? "badge-block" : "badge-warn");
+
+      const entryPx = plan?.entry_price ?? orders?.entry_price ?? "—";
+      const stopPx = plan?.stop_loss ?? orders?.stop_loss ?? "—";
+      const targetPx = plan?.target_price ?? orders?.target_price ?? "—";
+      const qty = risk?.qty ?? orders?.quantity ?? 0;
+      const cap = risk?.capital_required_inr ?? orders?.capital_required_inr ?? 0;
+      const maxLoss = risk?.max_loss_inr ?? orders?.max_loss_inr ?? 0;
+      const winPct = tm?.target_first_pct ?? "—";
+      const stopPct = tm?.stop_first_pct ?? "—";
+
+      const reasonsHtml = (risk?.reasons && risk.reasons.length)
+        ? `<div style="color:#f87171; font-size:0.78rem; margin-top:6px;">• ${risk.reasons.join("<br>• ")}</div>`
+        : "";
+
+      box.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong>${plan?.symbol || risk?.symbol || ""} (CNC Cash)</strong>
+          <span class="badge ${badgeClass}">Risk Gate: ${verdict}</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><span>Entry</span><strong>₹${entryPx}</strong></div>
+          <div class="metric"><span>Stop-Loss</span><strong>₹${stopPx}</strong></div>
+          <div class="metric"><span>Target</span><strong>₹${targetPx}</strong></div>
+          <div class="metric"><span>CNC Qty</span><strong>${qty} sh</strong></div>
+          <div class="metric"><span>Capital Req.</span><strong>₹${Number(cap).toLocaleString("en-IN")}</strong></div>
+          <div class="metric"><span>Max Loss</span><strong>₹${Number(maxLoss).toLocaleString("en-IN")}</strong></div>
+        </div>
+        <div style="font-size:0.8rem; color:var(--muted);">
+          5k Replays: <strong style="color:#4ade80;">${winPct}% Target</strong> vs <strong style="color:#f87171;">${stopPct}% Stop</strong>
+          ${tm?.verdict ? ` · <em>${tm.verdict}</em>` : ""}
+        </div>
+        ${reasonsHtml}
+      `;
     }
 
     async function loadState() {
-      setStatus("Syncing trader state from GitHub Pages...");
+      setStatus("Syncing NSE data...");
       const [watchlist, entry, plan, tm, orders, risk, lastLog] = await Promise.all([
         fetchFile("trader/watchlist.json"),
         fetchFile("trader/entry.json"),
@@ -145,57 +244,59 @@
         fetchFile("trader/timemachine.json"),
         fetchFile("trader/orders.json"),
         fetchFile("trader/state/risk.json"),
-        fetchFile("trader/logs/last_run.txt")
+        fetchFile("trader/logs/last_run.txt"),
       ]);
-      renderWatchlist(watchlist);
-      if (entry) document.getElementById("entry_out").textContent = JSON.stringify(entry, null, 2);
-      if (plan || tm || orders || risk) {
-        const gate = document.getElementById("risk_verdict");
-        gate.textContent = `Risk gate: ${risk?.verdict || "awaiting data"}`;
-        gate.style.color = risk?.verdict === "PASS" ? "var(--green)" : risk?.verdict === "BLOCK" ? "var(--red)" : "var(--amber)";
-        document.getElementById("plan_out").textContent = JSON.stringify({ plan, timemachine: tm, risk, cnc_orders: orders }, null, 2);
-      }
+
+      const pills = document.getElementById("watchlist_pills");
+      pills.innerHTML = "";
+      const hits = watchlist?.hits || [];
+      hits.slice(0, 45).forEach(h => {
+        const span = document.createElement("span");
+        span.className = "pill";
+        span.textContent = `${h.symbol} ₹${h.price}`;
+        span.onclick = () => {
+          document.getElementById("ticker").value = h.symbol;
+          updateTvLink();
+        };
+        pills.appendChild(span);
+      });
+
+      renderEntryCard(entry);
+      renderPlanCard(plan, tm, risk, orders);
       if (lastLog) document.getElementById("log_out").textContent = lastLog;
-      setStatus(`Synced ${watchlist?.updated_ist || new Date().toLocaleTimeString()} · latest state may require a Pages redeploy.`);
+      setStatus(`Synced (${watchlist?.updated_ist || new Date().toLocaleTimeString()})`);
     }
 
     async function dispatchAction(action) {
-      const token = localStorage.getItem("gh_trader_pat");
-      if (!token) {
-        alert("Save your GitHub Personal Access Token in Box 1 first.");
-        return;
-      }
+      const pat = localStorage.getItem("gh_trader_pat");
+      if (!pat) return alert("Paste your GitHub Personal Access Token in Box 1 first.");
+
       const ticker = document.getElementById("ticker").value.trim().toUpperCase();
-      if (action === "research" && !ticker) {
-        alert("Enter an NSE ticker first (for example HAL, BEL, or RELIANCE).");
-        return;
-      }
+      if (action === "research" && !ticker) return alert("Enter an NSE ticker symbol first (e.g. TCS, HAL, RELIANCE).");
+
       setStatus(`Triggering '${action}' on GitHub Actions...`);
-      try {
-        const response = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
-          method: "POST",
-          headers: {
-            "Authorization": `Bearer ${token}`,
-            "Accept": "application/vnd.github+json",
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify({
-            ref: "main",
-            inputs: {
-              action,
-              ticker,
-              at_time: document.getElementById("orb_time").value.trim() || "09:45",
-              target_r: document.getElementById("target_r").value
-            }
-          })
-        });
-        if (response.status === 204) {
-          setStatus(`Triggered '${action}'. Wait for the Action and Pages deployment, then reload data.`);
-        } else {
-          setStatus(`GitHub API error (${response.status}): ${(await response.text()).slice(0, 300)}`);
-        }
-      } catch (error) {
-        setStatus(`Could not trigger GitHub Actions: ${error.message}`);
+      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+        method: "POST",
+        headers: {
+          "Authorization": `Bearer ${pat}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: {
+            action,
+            ticker,
+            at_time: document.getElementById("orb_time").value.trim() || "09:45",
+            target_r: document.getElementById("target_r").value
+          }
+        })
+      });
+
+      if (res.status === 204) {
+        setStatus(`Triggered '${action}'! Wait ~45s for GitHub Pages to redeploy, then tap Reload.`);
+      } else {
+        setStatus(`Error (${res.status}): ${await res.text()}`);
       }
     }
 
