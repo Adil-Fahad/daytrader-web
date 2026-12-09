@@ -1,27 +1,39 @@
-=== Action: daily (2026-12-09 16:12:05 IST) ===
-Scanning 92 NSE cash equities (2026-12-09 16:12 IST)...
-Daily scan complete (91 liquid stocks): 11 setups found:
-  ETERNAL      ₹  402.35 (+6.05%)  RSI 72.1  ₹3097.7Cr  [20d_breakout]
-  HCLTECH      ₹ 1604.60 (+3.19%)  RSI 73.2  ₹1287.9Cr  [20d_breakout]
-  SBIN         ₹ 1132.50 (+0.85%)  RSI 60.5  ₹1113.2Cr  [reclaim_ma20]
-  CANBK        ₹  136.00 (+2.29%)  RSI 60.6  ₹ 564.6Cr  [reclaim_ma20]
-  NAUKRI       ₹ 1300.00 (+6.78%)  RSI 66.3  ₹ 525.3Cr  [20d_breakout]
-  NYKAA        ₹  381.40 (+2.97%)  RSI 65.5  ₹ 396.1Cr  [20d_breakout]
-  MOTHERSON    ₹  169.80 (+2.91%)  RSI 55.8  ₹ 368.1Cr  [reclaim_ma20]
-  INDUSINDBK   ₹  978.00 (+4.32%)  RSI 60.5  ₹ 367.6Cr  [reclaim_ma20]
-  POWERGRID    ₹  269.00 (+2.44%)  RSI 55.0  ₹ 360.8Cr  [reclaim_ma20]
-  WIPRO        ₹  204.29 (+0.95%)  RSI 65.9  ₹ 337.3Cr  [20d_breakout]
-  DMART        ₹ 3585.00 (+2.63%)  RSI 57.5  ₹ 318.3Cr  [reclaim_ma20]
-Scanning 92 NSE cash equities (2026-12-09 16:12 IST)...
-Daily scan complete (91 liquid stocks): 11 setups found:
-  ETERNAL      ₹  402.35 (+6.05%)  RSI 72.1  ₹3097.7Cr  [20d_breakout]
-  HCLTECH      ₹ 1604.60 (+3.19%)  RSI 73.2  ₹1287.9Cr  [20d_breakout]
-  SBIN         ₹ 1132.50 (+0.85%)  RSI 60.5  ₹1113.2Cr  [reclaim_ma20]
-  CANBK        ₹  136.00 (+2.29%)  RSI 60.6  ₹ 564.6Cr  [reclaim_ma20]
-  NAUKRI       ₹ 1300.00 (+6.78%)  RSI 66.3  ₹ 525.3Cr  [20d_breakout]
-  NYKAA        ₹  381.40 (+2.97%)  RSI 65.5  ₹ 396.1Cr  [20d_breakout]
-  MOTHERSON    ₹  169.80 (+2.91%)  RSI 55.8  ₹ 368.1Cr  [reclaim_ma20]
-  INDUSINDBK   ₹  978.00 (+4.32%)  RSI 60.5  ₹ 367.6Cr  [reclaim_ma20]
-  POWERGRID    ₹  269.00 (+2.44%)  RSI 55.0  ₹ 360.8Cr  [reclaim_ma20]
-  WIPRO        ₹  204.29 (+0.95%)  RSI 65.9  ₹ 337.3Cr  [20d_breakout]
-  DMART        ₹ 3585.00 (+2.63%)  RSI 57.5  ₹ 318.3Cr  [reclaim_ma20]
+=== Action: orb (2026-12-09 16:16:59 IST) ===
+ORB scan (09:45 IST): 18 breakouts found.
+  09:45 IST  BEL          ₹  416.65  OR 408.05-411.60  (+1.23%)
+  09:45 IST  HCLTECH      ₹ 1580.30  OR 1540.20-1564.90  (+0.98%)
+  09:45 IST  DMART        ₹ 3517.00  OR 3458.00-3494.90  (+0.63%)
+  09:45 IST  HAL          ₹ 5549.50  OR 5471.50-5518.00  (+0.57%)
+  09:45 IST  ETERNAL      ₹  396.25  OR 381.80-394.50  (+0.44%)
+  09:45 IST  ADANIPORTS   ₹ 1917.90  OR 1900.50-1910.80  (+0.37%)
+  09:45 IST  MPHASIS      ₹ 2500.80  OR 2452.30-2492.90  (+0.32%)
+  09:45 IST  POWERGRID    ₹  268.00  OR 263.40-267.35  (+0.24%)
+  09:45 IST  BHARTIARTL   ₹ 2059.10  OR 2041.30-2054.80  (+0.21%)
+  09:45 IST  TCS          ₹ 2708.10  OR 2676.00-2702.50  (+0.21%)
+  09:45 IST  NTPC         ₹  324.75  OR 322.25-324.10  (+0.20%)
+  09:45 IST  ONGC         ₹  225.90  OR 224.50-225.48  (+0.19%)
+  09:45 IST  BAJFINANCE   ₹ 1094.70  OR 1082.50-1093.40  (+0.12%)
+  09:45 IST  TRENT        ₹ 3297.90  OR 3275.90-3295.00  (+0.09%)
+  09:45 IST  CANBK        ₹  136.24  OR 133.05-136.14  (+0.07%)
+  09:45 IST  TORNTPHARM   ₹ 4941.50  OR 4906.00-4938.50  (+0.06%)
+  09:45 IST  ICICIBANK    ₹ 1680.10  OR 1664.90-1679.60  (+0.03%)
+  09:45 IST  COALINDIA    ₹  391.10  OR 389.10-391.00  (+0.03%)
+ORB scan (09:45 IST): 18 breakouts found.
+  09:45 IST  BEL          ₹  416.65  OR 408.05-411.60  (+1.23%)
+  09:45 IST  HCLTECH      ₹ 1580.30  OR 1540.20-1564.90  (+0.98%)
+  09:45 IST  DMART        ₹ 3517.00  OR 3458.00-3494.90  (+0.63%)
+  09:45 IST  HAL          ₹ 5549.50  OR 5471.50-5518.00  (+0.57%)
+  09:45 IST  ETERNAL      ₹  396.25  OR 381.80-394.50  (+0.44%)
+  09:45 IST  ADANIPORTS   ₹ 1917.90  OR 1900.50-1910.80  (+0.37%)
+  09:45 IST  MPHASIS      ₹ 2500.80  OR 2452.30-2492.90  (+0.32%)
+  09:45 IST  POWERGRID    ₹  268.00  OR 263.40-267.35  (+0.24%)
+  09:45 IST  BHARTIARTL   ₹ 2059.10  OR 2041.30-2054.80  (+0.21%)
+  09:45 IST  TCS          ₹ 2708.10  OR 2676.00-2702.50  (+0.21%)
+  09:45 IST  NTPC         ₹  324.75  OR 322.25-324.10  (+0.20%)
+  09:45 IST  ONGC         ₹  225.90  OR 224.50-225.48  (+0.19%)
+  09:45 IST  BAJFINANCE   ₹ 1094.70  OR 1082.50-1093.40  (+0.12%)
+  09:45 IST  TRENT        ₹ 3297.90  OR 3275.90-3295.00  (+0.09%)
+  09:45 IST  CANBK        ₹  136.24  OR 133.05-136.14  (+0.07%)
+  09:45 IST  TORNTPHARM   ₹ 4941.50  OR 4906.00-4938.50  (+0.06%)
+  09:45 IST  ICICIBANK    ₹ 1680.10  OR 1664.90-1679.60  (+0.03%)
+  09:45 IST  COALINDIA    ₹  391.10  OR 389.10-391.00  (+0.03%)
