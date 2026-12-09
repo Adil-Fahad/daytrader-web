@@ -1,223 +1,139 @@
 {
-  "mode": "orb",
-  "at_time_ist": "09:45",
+  "mode": "daily",
   "updated_ist": "2026-12-09 16:17 IST",
+  "scanned": 91,
   "hits": [
     {
-      "symbol": "BEL",
-      "price": 416.65,
-      "or_high": 411.6,
-      "or_low": 408.05,
-      "ext_pct": 1.23,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABEL"
-    },
-    {
-      "symbol": "HCLTECH",
-      "price": 1580.3,
-      "or_high": 1564.9,
-      "or_low": 1540.2,
-      "ext_pct": 0.98,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
-    },
-    {
-      "symbol": "DMART",
-      "price": 3517.0,
-      "or_high": 3494.9,
-      "or_low": 3458.0,
-      "ext_pct": 0.63,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
-    },
-    {
-      "symbol": "HAL",
-      "price": 5549.5,
-      "or_high": 5518.0,
-      "or_low": 5471.5,
-      "ext_pct": 0.57,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHAL"
-    },
-    {
       "symbol": "ETERNAL",
-      "price": 396.25,
-      "or_high": 394.5,
-      "or_low": 381.8,
-      "ext_pct": 0.44,
-      "bar_time": "09:45",
+      "session_date": "2026-12-09",
+      "price": 402.35,
+      "chg_pct": 6.05,
+      "rsi": 72.1,
+      "turnover_cr": 3097.69,
       "setups": [
-        "orb_15m"
+        "20d_breakout"
       ],
       "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AETERNAL"
     },
     {
-      "symbol": "ADANIPORTS",
-      "price": 1917.9,
-      "or_high": 1910.8,
-      "or_low": 1900.5,
-      "ext_pct": 0.37,
-      "bar_time": "09:45",
+      "symbol": "HCLTECH",
+      "session_date": "2026-12-09",
+      "price": 1604.6,
+      "chg_pct": 3.19,
+      "rsi": 73.2,
+      "turnover_cr": 1287.91,
       "setups": [
-        "orb_15m"
+        "20d_breakout"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AADANIPORTS"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
     },
     {
-      "symbol": "MPHASIS",
-      "price": 2500.8,
-      "or_high": 2492.9,
-      "or_low": 2452.3,
-      "ext_pct": 0.32,
-      "bar_time": "09:45",
+      "symbol": "SBIN",
+      "session_date": "2026-12-09",
+      "price": 1132.5,
+      "chg_pct": 0.85,
+      "rsi": 60.5,
+      "turnover_cr": 1113.17,
       "setups": [
-        "orb_15m"
+        "reclaim_ma20"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMPHASIS"
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 268.0,
-      "or_high": 267.35,
-      "or_low": 263.4,
-      "ext_pct": 0.24,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "price": 2059.1,
-      "or_high": 2054.8,
-      "or_low": 2041.3,
-      "ext_pct": 0.21,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABHARTIARTL"
-    },
-    {
-      "symbol": "TCS",
-      "price": 2708.1,
-      "or_high": 2702.5,
-      "or_low": 2676.0,
-      "ext_pct": 0.21,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATCS"
-    },
-    {
-      "symbol": "NTPC",
-      "price": 324.75,
-      "or_high": 324.1,
-      "or_low": 322.25,
-      "ext_pct": 0.2,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANTPC"
-    },
-    {
-      "symbol": "ONGC",
-      "price": 225.9,
-      "or_high": 225.48,
-      "or_low": 224.5,
-      "ext_pct": 0.19,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AONGC"
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "price": 1094.7,
-      "or_high": 1093.4,
-      "or_low": 1082.5,
-      "ext_pct": 0.12,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABAJFINANCE"
-    },
-    {
-      "symbol": "TRENT",
-      "price": 3297.9,
-      "or_high": 3295.0,
-      "or_low": 3275.9,
-      "ext_pct": 0.09,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATRENT"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ASBIN"
     },
     {
       "symbol": "CANBK",
-      "price": 136.24,
-      "or_high": 136.14,
-      "or_low": 133.05,
-      "ext_pct": 0.07,
-      "bar_time": "09:45",
+      "session_date": "2026-12-09",
+      "price": 136.0,
+      "chg_pct": 2.29,
+      "rsi": 60.6,
+      "turnover_cr": 564.57,
       "setups": [
-        "orb_15m"
+        "reclaim_ma20"
       ],
       "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACANBK"
     },
     {
-      "symbol": "TORNTPHARM",
-      "price": 4941.5,
-      "or_high": 4938.5,
-      "or_low": 4906.0,
-      "ext_pct": 0.06,
-      "bar_time": "09:45",
+      "symbol": "NAUKRI",
+      "session_date": "2026-12-09",
+      "price": 1300.0,
+      "chg_pct": 6.78,
+      "rsi": 66.3,
+      "turnover_cr": 525.33,
       "setups": [
-        "orb_15m"
+        "20d_breakout"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATORNTPHARM"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANAUKRI"
     },
     {
-      "symbol": "ICICIBANK",
-      "price": 1680.1,
-      "or_high": 1679.6,
-      "or_low": 1664.9,
-      "ext_pct": 0.03,
-      "bar_time": "09:45",
+      "symbol": "NYKAA",
+      "session_date": "2026-12-09",
+      "price": 381.4,
+      "chg_pct": 2.97,
+      "rsi": 65.5,
+      "turnover_cr": 396.09,
       "setups": [
-        "orb_15m"
+        "20d_breakout"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AICICIBANK"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
     },
     {
-      "symbol": "COALINDIA",
-      "price": 391.1,
-      "or_high": 391.0,
-      "or_low": 389.1,
-      "ext_pct": 0.03,
-      "bar_time": "09:45",
+      "symbol": "MOTHERSON",
+      "session_date": "2026-12-09",
+      "price": 169.8,
+      "chg_pct": 2.91,
+      "rsi": 55.8,
+      "turnover_cr": 368.12,
       "setups": [
-        "orb_15m"
+        "reclaim_ma20"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACOALINDIA"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session_date": "2026-12-09",
+      "price": 978.0,
+      "chg_pct": 4.32,
+      "rsi": 60.5,
+      "turnover_cr": 367.61,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AINDUSINDBK"
+    },
+    {
+      "symbol": "POWERGRID",
+      "session_date": "2026-12-09",
+      "price": 269.0,
+      "chg_pct": 2.44,
+      "rsi": 55.0,
+      "turnover_cr": 360.81,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
+    },
+    {
+      "symbol": "WIPRO",
+      "session_date": "2026-12-09",
+      "price": 204.29,
+      "chg_pct": 0.95,
+      "rsi": 65.9,
+      "turnover_cr": 337.31,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
+    },
+    {
+      "symbol": "DMART",
+      "session_date": "2026-12-09",
+      "price": 3585.0,
+      "chg_pct": 2.63,
+      "rsi": 57.5,
+      "turnover_cr": 318.3,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
     }
   ]
 }
