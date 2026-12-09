@@ -1,115 +1,139 @@
 {
-  "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:55:01.676394+05:30",
-  "count": 9,
+  "mode": "daily",
+  "updated_ist": "2026-12-09 16:12 IST",
+  "scanned": 91,
   "hits": [
     {
+      "symbol": "ETERNAL",
+      "session_date": "2026-12-09",
+      "price": 402.35,
+      "chg_pct": 6.05,
+      "rsi": 72.1,
+      "turnover_cr": 3097.69,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AETERNAL"
+    },
+    {
       "symbol": "HCLTECH",
-      "name": "HCL Technologies",
+      "session_date": "2026-12-09",
       "price": 1604.6,
-      "volume": 8026363,
+      "chg_pct": 3.19,
+      "rsi": 73.2,
       "turnover_cr": 1287.91,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 76.79,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
+    },
+    {
+      "symbol": "SBIN",
+      "session_date": "2026-12-09",
+      "price": 1132.5,
+      "chg_pct": 0.85,
+      "rsi": 60.5,
+      "turnover_cr": 1113.17,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ASBIN"
+    },
+    {
+      "symbol": "CANBK",
+      "session_date": "2026-12-09",
+      "price": 136.0,
+      "chg_pct": 2.29,
+      "rsi": 60.6,
+      "turnover_cr": 564.57,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACANBK"
     },
     {
       "symbol": "NAUKRI",
-      "name": "Info Edge India",
+      "session_date": "2026-12-09",
       "price": 1300.0,
-      "volume": 4040973,
+      "chg_pct": 6.78,
+      "rsi": 66.3,
       "turnover_cr": 525.33,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 74.48,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANAUKRI"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANAUKRI"
     },
     {
       "symbol": "NYKAA",
-      "name": "FSN E-Commerce Ventures",
+      "session_date": "2026-12-09",
       "price": 381.4,
-      "volume": 10385122,
+      "chg_pct": 2.97,
+      "rsi": 65.5,
       "turnover_cr": 396.09,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 67.52,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
     },
     {
       "symbol": "MOTHERSON",
-      "name": "Samvardhana Motherson International",
+      "session_date": "2026-12-09",
       "price": 169.8,
-      "volume": 21679590,
+      "chg_pct": 2.91,
+      "rsi": 55.8,
       "turnover_cr": 368.12,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 62.71,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session_date": "2026-12-09",
+      "price": 978.0,
+      "chg_pct": 4.32,
+      "rsi": 60.5,
+      "turnover_cr": 367.61,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AINDUSINDBK"
     },
     {
       "symbol": "POWERGRID",
-      "name": "Power Grid Corporation of India",
+      "session_date": "2026-12-09",
       "price": 269.0,
-      "volume": 13412949,
+      "chg_pct": 2.44,
+      "rsi": 55.0,
       "turnover_cr": 360.81,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 58.25,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "name": "Cholamandalam Investment and Finance",
-      "price": 1767.7,
-      "volume": 1965212,
-      "turnover_cr": 347.39,
-      "setups": [
-        "oversold_bounce"
-      ],
-      "rsi14": 31.33,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ACHOLAFIN"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
     },
     {
       "symbol": "WIPRO",
-      "name": "Wipro",
+      "session_date": "2026-12-09",
       "price": 204.29,
-      "volume": 16511307,
+      "chg_pct": 0.95,
+      "rsi": 65.9,
       "turnover_cr": 337.31,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 73.52,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
     },
     {
       "symbol": "DMART",
-      "name": "Avenue Supermarts",
+      "session_date": "2026-12-09",
       "price": 3585.0,
-      "volume": 887877,
+      "chg_pct": 2.63,
+      "rsi": 57.5,
       "turnover_cr": 318.3,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 58.67,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "name": "Adani Ports and Special Economic Zone",
-      "price": 1909.0,
-      "volume": 1491346,
-      "turnover_cr": 284.7,
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "rsi14": 51.67,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AADANIPORTS"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
     }
   ]
 }
