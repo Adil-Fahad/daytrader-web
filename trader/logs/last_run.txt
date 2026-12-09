@@ -1,3 +1,5 @@
-=== Action: research (2026-12-09 15:05:21 IST) ===
-[2026-12-09 15:05:22 IST] Researching KOTYARK: NSE announcements, India news, and 5-minute opening range
-[2026-12-09 15:05:42 IST] Research saved for KOTYARK; OR breakout not triggered
+=== Action: daily (2026-12-09 15:15:22 IST) ===
+[2026-12-09 15:15:23 IST] Scanning 92 NSE cash equities on 3-month daily bars
+[2026-12-09 15:15:23 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
+[2026-12-09 15:15:23 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
+[2026-12-09 15:15:24 IST] Daily scan complete: 10 setups; watchlist sorted by turnover (₹ Cr)
