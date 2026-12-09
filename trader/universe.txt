@@ -1,0 +1,92 @@
+RELIANCE|Reliance Industries|Oil, Gas & Conglomerates
+HDFCBANK|HDFC Bank|Financial Services
+ICICIBANK|ICICI Bank|Financial Services
+BHARTIARTL|Bharti Airtel|Telecommunication
+INFY|Infosys|Information Technology
+SBIN|State Bank of India|Financial Services
+TCS|Tata Consultancy Services|Information Technology
+ITC|ITC|FMCG
+LICI|Life Insurance Corporation of India|Insurance
+HINDUNILVR|Hindustan Unilever|FMCG
+LT|Larsen & Toubro|Construction
+BAJFINANCE|Bajaj Finance|Financial Services
+HCLTECH|HCL Technologies|Information Technology
+KOTAKBANK|Kotak Mahindra Bank|Financial Services
+MARUTI|Maruti Suzuki India|Automobile
+SUNPHARMA|Sun Pharmaceutical Industries|Pharmaceuticals
+TATAMOTORS|Tata Motors|Automobile
+AXISBANK|Axis Bank|Financial Services
+NTPC|NTPC|Power
+TITAN|Titan Company|Consumer Durables
+ULTRACEMCO|UltraTech Cement|Cement
+ONGC|Oil and Natural Gas Corporation|Oil, Gas & Fuels
+ADANIENT|Adani Enterprises|Conglomerates
+ADANIPORTS|Adani Ports and Special Economic Zone|Logistics
+POWERGRID|Power Grid Corporation of India|Power
+TATASTEEL|Tata Steel|Metals
+COALINDIA|Coal India|Mining
+WIPRO|Wipro|Information Technology
+BAJAJFINSV|Bajaj Finserv|Financial Services
+ASIANPAINT|Asian Paints|Consumer Durables
+M&M|Mahindra & Mahindra|Automobile
+JSWSTEEL|JSW Steel|Metals
+NESTLEIND|Nestle India|FMCG
+GRASIM|Grasim Industries|Cement & Materials
+HINDALCO|Hindalco Industries|Metals
+TECHM|Tech Mahindra|Information Technology
+INDUSINDBK|IndusInd Bank|Financial Services
+DRREDDY|Dr. Reddy's Laboratories|Pharmaceuticals
+CIPLA|Cipla|Pharmaceuticals
+EICHERMOT|Eicher Motors|Automobile
+TATACONSUM|Tata Consumer Products|FMCG
+APOLLOHOSP|Apollo Hospitals Enterprise|Healthcare
+DIVISLAB|Divi's Laboratories|Pharmaceuticals
+BRITANNIA|Britannia Industries|FMCG
+BPCL|Bharat Petroleum Corporation|Oil, Gas & Fuels
+HEROMOTOCO|Hero MotoCorp|Automobile
+BAJAJ-AUTO|Bajaj Auto|Automobile
+SHRIRAMFIN|Shriram Finance|Financial Services
+HDFCLIFE|HDFC Life Insurance|Insurance
+SBILIFE|SBI Life Insurance|Insurance
+DABUR|Dabur India|FMCG
+PIDILITIND|Pidilite Industries|Chemicals
+GAIL|GAIL India|Oil, Gas & Fuels
+INDIGO|InterGlobe Aviation|Aviation
+TRENT|Trent|Retail
+DLF|DLF|Real Estate
+BANKBARODA|Bank of Baroda|Financial Services
+PNB|Punjab National Bank|Financial Services
+CANBK|Canara Bank|Financial Services
+CHOLAFIN|Cholamandalam Investment and Finance|Financial Services
+MOTHERSON|Samvardhana Motherson International|Automobile
+TVSMOTOR|TVS Motor Company|Automobile
+HAL|Hindustan Aeronautics|Aerospace & Defence
+BEL|Bharat Electronics|Aerospace & Defence
+ZOMATO|Eternal|Consumer Services
+JIOFIN|Jio Financial Services|Financial Services
+VEDL|Vedanta|Metals
+IOC|Indian Oil Corporation|Oil, Gas & Fuels
+AMBUJACEM|Ambuja Cements|Cement
+UNITDSPR|United Spirits|FMCG
+NAUKRI|Info Edge India|Internet
+HAVELLS|Havells India|Consumer Durables
+COLPAL|Colgate-Palmolive India|FMCG
+MARICO|Marico|FMCG
+TORNTPHARM|Torrent Pharmaceuticals|Pharmaceuticals
+LUPIN|Lupin|Pharmaceuticals
+BERGEPAINT|Berger Paints India|Consumer Durables
+BOSCHLTD|Bosch|Automobile
+ABB|ABB India|Capital Goods
+SIEMENS|Siemens|Capital Goods
+IRCTC|Indian Railway Catering and Tourism|Consumer Services
+PERSISTENT|Persistent Systems|Information Technology
+COFORGE|Coforge|Information Technology
+MPHASIS|Mphasis|Information Technology
+DMART|Avenue Supermarts|Retail
+ICICIGI|ICICI Lombard General Insurance|Insurance
+ICICIPRULI|ICICI Prudential Life Insurance|Insurance
+AUROPHARMA|Aurobindo Pharma|Pharmaceuticals
+NYKAA|FSN E-Commerce Ventures|Retail
+ADANIPOWER|Adani Power|Power
+IRFC|Indian Railway Finance Corporation|Financial Services
+BHEL|Bharat Heavy Electricals|Capital Goods

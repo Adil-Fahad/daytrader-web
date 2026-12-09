@@ -1,3 +1,13 @@
-trader/config.json 
-__pycache__/ 
+/trader/config.json
+__pycache__/
 .env
+
+# Public state artifacts are intentionally committed by the Actions workflow.
+!/trader/universe.txt
+!/trader/watchlist.json
+!/trader/entry.json
+!/trader/plan.json
+!/trader/timemachine.json
+!/trader/orders.json
+!/trader/state/risk.json
+!/trader/logs/last_run.txt

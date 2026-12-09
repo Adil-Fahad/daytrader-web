@@ -1,15 +1,13 @@
-name: Day-Trader Pipeline
+name: NSE Cash-Equity Trader
 
 on:
   schedule:
-    # 9:00 AM ET (14:00 UTC) Mon-Fri: Daily Pre-Market Scan
-    - cron: "0 14 * * 1-5"
-    # 10:15 AM ET (15:15 UTC) Mon-Fri: Opening-Range Breakout Scan
-    - cron: "15 15 * * 1-5"
+    - cron: "30 3 * * 1-5"
+    - cron: "15 4 * * 1-5"
   workflow_dispatch:
     inputs:
       action:
-        description: "Pipeline step to run"
+        description: "NSE pipeline action"
         required: true
         default: "daily"
         type: choice
@@ -19,140 +17,132 @@ on:
           - orb
           - research
           - plan-and-size
-          - execute-paper
           - alerts
       ticker:
-        description: "Ticker symbol (for research/orb)"
+        description: "NSE symbol for research"
         required: false
         default: ""
+        type: string
       at_time:
-        description: "ORB time ET (e.g. 10:15)"
+        description: "Opening-range scan cutoff (IST, HH:MM)"
         required: false
-        default: "10:15"
+        default: "09:45"
+        type: string
       target_r:
-        description: "Reward:Risk target (1R or 2R)"
+        description: "Reward/risk target"
         required: false
         default: "2R"
+        type: choice
+        options:
+          - 1R
+          - 2R
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+concurrency:
+  group: nse-trader-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   run-trader:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main
         uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Set up Python
+      - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Create runtime trader/config.json from Secrets
+      - name: Create runtime INR risk configuration
         env:
-          TRADER_BUDGET: ${{ secrets.TRADER_BUDGET }}
-          TRADER_MAX_LOSS: ${{ secrets.TRADER_MAX_LOSS }}
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          TRADER_BUDGET_INR: ${{ secrets.TRADER_BUDGET_INR }}
+          TRADER_MAX_LOSS_INR: ${{ secrets.TRADER_MAX_LOSS_INR }}
         run: |
-          mkdir -p trader trader/state
-          python - << 'EOF'
+          mkdir -p trader/state trader/logs
+          python - <<'PY'
           import json, os
-          cfg = {
-              "budget": float(os.getenv("TRADER_BUDGET") or 5000),
-              "max_loss_per_trade_usd": float(os.getenv("TRADER_MAX_LOSS") or 50),
-              "cash_buffer_pct": 10,
-              "sec_user_agent": os.getenv("SEC_USER_AGENT") or "Adil Qureshi adil@example.com",
-              "paper": True,
-              "alpaca_api_key": os.getenv("ALPACA_API_KEY") or "",
-              "alpaca_secret_key": os.getenv("ALPACA_SECRET_KEY") or ""
+          config = {
+              "budget_inr": float(os.getenv("TRADER_BUDGET_INR") or "100000"),
+              "max_loss_per_trade_inr": float(os.getenv("TRADER_MAX_LOSS_INR") or "1000"),
+              "cash_buffer_pct": 10
           }
-          with open("trader/config.json", "w") as f:
-              json.dump(cfg, f, indent=2)
-          EOF
+          with open("trader/config.json", "w", encoding="utf-8") as output:
+              json.dump(config, output, indent=2)
+          PY
 
-      - name: Execute Trader Skill Step
+      - name: Run requested NSE action
         env:
-          ACTION: ${{ github.event.inputs.action || (github.event.schedule == '15 15 * * 1-5' && 'orb' || 'daily') }}
+          ACTION: ${{ github.event.inputs.action || (github.event.schedule == '15 4 * * 1-5' && 'orb' || 'daily') }}
           TICKER: ${{ github.event.inputs.ticker }}
-          AT_TIME: ${{ github.event.inputs.at_time || '10:15' }}
+          AT_TIME: ${{ github.event.inputs.at_time || '09:45' }}
           TARGET_R: ${{ github.event.inputs.target_r || '2R' }}
-          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
         run: |
-          mkdir -p trader/logs
-          LOG_FILE="trader/logs/last_run.txt"
-          echo "=== Action: $ACTION ($(date -u)) ===" > "$LOG_FILE"
+          set -euo pipefail
+          log_file="trader/logs/last_run.txt"
+          printf '=== Action: %s (%s IST) ===\n' "$ACTION" "$(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M:%S')" > "$log_file"
+          case "$ACTION" in
+            universe)
+              python skills/nse_engine.py universe 2>&1 | tee -a "$log_file"
+              ;;
+            daily)
+              python skills/nse_engine.py daily 2>&1 | tee -a "$log_file"
+              ;;
+            orb)
+              python skills/nse_engine.py orb --at "$AT_TIME" 2>&1 | tee -a "$log_file"
+              ;;
+            research)
+              if [ -z "${TICKER// }" ]; then
+                echo "A ticker is required for research." | tee -a "$log_file"
+                exit 2
+              fi
+              python skills/nse_engine.py research "$TICKER" 2>&1 | tee -a "$log_file"
+              ;;
+            plan-and-size)
+              python skills/nse_engine.py plan --target "$TARGET_R" 2>&1 | tee -a "$log_file"
+              ;;
+            alerts)
+              python skills/nse_engine.py alerts 2>&1 | tee -a "$log_file"
+              ;;
+            *)
+              echo "Unsupported action: $ACTION" | tee -a "$log_file"
+              exit 2
+              ;;
+          esac
 
-          if [ "$ACTION" = "universe" ]; then
-            python skills/trader-scanner/scan.py universe | tee -a "$LOG_FILE"
+      - name: Remove runtime configuration
+        if: always()
+        run: rm -f trader/config.json
 
-          elif [ "$ACTION" = "daily" ]; then
-            python skills/trader-scanner/scan.py daily | tee -a "$LOG_FILE"
-
-          elif [ "$ACTION" = "orb" ]; then
-            python skills/trader-scanner/scan.py orb --at "$AT_TIME" | tee -a "$LOG_FILE"
-
-          elif [ "$ACTION" = "research" ]; then
-            SYM=$(echo "$TICKER" | tr '[:lower:]' '[:upper:]' | xargs)
-            python skills/trader-news/news.py --tickers "$SYM" | tee -a "$LOG_FILE"
-            python skills/trader-entry/entry.py "$SYM" --write | tee -a "$LOG_FILE"
-
-          elif [ "$ACTION" = "plan-and-size" ]; then
-            python skills/trader-exit/exit.py --target "$TARGET_R" --write | tee -a "$LOG_FILE"
-            python skills/trader-timemachine/timemachine.py run --write | tee -a "$LOG_FILE"
-            python skills/trader-budget/size.py --write | tee -a "$LOG_FILE"
-            python skills/trader-risk/check.py | tee -a "$LOG_FILE"
-
-          elif [ "$ACTION" = "alerts" ]; then
-            python skills/trader-alerts/alerts.py check | tee -a "$LOG_FILE"
-
-          elif [ "$ACTION" = "execute-paper" ]; then
-            python - << 'EOF' | tee -a "$LOG_FILE"
-          import json, os, urllib.request
-          with open("trader/orders.json") as f:
-              data = json.load(f)
-          orders = data.get("orders", [data]) if isinstance(data, dict) else data
-          order = orders[0]
-          key = os.getenv("ALPACA_API_KEY", "").strip()
-          sec = os.getenv("ALPACA_SECRET_KEY", "").strip()
-          if not key or not sec:
-              print("SIMULATED (No Alpaca keys in Secrets):", json.dumps(order, indent=2))
-          else:
-              req = urllib.request.Request(
-                  "https://paper-api.alpaca.markets/v2/orders",
-                  data=json.dumps(order).encode(),
-                  headers={"APCA-API-KEY-ID": key, "APCA-API-SECRET-KEY": sec, "Content-Type": "application/json"},
-                  method="POST"
-              )
-              with urllib.request.urlopen(req, timeout=15) as r:
-                  print("ALPACA RESPONSE:", r.read().decode())
-          EOF
-          fi
-
-      - name: Commit updated trader state (excluding config.json)
+      - name: Commit updated trader state
+        if: success()
         run: |
-          rm -f trader/config.json
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add trader/
-          git diff --staged --quiet || git commit -m "Update trader state [skip ci]"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NSE trader state [skip ci]"
+            git push origin HEAD:main
+          fi
 
-      - name: Configure Pages
+      - name: Configure GitHub Pages
+        if: success()
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload Pages artifact
+        if: success()
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
 
       - name: Deploy to GitHub Pages
+        if: success()
         id: deployment
         uses: actions/deploy-pages@v4

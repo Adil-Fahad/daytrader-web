@@ -3,92 +3,90 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Day-Trader Mobile Hub</title>
+  <meta name="theme-color" content="#0f172a" />
+  <title>NSE Cash-Equity Mobile Hub</title>
   <style>
     :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --green:#22c55e; --red:#ef4444; --blue:#3b82f6; --amber:#f59e0b; }
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); padding: 14px; max-width: 1050px; margin-inline: auto; }
-    h1 { font-size: 1.2rem; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    h1 { font-size: 1.2rem; margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 12px; }
+    .card { min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
     .card h2 { font-size: 0.9rem; margin: 0 0 10px; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
     .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
-    input, select { background: #0f172a; border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; }
+    input, select { min-width: 0; background: #0f172a; border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; }
     button { background: var(--blue); color: white; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
     button.green { background: var(--green); color: #052e16; }
     button.amber { background: var(--amber); color: #451a03; }
-    button.red { background: var(--red); }
-    pre { background: #020617; border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 240px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
-    .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: #0f172a; border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; cursor: pointer; }
+    pre { background: #020617; border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 260px; white-space: pre-wrap; overflow-wrap: anywhere; color: #cbd5e1; margin: 6px 0 0; }
+    .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: #0f172a; border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; text-decoration: none; color: var(--text); }
     .pill:hover { border-color: var(--blue); color: var(--blue); }
     .status { font-size: 0.82rem; color: var(--amber); margin-bottom: 8px; }
+    a.tv { color: var(--green); font-size: 0.85rem; text-decoration: none; font-weight: 600; }
+    .hint { font-size: 0.78rem; color: var(--muted); }
+    .gate { font-weight: 800; }
+    @media (max-width: 480px) { body { padding: 10px; } .card { padding: 11px; } h1 { font-size: 1.05rem; } }
   </style>
 </head>
 <body>
   <h1>
-    <span>Day-Trader Mobile Hub</span>
-    <button onclick="loadState()">Reload Data</button>
+    <span>NSE Cash-Equity Hub (₹)</span>
+    <button onclick="loadState()">Reload</button>
   </h1>
-  <div id="status_bar" class="status">Ready.</div>
+  <div id="status_bar" class="status">Ready · NSE session 09:15–15:30 IST.</div>
 
   <div class="grid">
-    <!-- 1. MOBILE GITHUB TOKEN -->
-    <div class="card">
-      <h2>1. Mobile Action Trigger Setup</h2>
+    <section class="card">
+      <h2>1. Mobile GitHub Trigger</h2>
       <div class="row">
-        <input id="gh_pat" type="password" placeholder="GitHub PAT (repo + workflow scope)" style="flex:1" />
-        <button class="green" onclick="savePat()">Save on Phone</button>
+        <input id="gh_pat" type="password" autocomplete="off" placeholder="GitHub PAT (workflow access)" aria-label="GitHub Personal Access Token" style="flex:1" />
+        <button class="green" onclick="savePat()">Save on phone</button>
       </div>
-      <div style="font-size:0.78rem; color:var(--muted);">
-        Stored locally in your phone browser only. Alpaca & SEC keys live safely in GitHub Repo Secrets.
-      </div>
-    </div>
+      <div class="hint">The token is stored only in this browser's localStorage. Configure TRADER_BUDGET_INR and TRADER_MAX_LOSS_INR as repository Actions secrets.</div>
+    </section>
 
-    <!-- 2. SCANNER -->
-    <div class="card">
-      <h2>2. Market Scanner</h2>
+    <section class="card">
+      <h2>2. Nifty 500 Scanner</h2>
       <div class="row">
-        <button onclick="dispatchAction('universe')">1. Universe</button>
-        <button onclick="dispatchAction('daily')">2. Daily Scan</button>
-        <input id="orb_time" type="text" value="10:15" style="width:75px" />
-        <button class="amber" onclick="dispatchAction('orb')">3. ORB</button>
+        <button onclick="dispatchAction('universe')">Universe</button>
+        <button onclick="dispatchAction('daily')">Daily scan</button>
+        <input id="orb_time" type="text" inputmode="numeric" value="09:45" aria-label="ORB cutoff in IST" style="width:78px" />
+        <button class="amber" onclick="dispatchAction('orb')">ORB</button>
       </div>
-      <div id="watchlist_pills" style="max-height:110px; overflow-y:auto;"></div>
-    </div>
+      <div id="watchlist_pills" aria-live="polite"></div>
+    </section>
 
-    <!-- 3. RESEARCH & ENTRY -->
-    <div class="card">
-      <h2>3. Catalyst & Entry Trigger</h2>
+    <section class="card">
+      <h2>3. NSE Filings & Entry</h2>
       <div class="row">
-        <input id="ticker" type="text" placeholder="TSLA" style="width:100px; text-transform:uppercase;" />
-        <button onclick="dispatchAction('research')">Run News + Entry</button>
+        <input id="ticker" type="text" placeholder="RELIANCE" aria-label="NSE ticker" maxlength="30" style="width:125px; text-transform:uppercase;" oninput="updateTvLink()" />
+        <button onclick="dispatchAction('research')">Research</button>
+        <a id="tv_link" class="tv" href="https://www.tradingview.com/chart/?symbol=NSE%3ARELIANCE" target="_blank" rel="noopener noreferrer">Chart ↗</a>
       </div>
-      <pre id="entry_out">No entry.json loaded yet.</pre>
-    </div>
+      <pre id="entry_out">Research a ticker for NSE corporate announcements, India news, and the 09:15–09:30 opening range.</pre>
+    </section>
 
-    <!-- 4. PLAN, TIME MACHINE & RISK -->
-    <div class="card">
-      <h2>4. Exit, Time Machine & Risk Gate</h2>
+    <section class="card">
+      <h2>4. INR Sizing, Odds & Risk Gate</h2>
       <div class="row">
-        <select id="target_r">
-          <option value="2R" selected>2R Target</option>
-          <option value="1R">1R Target</option>
+        <select id="target_r" aria-label="Target risk multiple">
+          <option value="2R" selected>2R target</option>
+          <option value="1R">1R target</option>
         </select>
-        <button class="green" onclick="dispatchAction('plan-and-size')">Run Plan → Odds → Size → Risk</button>
+        <button class="green" onclick="dispatchAction('plan-and-size')">Plan · 5k replays · size</button>
       </div>
-      <pre id="plan_out">No plan.json / risk.json loaded yet.</pre>
-    </div>
+      <div id="risk_verdict" class="status gate">Risk gate: awaiting data</div>
+      <pre id="plan_out">Plan uses delivery-only CNC sizing, cash budget and a ₹-denominated risk cap.</pre>
+    </section>
 
-    <!-- 5. EXECUTION & LOGS -->
-    <div class="card" style="grid-column: 1 / -1;">
-      <h2>5. Paper Execution, Alerts & Last Action Log</h2>
+    <section class="card" style="grid-column: 1 / -1;">
+      <h2>5. Alerts & Last Action Log</h2>
       <div class="row">
-        <button class="red" onclick="dispatchAction('execute-paper', true)">Submit Paper Order to Alpaca</button>
-        <button class="amber" onclick="dispatchAction('alerts')">Check Alerts</button>
-        <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" style="color:var(--blue); font-size:0.85rem;">View Live GitHub Actions Logs ↗</a>
+        <button class="amber" onclick="dispatchAction('alerts')">Check stop / target / 15:15 exit</button>
+        <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" rel="noopener noreferrer" class="tv">GitHub Action runs ↗</a>
       </div>
-      <pre id="log_out">Waiting for first run...</pre>
-    </div>
+      <pre id="log_out">Waiting for the first NSE scan...</pre>
+    </section>
   </div>
 
   <script>
@@ -100,23 +98,46 @@
 
     function savePat() {
       localStorage.setItem("gh_trader_pat", document.getElementById("gh_pat").value.trim());
-      setStatus("Saved GitHub token in mobile browser.");
+      setStatus("Saved GitHub token in this browser.");
     }
 
-    function setStatus(msg) {
-      document.getElementById("status_bar").textContent = msg;
+    function setStatus(message) {
+      document.getElementById("status_bar").textContent = message;
+    }
+
+    function updateTvLink() {
+      const symbol = document.getElementById("ticker").value.trim().toUpperCase() || "RELIANCE";
+      document.getElementById("tv_link").href = `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(symbol)}`;
     }
 
     async function fetchFile(path) {
       try {
-        const res = await fetch(`${path}?t=${Date.now()}`);
-        if (!res.ok) return null;
-        return path.endsWith(".json") ? await res.json() : await res.text();
-      } catch { return null; }
+        const response = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) return null;
+        return path.endsWith(".json") ? await response.json() : await response.text();
+      } catch {
+        return null;
+      }
+    }
+
+    function renderWatchlist(watchlist) {
+      const container = document.getElementById("watchlist_pills");
+      container.replaceChildren();
+      for (const hit of (watchlist?.hits || []).slice(0, 60)) {
+        if (!hit.symbol) continue;
+        const link = document.createElement("a");
+        link.className = "pill";
+        link.href = hit.tradingview || `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(hit.symbol)}`;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = `${hit.symbol} ₹${hit.price ?? "—"}`;
+        link.title = `${(hit.setups || []).join(", ")} · ₹${hit.turnover_cr ?? "—"} Cr turnover`;
+        container.appendChild(link);
+      }
     }
 
     async function loadState() {
-      setStatus("Loading latest trader/*.json from GitHub Pages...");
+      setStatus("Syncing trader state from GitHub Pages...");
       const [watchlist, entry, plan, tm, orders, risk, lastLog] = await Promise.all([
         fetchFile("trader/watchlist.json"),
         fetchFile("trader/entry.json"),
@@ -124,64 +145,57 @@
         fetchFile("trader/timemachine.json"),
         fetchFile("trader/orders.json"),
         fetchFile("trader/state/risk.json"),
-        fetchFile("trader/logs/last_run.txt"),
+        fetchFile("trader/logs/last_run.txt")
       ]);
-
-      const pills = document.getElementById("watchlist_pills");
-      pills.innerHTML = "";
-      const hits = watchlist?.hits || watchlist?.results || watchlist?.symbols || [];
-      if (Array.isArray(hits)) {
-        hits.slice(0, 40).forEach(h => {
-          const sym = typeof h === "string" ? h : (h.symbol || h.ticker);
-          if (!sym) return;
-          const span = document.createElement("span");
-          span.className = "pill";
-          span.textContent = sym;
-          span.onclick = () => { document.getElementById("ticker").value = sym; };
-          pills.appendChild(span);
-        });
-      }
-
+      renderWatchlist(watchlist);
       if (entry) document.getElementById("entry_out").textContent = JSON.stringify(entry, null, 2);
-      if (plan || risk || orders) {
-        document.getElementById("plan_out").textContent = JSON.stringify({ plan, timemachine_verdict: tm?.verdict || tm, risk, orders }, null, 2);
+      if (plan || tm || orders || risk) {
+        const gate = document.getElementById("risk_verdict");
+        gate.textContent = `Risk gate: ${risk?.verdict || "awaiting data"}`;
+        gate.style.color = risk?.verdict === "PASS" ? "var(--green)" : risk?.verdict === "BLOCK" ? "var(--red)" : "var(--amber)";
+        document.getElementById("plan_out").textContent = JSON.stringify({ plan, timemachine: tm, risk, cnc_orders: orders }, null, 2);
       }
       if (lastLog) document.getElementById("log_out").textContent = lastLog;
-      setStatus("Data synced (" + new Date().toLocaleTimeString() + ")");
+      setStatus(`Synced ${watchlist?.updated_ist || new Date().toLocaleTimeString()} · latest state may require a Pages redeploy.`);
     }
 
-    async function dispatchAction(action, askConfirm = false) {
-      if (askConfirm && !confirm("Trigger Alpaca paper order via GitHub Actions?")) return;
-      const pat = localStorage.getItem("gh_trader_pat");
-      if (!pat) return alert("Paste your GitHub Personal Access Token in Box 1 first.");
-
+    async function dispatchAction(action) {
+      const token = localStorage.getItem("gh_trader_pat");
+      if (!token) {
+        alert("Save your GitHub Personal Access Token in Box 1 first.");
+        return;
+      }
       const ticker = document.getElementById("ticker").value.trim().toUpperCase();
-      if (action === "research" && !ticker) return alert("Enter a ticker symbol first.");
-
-      setStatus(`Dispatching '${action}' to GitHub Actions...`);
-      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
-        method: "POST",
-        headers: {
-          "Authorization": `Bearer ${pat}`,
-          "Accept": "application/vnd.github+json",
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          ref: "main",
-          inputs: {
-            action,
-            ticker,
-            at_time: document.getElementById("orb_time").value.trim() || "10:15",
-            target_r: document.getElementById("target_r").value
-          }
-        })
-      });
-
-      if (res.status === 204) {
-        setStatus(`Triggered '${action}'! GitHub Actions takes ~30-60s to finish and redeploy Pages. Tap Reload Data shortly.`);
-      } else {
-        const err = await res.text();
-        setStatus(`Error (${res.status}): ${err}`);
+      if (action === "research" && !ticker) {
+        alert("Enter an NSE ticker first (for example HAL, BEL, or RELIANCE).");
+        return;
+      }
+      setStatus(`Triggering '${action}' on GitHub Actions...`);
+      try {
+        const response = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+          method: "POST",
+          headers: {
+            "Authorization": `Bearer ${token}`,
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            ref: "main",
+            inputs: {
+              action,
+              ticker,
+              at_time: document.getElementById("orb_time").value.trim() || "09:45",
+              target_r: document.getElementById("target_r").value
+            }
+          })
+        });
+        if (response.status === 204) {
+          setStatus(`Triggered '${action}'. Wait for the Action and Pages deployment, then reload data.`);
+        } else {
+          setStatus(`GitHub API error (${response.status}): ${(await response.text()).slice(0, 300)}`);
+        }
+      } catch (error) {
+        setStatus(`Could not trigger GitHub Actions: ${error.message}`);
       }
     }
 
