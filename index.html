@@ -145,6 +145,18 @@
       } catch { return null; }
     }
 
+    function findNum(obj, patterns) {
+      if (!obj || typeof obj !== "object") return null;
+      for (const [k, v] of Object.entries(obj)) {
+        if (typeof v === "number" && patterns.some(p => k.toLowerCase().includes(p))) return v;
+        if (v && typeof v === "object") {
+          const nested = findNum(v, patterns);
+          if (nested !== null) return nested;
+        }
+      }
+      return null;
+    }
+
     function renderEntryCard(entry) {
       const box = document.getElementById("entry_visual");
       if (!entry) return;
@@ -200,14 +212,14 @@
       const verdict = (risk?.verdict || risk?.status || (risk?.passed ? "PASS" : "PENDING")).toUpperCase();
       const badgeClass = verdict === "PASS" ? "badge-pass" : (verdict === "BLOCK" || verdict === "FAIL" ? "badge-block" : "badge-warn");
 
-      const entryPx = plan?.entry_price ?? plan?.entry ?? plan?.levels?.entry ?? orders?.entry_price ?? orders?.price ?? entry?.trigger_price ?? entry?.latest_price ?? "—";
-      const stopPx = plan?.stop_loss ?? plan?.stop ?? plan?.stop_price ?? plan?.levels?.stop ?? plan?.levels?.stop_loss ?? orders?.stop_loss ?? orders?.stop_price ?? "—";
-      const targetPx = plan?.target_price ?? plan?.target ?? plan?.levels?.target ?? plan?.levels?.target_price ?? orders?.target_price ?? "—";
+      const entryPx = findNum(plan, ["entry"]) ?? findNum(orders, ["entry", "price"]) ?? entry?.trigger_price ?? entry?.latest_price ?? "—";
+      const stopPx = findNum(plan, ["stop", "sl"]) ?? findNum(orders, ["stop", "sl"]) ?? "—";
+      const targetPx = findNum(plan, ["target", "tp", "take_profit"]) ?? findNum(orders, ["target", "tp"]) ?? "—";
 
       const ord = Array.isArray(orders) ? orders[0] : (orders?.order || orders?.orders?.[0] || orders);
       const qty = risk?.qty ?? risk?.quantity ?? risk?.shares ?? ord?.quantity ?? ord?.qty ?? ord?.shares ?? plan?.quantity ?? plan?.qty ?? 0;
       const cap = risk?.capital_required_inr ?? risk?.capital_inr ?? risk?.notional_inr ?? ord?.capital_required_inr ?? ord?.notional_inr ?? (typeof entryPx === "number" && qty ? +(entryPx * qty).toFixed(2) : 0);
-      const maxLoss = risk?.max_loss_inr ?? risk?.risk_inr ?? ord?.max_loss_inr ?? ord?.risk_inr ?? (typeof entryPx === "number" && typeof stopPx === "number" && qty ? +((entryPx - stopPx) * qty).toFixed(2) : 0);
+      const maxLoss = findNum(risk, ["loss", "risk_inr"]) ?? findNum(ord, ["loss", "risk_inr"]) ?? (typeof entryPx === "number" && typeof stopPx === "number" && qty ? +(Math.abs(entryPx - stopPx) * qty).toFixed(2) : 0);
 
       const winPct = tm?.target_first_pct ?? tm?.probabilities?.target_first_pct ?? tm?.target_pct ?? "—";
       const stopPct = tm?.stop_first_pct ?? tm?.probabilities?.stop_first_pct ?? tm?.stop_pct ?? "—";
