@@ -21,12 +21,11 @@
     button { background: var(--blue); color: white; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
     button.green { background: var(--green); color: #052e16; }
     button.amber { background: var(--amber); color: #451a03; }
+    button.ghost { background: var(--panel); color: var(--text); border: 1px solid var(--border); font-size: 0.78rem; padding: 6px 10px; }
     .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: var(--panel); border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; cursor: pointer; }
     .pill:hover { border-color: var(--blue); color: var(--blue); }
     .status { font-size: 0.82rem; color: var(--amber); margin-bottom: 10px; }
     a.tv { color: var(--green); font-size: 0.85rem; text-decoration: none; font-weight: 600; }
-
-    /* Clean Visual Output Boxes */
     .visual-box { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-top: 6px; }
     .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; }
     .badge-pass { background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid #22c55e; }
@@ -36,13 +35,12 @@
     .metric { background: var(--card); padding: 7px 8px; border-radius: 6px; border: 1px solid var(--border); }
     .metric span { display: block; font-size: 0.7rem; color: var(--muted); }
     .metric strong { font-size: 0.9rem; color: var(--text); }
-    .news-list { list-style: none; padding: 0; margin: 8px 0 0; max-height: 210px; overflow-y: auto; }
+    .news-list { list-style: none; padding: 0; margin: 8px 0 0; max-height: 200px; overflow-y: auto; }
     .news-list li { padding: 7px 0; border-bottom: 1px solid #1e293b; font-size: 0.82rem; line-height: 1.35; }
     .news-list li:last-child { border-bottom: none; }
     .news-list a { color: #e2e8f0; text-decoration: none; }
-    .news-list a:hover { color: var(--blue); text-decoration: underline; }
     .news-meta { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
-    pre { background: var(--panel); border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 220px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
+    pre { background: var(--panel); border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 240px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
   </style>
 </head>
 <body>
@@ -58,14 +56,14 @@
       <h2>1. Mobile GitHub Trigger</h2>
       <div class="row">
         <input id="gh_pat" type="password" placeholder="GitHub PAT (Actions: Read & Write)" style="flex:1" />
-        <button class="green" onclick="savePat()">Save on phone</button>
+        <button class="green" onclick="savePat()">Save</button>
       </div>
       <div style="font-size:0.78rem; color:var(--muted);">
-        The token is stored only in this browser's localStorage. Configure <code>TRADER_BUDGET_INR</code> and <code>TRADER_MAX_LOSS_INR</code> as repository Actions secrets.
+        Stored on this phone only. Uses <code>TRADER_BUDGET_INR</code> &amp; <code>TRADER_MAX_LOSS_INR</code> secrets.
       </div>
     </div>
 
-    <!-- 2. SCANNER -->
+    <!-- 2. NIFTY 500 SCANNER -->
     <div class="card">
       <h2>2. Nifty 500 Scanner</h2>
       <div class="row">
@@ -77,37 +75,46 @@
       <div id="watchlist_pills" style="max-height:115px; overflow-y:auto;"></div>
     </div>
 
-    <!-- 3. CLEAN RESEARCH & ENTRY CARD -->
+    <!-- 3. RESEARCH & ENTRY -->
     <div class="card">
-      <h2>3. NSE Filings & Entry</h2>
+      <h2>3. NSE Filings &amp; Entry</h2>
       <div class="row">
-        <input id="ticker" type="text" placeholder="RELIANCE" style="width:115px; text-transform:uppercase;" oninput="updateTvLink()" />
+        <input id="ticker" type="text" placeholder="MOTHERSON" style="width:120px; text-transform:uppercase;" oninput="updateTvLink()" />
         <button onclick="dispatchAction('research')">Research</button>
-        <a id="tv_link" class="tv" href="https://www.tradingview.com/chart/?symbol=NSE%3ARELIANCE" target="_blank">Chart ↗</a>
+        <a id="tv_link" class="tv" href="https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON" target="_blank">Chart ↗</a>
       </div>
       <div id="entry_visual" class="visual-box">
-        <div style="color:var(--muted); font-size:0.82rem;">Tap a stock pill above and click Research to see entry levels & news headlines.</div>
+        <div style="color:var(--muted); font-size:0.82rem;">Tap a stock pill above and click Research to check entry &amp; news.</div>
       </div>
     </div>
 
-    <!-- 4. CLEAN INR SIZING & ODDS CARD -->
+    <!-- 4. TIME MACHINE: STRATEGY & PROFIT SIMULATOR -->
     <div class="card">
-      <h2>4. INR Sizing, Odds & Risk Gate</h2>
+      <h2>4. Time Machine · Strategy &amp; Profit</h2>
       <div class="row">
-        <select id="target_r">
-          <option value="2R" selected>2R target</option>
-          <option value="1R">1R target</option>
+        <select id="sim_mode">
+          <option value="swing" selected>5–15d Swing</option>
+          <option value="orb">Intraday ORB</option>
         </select>
-        <button class="green" onclick="dispatchAction('plan-and-size')">Plan · 5k replays · size</button>
+        <select id="target_r">
+          <option value="2R" selected>2R Target</option>
+          <option value="1R">1R Target</option>
+        </select>
+        <input id="custom_entry" type="number" step="0.05" placeholder="Entry ₹" style="width:92px" />
+        <input id="custom_qty" type="number" placeholder="Qty" style="width:76px" />
+      </div>
+      <div class="row">
+        <button class="green" onclick="dispatchAction('plan-and-size')">Run 5k Replays</button>
+        <button class="ghost" onclick="loadMothersonPreset()">Fill MOTHERSON (23 @ ₹169.11)</button>
       </div>
       <div id="plan_visual" class="visual-box">
-        <div style="color:var(--muted); font-size:0.82rem;">Risk gate: awaiting data. Plan uses delivery-only CNC sizing, cash budget and a ₹-denominated risk cap.</div>
+        <div style="color:var(--muted); font-size:0.82rem;">Simulates 5,000 historical replays for your stock, strategy, and share quantity.</div>
       </div>
     </div>
 
     <!-- 5. ALERTS & LOGS -->
     <div class="card" style="grid-column: 1 / -1;">
-      <h2>5. Alerts & Last Action Log</h2>
+      <h2>5. Alerts &amp; Last Action Log</h2>
       <div class="row">
         <button class="amber" onclick="dispatchAction('alerts')">Check stop / target / 15:15 exit</button>
         <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" style="color:var(--blue); font-size:0.85rem;">GitHub Action runs ↗</a>
@@ -133,8 +140,18 @@
     }
 
     function updateTvLink() {
-      const sym = (document.getElementById("ticker").value.trim().toUpperCase()) || "RELIANCE";
+      const sym = (document.getElementById("ticker").value.trim().toUpperCase()) || "MOTHERSON";
       document.getElementById("tv_link").href = `https://www.tradingview.com/chart/?symbol=NSE%3A${encodeURIComponent(sym)}`;
+    }
+
+    function loadMothersonPreset() {
+      document.getElementById("ticker").value = "MOTHERSON";
+      document.getElementById("sim_mode").value = "swing";
+      document.getElementById("target_r").value = "2R";
+      document.getElementById("custom_entry").value = "169.11";
+      document.getElementById("custom_qty").value = "23";
+      updateTvLink();
+      setStatus("Loaded MOTHERSON (23 shares @ ₹169.11). Tap 'Run 5k Replays' to simulate.");
     }
 
     async function fetchFile(path) {
@@ -145,53 +162,32 @@
       } catch { return null; }
     }
 
-    function findNum(obj, patterns) {
-      if (!obj || typeof obj !== "object") return null;
-      for (const [k, v] of Object.entries(obj)) {
-        if (typeof v === "number" && patterns.some(p => k.toLowerCase().includes(p))) return v;
-        if (v && typeof v === "object") {
-          const nested = findNum(v, patterns);
-          if (nested !== null) return nested;
-        }
-      }
-      return null;
-    }
-
     function renderEntryCard(entry) {
       const box = document.getElementById("entry_visual");
       if (!entry) return;
-
       const sym = entry.symbol || "";
       if (sym && !document.getElementById("ticker").value) {
         document.getElementById("ticker").value = sym;
         updateTvLink();
       }
-
-      const isTriggered = entry.triggered === true || entry.status === "TRIGGERED";
+      const isTriggered = entry.triggered === true;
       const badgeClass = isTriggered ? "badge-pass" : "badge-warn";
       const badgeText = isTriggered ? "Triggered — Breakout Confirmed" : "Not Triggered — Waiting";
+      const orHigh = entry.opening_range?.high ?? "—";
+      const orLow = entry.opening_range?.low ?? "—";
+      const ltp = entry.latest_price ?? "—";
+      const items = entry.news?.google_news_india?.items || [];
 
-      const orHigh = entry.opening_range?.high ?? entry.or_high ?? "—";
-      const orLow = entry.opening_range?.low ?? entry.or_low ?? "—";
-      const ltp = entry.latest_price ?? entry.entry_price ?? "—";
-
-      const nseItems = entry.news?.nse_corporate_announcements?.items || [];
-      const googleItems = entry.news?.google_news_india?.items || entry.headlines || [];
-      const allNews = [
-        ...nseItems.map(i => ({ title: i.title || i.desc || "NSE Filing", link: i.link || i.url || "#", source: "NSE Filing", published: i.time || "" })),
-        ...googleItems.map(i => ({ title: i.title, link: i.link || i.url || "#", source: i.source || "News", published: (i.published || i.time || "").slice(0, 16) }))
-      ];
-
-      const newsHtml = allNews.length
-        ? `<ul class="news-list">${allNews.slice(0, 6).map(n => `
+      const newsHtml = items.length
+        ? `<ul class="news-list">${items.slice(0, 6).map(n => `
             <li>
               <a href="${n.link}" target="_blank" rel="noopener">${n.title}</a>
-              <div class="news-meta">${n.source}${n.published ? " · " + n.published : ""}</div>
+              <div class="news-meta">${n.source || "News"} · ${(n.published || "").slice(0, 16)}</div>
             </li>`).join("")}</ul>`
-        : `<div style="color:var(--muted); font-size:0.8rem; margin-top:6px;">No recent headlines returned.</div>`;
+        : `<div style="color:var(--muted); font-size:0.8rem; margin-top:6px;">No recent headlines.</div>`;
 
       box.innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
           <strong style="font-size:1rem;">${sym}</strong>
           <span class="badge ${badgeClass}">${badgeText}</span>
         </div>
@@ -200,54 +196,44 @@
           <div class="metric"><span>OR High (09:30)</span><strong>₹${orHigh}</strong></div>
           <div class="metric"><span>OR Low (09:15)</span><strong>₹${orLow}</strong></div>
         </div>
-        <div style="font-size:0.75rem; color:var(--blue); font-weight:600; text-transform:uppercase; margin-top:4px;">Latest Catalysts & Headlines</div>
         ${newsHtml}
       `;
     }
 
-    function renderPlanCard(plan, tm, risk, orders, entry) {
+    function renderPlanCard(plan, tm, risk, orders) {
       const box = document.getElementById("plan_visual");
-      if (!plan && !risk && !orders) return;
+      if (!plan && !tm) return;
 
-      const verdict = (risk?.verdict || risk?.status || (risk?.passed ? "PASS" : "PENDING")).toUpperCase();
-      const badgeClass = verdict === "PASS" ? "badge-pass" : (verdict === "BLOCK" || verdict === "FAIL" ? "badge-block" : "badge-warn");
-
-      const entryPx = findNum(plan, ["entry"]) ?? findNum(orders, ["entry", "price"]) ?? entry?.trigger_price ?? entry?.latest_price ?? "—";
-      const stopPx = findNum(plan, ["stop", "sl"]) ?? findNum(orders, ["stop", "sl"]) ?? "—";
-      const targetPx = findNum(plan, ["target", "tp", "take_profit"]) ?? findNum(orders, ["target", "tp"]) ?? "—";
-
-      const ord = Array.isArray(orders) ? orders[0] : (orders?.order || orders?.orders?.[0] || orders);
-      const qty = risk?.qty ?? risk?.quantity ?? risk?.shares ?? ord?.quantity ?? ord?.qty ?? ord?.shares ?? plan?.quantity ?? plan?.qty ?? 0;
-      const cap = risk?.capital_required_inr ?? risk?.capital_inr ?? risk?.notional_inr ?? ord?.capital_required_inr ?? ord?.notional_inr ?? (typeof entryPx === "number" && qty ? +(entryPx * qty).toFixed(2) : 0);
-      const maxLoss = findNum(risk, ["loss", "risk_inr"]) ?? findNum(ord, ["loss", "risk_inr"]) ?? (typeof entryPx === "number" && typeof stopPx === "number" && qty ? +(Math.abs(entryPx - stopPx) * qty).toFixed(2) : 0);
-
-      const winPct = tm?.target_first_pct ?? tm?.probabilities?.target_first_pct ?? tm?.target_pct ?? "—";
-      const stopPct = tm?.stop_first_pct ?? tm?.probabilities?.stop_first_pct ?? tm?.stop_pct ?? "—";
-      const tmNote = tm?.verdict ?? tm?.summary ?? tm?.interpretation ?? "";
-
-      const reasonsList = risk?.reasons || risk?.checks?.filter(c => !c.passed).map(c => c.message) || [];
-      const reasonsHtml = reasonsList.length
-        ? `<div style="color:#f87171; font-size:0.78rem; margin-top:6px;">• ${reasonsList.join("<br>• ")}</div>`
-        : "";
+      const verdict = (risk?.verdict || "PASS").toUpperCase();
+      const badgeClass = verdict === "PASS" ? "badge-pass" : "badge-block";
+      const ep = plan?.entry_price ?? tm?.entry_price ?? "—";
+      const sp = plan?.stop_loss ?? tm?.stop_loss ?? "—";
+      const tp = plan?.target_price ?? tm?.target_price ?? "—";
+      const qty = risk?.qty ?? orders?.quantity ?? tm?.qty ?? 0;
+      const cap = risk?.capital_required_inr ?? orders?.capital_required_inr ?? 0;
+      const maxLoss = risk?.max_loss_inr ?? tm?.stop_loss_inr ?? 0;
+      const winProfit = tm?.win_profit_inr ?? 0;
+      const expPnl = tm?.expected_pnl_inr ?? 0;
+      const winPct = tm?.target_first_pct ?? "—";
+      const stopPct = tm?.stop_first_pct ?? "—";
 
       box.innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <strong>${plan?.symbol || risk?.symbol || ord?.symbol || ""} (CNC Cash)</strong>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:4px;">
+          <strong>${plan?.symbol || tm?.symbol || ""} · ${tm?.strategy || "Swing"}</strong>
           <span class="badge ${badgeClass}">Risk Gate: ${verdict}</span>
         </div>
         <div class="metrics">
-          <div class="metric"><span>Entry</span><strong>₹${entryPx}</strong></div>
-          <div class="metric"><span>Stop-Loss</span><strong>₹${stopPx}</strong></div>
-          <div class="metric"><span>Target</span><strong>₹${targetPx}</strong></div>
+          <div class="metric"><span>Entry</span><strong>₹${ep}</strong></div>
+          <div class="metric"><span>Stop-Loss</span><strong>₹${sp}</strong></div>
+          <div class="metric"><span>Target</span><strong>₹${tp}</strong></div>
           <div class="metric"><span>CNC Qty</span><strong>${qty} sh</strong></div>
           <div class="metric"><span>Capital Req.</span><strong>₹${Number(cap).toLocaleString("en-IN")}</strong></div>
-          <div class="metric"><span>Max Loss</span><strong>₹${Number(maxLoss).toLocaleString("en-IN")}</strong></div>
+          <div class="metric"><span>Target Profit</span><strong style="color:#4ade80;">+₹${Number(winProfit).toLocaleString("en-IN")}</strong></div>
+          <div class="metric"><span>Max Stop Loss</span><strong style="color:#f87171;">-₹${Number(maxLoss).toLocaleString("en-IN")}</strong></div>
+          <div class="metric"><span>5k Win Odds</span><strong style="color:#4ade80;">${winPct}% vs ${stopPct}%</strong></div>
+          <div class="metric"><span>Expected Edge</span><strong style="color:${expPnl >= 0 ? '#4ade80' : '#f87171'};">${expPnl >= 0 ? '+' : ''}₹${expPnl}</strong></div>
         </div>
-        <div style="font-size:0.8rem; color:var(--muted);">
-          5k Replays: <strong style="color:#4ade80;">${winPct}% Target</strong> vs <strong style="color:#f87171;">${stopPct}% Stop</strong>
-          ${tmNote ? ` · <em>${tmNote}</em>` : ""}
-        </div>
-        ${reasonsHtml}
+        <div style="font-size:0.8rem; color:var(--muted);">${tm?.verdict || ""}</div>
       `;
     }
 
@@ -265,20 +251,21 @@
 
       const pills = document.getElementById("watchlist_pills");
       pills.innerHTML = "";
-      const hits = watchlist?.hits || [];
-      hits.slice(0, 45).forEach(h => {
+      (watchlist?.hits || []).slice(0, 45).forEach(h => {
         const span = document.createElement("span");
         span.className = "pill";
         span.textContent = `${h.symbol} ₹${h.price}`;
         span.onclick = () => {
           document.getElementById("ticker").value = h.symbol;
+          document.getElementById("custom_entry").value = "";
+          document.getElementById("custom_qty").value = "";
           updateTvLink();
         };
         pills.appendChild(span);
       });
 
       renderEntryCard(entry);
-      renderPlanCard(plan, tm, risk, orders, entry);
+      renderPlanCard(plan, tm, risk, orders);
       if (lastLog) document.getElementById("log_out").textContent = lastLog;
       setStatus(`Synced (${watchlist?.updated_ist || new Date().toLocaleTimeString()})`);
     }
@@ -286,9 +273,10 @@
     async function dispatchAction(action) {
       const pat = localStorage.getItem("gh_trader_pat");
       if (!pat) return alert("Paste your GitHub Personal Access Token in Box 1 first.");
-
       const ticker = document.getElementById("ticker").value.trim().toUpperCase();
-      if (action === "research" && !ticker) return alert("Enter an NSE ticker symbol first (e.g. TCS, HAL, RELIANCE).");
+      if ((action === "research" || action === "plan-and-size") && !ticker) {
+        return alert("Enter an NSE ticker symbol first (e.g. MOTHERSON).");
+      }
 
       setStatus(`Triggering '${action}' on GitHub Actions...`);
       const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
@@ -304,7 +292,10 @@
             action,
             ticker,
             at_time: document.getElementById("orb_time").value.trim() || "09:45",
-            target_r: document.getElementById("target_r").value
+            target_r: document.getElementById("target_r").value,
+            custom_entry: document.getElementById("custom_entry").value || "0",
+            custom_qty: document.getElementById("custom_qty").value || "0",
+            sim_mode: document.getElementById("sim_mode").value
           }
         })
       });
