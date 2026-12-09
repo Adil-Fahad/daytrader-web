@@ -3,207 +3,189 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Day-Trader Skill Hub</title>
+  <title>Day-Trader Mobile Hub</title>
   <style>
     :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --green:#22c55e; --red:#ef4444; --blue:#3b82f6; --amber:#f59e0b; }
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
-    body { margin: 0; background: var(--bg); color: var(--text); padding: 14px; max-width: 1100px; margin-inline: auto; }
-    h1 { font-size: 1.25rem; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 14px; max-width: 1050px; margin-inline: auto; }
+    h1 { font-size: 1.2rem; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
-    .card h2 { font-size: 0.95rem; margin: 0 0 10px; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
+    .card h2 { font-size: 0.9rem; margin: 0 0 10px; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
     .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
     input, select { background: #0f172a; border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; }
     button { background: var(--blue); color: white; border: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
-    button:hover { opacity: 0.9; }
-    button:disabled { opacity: 0.45; cursor: wait; }
     button.green { background: var(--green); color: #052e16; }
     button.amber { background: var(--amber); color: #451a03; }
     button.red { background: var(--red); }
-    pre { background: #020617; border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 260px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
-    .pill { display: inline-block; padding: 4px 8px; margin: 3px; background: #0f172a; border: 1px solid var(--border); border-radius: 999px; font-size: 0.8rem; cursor: pointer; }
+    pre { background: #020617; border: 1px solid var(--border); padding: 10px; border-radius: 6px; font-size: 0.78rem; overflow-x: auto; max-height: 240px; white-space: pre-wrap; color: #cbd5e1; margin: 6px 0 0; }
+    .pill { display: inline-block; padding: 5px 9px; margin: 3px; background: #0f172a; border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; cursor: pointer; }
     .pill:hover { border-color: var(--blue); color: var(--blue); }
-    label { font-size: 0.78rem; color: var(--muted); display: block; margin-bottom: 2px; }
-    .field { flex: 1; min-width: 120px; }
+    .status { font-size: 0.82rem; color: var(--amber); margin-bottom: 8px; }
   </style>
 </head>
 <body>
   <h1>
-    <span>Day-Trader Skill Control Center</span>
-    <button onclick="refreshState()">Refresh State</button>
+    <span>Day-Trader Mobile Hub</span>
+    <button onclick="loadState()">Reload Data</button>
   </h1>
+  <div id="status_bar" class="status">Ready.</div>
 
   <div class="grid">
-    <!-- 1. CONFIG & FREE APIS -->
+    <!-- 1. MOBILE GITHUB TOKEN -->
     <div class="card">
-      <h2>1. Config & Free Alpaca Paper Keys</h2>
+      <h2>1. Mobile Action Trigger Setup</h2>
       <div class="row">
-        <div class="field"><label>Budget ($)</label><input id="budget" type="number" value="5000" style="width:100%"></div>
-        <div class="field"><label>Max Loss/Trade ($)</label><input id="max_loss" type="number" value="50" style="width:100%"></div>
-        <div class="field"><label>Cash Buffer %</label><input id="buffer" type="number" value="10" style="width:100%"></div>
+        <input id="gh_pat" type="password" placeholder="GitHub PAT (repo + workflow scope)" style="flex:1" />
+        <button class="green" onclick="savePat()">Save on Phone</button>
       </div>
-      <div class="row">
-        <div class="field"><label>SEC User-Agent (Required for EDGAR)</label><input id="sec_ua" type="text" placeholder="Adil Qureshi you@email.com" style="width:100%"></div>
+      <div style="font-size:0.78rem; color:var(--muted);">
+        Stored locally in your phone browser only. Alpaca & SEC keys live safely in GitHub Repo Secrets.
       </div>
-      <div class="row">
-        <div class="field"><label>Alpaca Paper Key (Optional)</label><input id="alp_key" type="password" placeholder="PK..." style="width:100%"></div>
-        <div class="field"><label>Alpaca Secret Key</label><input id="alp_sec" type="password" placeholder="..." style="width:100%"></div>
-      </div>
-      <button class="green" onclick="saveConfig()">Save Config</button>
     </div>
 
     <!-- 2. SCANNER -->
     <div class="card">
-      <h2>2. Market Scanner (Free Yahoo/Nasdaq)</h2>
+      <h2>2. Market Scanner</h2>
       <div class="row">
-        <button onclick="runScan('universe', this)">1. Universe</button>
-        <button onclick="runScan('daily', this)">2. Daily Scan</button>
-        <input id="orb_time" type="text" placeholder="10:15 (ET)" style="width:95px" />
-        <button class="amber" onclick="runScan('orb', this)">3. ORB Scan</button>
+        <button onclick="dispatchAction('universe')">1. Universe</button>
+        <button onclick="dispatchAction('daily')">2. Daily Scan</button>
+        <input id="orb_time" type="text" value="10:15" style="width:75px" />
+        <button class="amber" onclick="dispatchAction('orb')">3. ORB</button>
       </div>
-      <div id="watchlist_pills" style="max-height:110px; overflow-y:auto; margin-bottom:6px;"></div>
-      <pre id="scan_out">Click Daily Scan or ORB Scan to load tickers...</pre>
+      <div id="watchlist_pills" style="max-height:110px; overflow-y:auto;"></div>
     </div>
 
-    <!-- 3. NEWS & ENTRY -->
+    <!-- 3. RESEARCH & ENTRY -->
     <div class="card">
-      <h2>3. Catalyst Check & Entry Trigger</h2>
+      <h2>3. Catalyst & Entry Trigger</h2>
       <div class="row">
         <input id="ticker" type="text" placeholder="TSLA" style="width:100px; text-transform:uppercase;" />
-        <button onclick="runResearch(this)">Check News + Entry (--write)</button>
+        <button onclick="dispatchAction('research')">Run News + Entry</button>
       </div>
-      <pre id="research_out">Pick a ticker from scanner hits above...</pre>
+      <pre id="entry_out">No entry.json loaded yet.</pre>
     </div>
 
-    <!-- 4. EXIT, TIME MACHINE, BUDGET, RISK -->
+    <!-- 4. PLAN, TIME MACHINE & RISK -->
     <div class="card">
-      <h2>4. Plan, Time Machine & Risk Gate</h2>
+      <h2>4. Exit, Time Machine & Risk Gate</h2>
       <div class="row">
         <select id="target_r">
-          <option value="2R" selected>Target 2R</option>
-          <option value="1R">Target 1R</option>
+          <option value="2R" selected>2R Target</option>
+          <option value="1R">1R Target</option>
         </select>
-        <button class="green" onclick="runPlanSize(this)">Run Exit → TimeMachine → Size → Risk</button>
+        <button class="green" onclick="dispatchAction('plan-and-size')">Run Plan → Odds → Size → Risk</button>
       </div>
-      <pre id="plan_out">Generates plan.json, 10k Monte Carlo odds, orders.json & PASS/BLOCK verdict...</pre>
+      <pre id="plan_out">No plan.json / risk.json loaded yet.</pre>
     </div>
 
-    <!-- 5. BROKER & ALERTS -->
+    <!-- 5. EXECUTION & LOGS -->
     <div class="card" style="grid-column: 1 / -1;">
-      <h2>5. Paper Bracket Execution & Intraday Alerts</h2>
+      <h2>5. Paper Execution, Alerts & Last Action Log</h2>
       <div class="row">
-        <button class="red" onclick="executeOrder(this)">Submit Bracket Order to Alpaca Paper</button>
-        <button onclick="runAlert('add', this)">Arm Stop/Target/15:55 Alerts</button>
-        <button class="amber" onclick="runAlert('check', this)">Check Alerts Now</button>
+        <button class="red" onclick="dispatchAction('execute-paper', true)">Submit Paper Order to Alpaca</button>
+        <button class="amber" onclick="dispatchAction('alerts')">Check Alerts</button>
+        <a href="https://github.com/Adil-Fahad/daytrader-web/actions" target="_blank" style="color:var(--blue); font-size:0.85rem;">View Live GitHub Actions Logs ↗</a>
       </div>
-      <pre id="exec_out">Ready. Ensure Risk Gate prints PASS before submitting paper order.</pre>
+      <pre id="log_out">Waiting for first run...</pre>
     </div>
   </div>
 
   <script>
-    async function api(url, opts = {}) {
-      const res = await fetch(url, opts);
-      return await res.json();
+    const OWNER = "Adil-Fahad";
+    const REPO = "daytrader-web";
+    const WORKFLOW = "trader.yml";
+
+    document.getElementById("gh_pat").value = localStorage.getItem("gh_trader_pat") || "";
+
+    function savePat() {
+      localStorage.setItem("gh_trader_pat", document.getElementById("gh_pat").value.trim());
+      setStatus("Saved GitHub token in mobile browser.");
     }
 
-    async function refreshState() {
-      const st = await api('/api/state');
-      if (st.config) {
-        document.getElementById('budget').value = st.config.budget ?? 5000;
-        document.getElementById('max_loss').value = st.config.max_loss_per_trade_usd ?? 50;
-        document.getElementById('buffer').value = st.config.cash_buffer_pct ?? 10;
-        document.getElementById('sec_ua').value = st.config.sec_user_agent ?? '';
-        document.getElementById('alp_key').value = st.config.alpaca_api_key ?? '';
-        document.getElementById('alp_sec').value = st.config.alpaca_secret_key ?? '';
-      }
-      const pills = document.getElementById('watchlist_pills');
-      pills.innerHTML = '';
-      const hits = st.watchlist?.hits || st.watchlist?.results || st.watchlist?.symbols || [];
+    function setStatus(msg) {
+      document.getElementById("status_bar").textContent = msg;
+    }
+
+    async function fetchFile(path) {
+      try {
+        const res = await fetch(`${path}?t=${Date.now()}`);
+        if (!res.ok) return null;
+        return path.endsWith(".json") ? await res.json() : await res.text();
+      } catch { return null; }
+    }
+
+    async function loadState() {
+      setStatus("Loading latest trader/*.json from GitHub Pages...");
+      const [watchlist, entry, plan, tm, orders, risk, lastLog] = await Promise.all([
+        fetchFile("trader/watchlist.json"),
+        fetchFile("trader/entry.json"),
+        fetchFile("trader/plan.json"),
+        fetchFile("trader/timemachine.json"),
+        fetchFile("trader/orders.json"),
+        fetchFile("trader/state/risk.json"),
+        fetchFile("trader/logs/last_run.txt"),
+      ]);
+
+      const pills = document.getElementById("watchlist_pills");
+      pills.innerHTML = "";
+      const hits = watchlist?.hits || watchlist?.results || watchlist?.symbols || [];
       if (Array.isArray(hits)) {
         hits.slice(0, 40).forEach(h => {
-          const sym = typeof h === 'string' ? h : (h.symbol || h.ticker);
+          const sym = typeof h === "string" ? h : (h.symbol || h.ticker);
           if (!sym) return;
-          const span = document.createElement('span');
-          span.className = 'pill';
+          const span = document.createElement("span");
+          span.className = "pill";
           span.textContent = sym;
-          span.onclick = () => { document.getElementById('ticker').value = sym; };
+          span.onclick = () => { document.getElementById("ticker").value = sym; };
           pills.appendChild(span);
         });
       }
-      if (st.orders || st.risk) {
-        document.getElementById('exec_out').textContent = JSON.stringify({ risk: st.risk, orders: st.orders }, null, 2);
+
+      if (entry) document.getElementById("entry_out").textContent = JSON.stringify(entry, null, 2);
+      if (plan || risk || orders) {
+        document.getElementById("plan_out").textContent = JSON.stringify({ plan, timemachine_verdict: tm?.verdict || tm, risk, orders }, null, 2);
+      }
+      if (lastLog) document.getElementById("log_out").textContent = lastLog;
+      setStatus("Data synced (" + new Date().toLocaleTimeString() + ")");
+    }
+
+    async function dispatchAction(action, askConfirm = false) {
+      if (askConfirm && !confirm("Trigger Alpaca paper order via GitHub Actions?")) return;
+      const pat = localStorage.getItem("gh_trader_pat");
+      if (!pat) return alert("Paste your GitHub Personal Access Token in Box 1 first.");
+
+      const ticker = document.getElementById("ticker").value.trim().toUpperCase();
+      if (action === "research" && !ticker) return alert("Enter a ticker symbol first.");
+
+      setStatus(`Dispatching '${action}' to GitHub Actions...`);
+      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+        method: "POST",
+        headers: {
+          "Authorization": `Bearer ${pat}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: {
+            action,
+            ticker,
+            at_time: document.getElementById("orb_time").value.trim() || "10:15",
+            target_r: document.getElementById("target_r").value
+          }
+        })
+      });
+
+      if (res.status === 204) {
+        setStatus(`Triggered '${action}'! GitHub Actions takes ~30-60s to finish and redeploy Pages. Tap Reload Data shortly.`);
+      } else {
+        const err = await res.text();
+        setStatus(`Error (${res.status}): ${err}`);
       }
     }
 
-    async function saveConfig() {
-      const payload = {
-        budget: parseFloat(document.getElementById('budget').value),
-        max_loss_per_trade_usd: parseFloat(document.getElementById('max_loss').value),
-        cash_buffer_pct: parseFloat(document.getElementById('buffer').value),
-        sec_user_agent: document.getElementById('sec_ua').value,
-        paper: true,
-        alpaca_api_key: document.getElementById('alp_key').value,
-        alpaca_secret_key: document.getElementById('alp_sec').value
-      };
-      const res = await api('/api/config', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
-      });
-      alert(res.ok ? 'Saved trader/config.json!' : 'Error saving config');
-    }
-
-    async function runScan(mode, btn) {
-      btn.disabled = true;
-      const out = document.getElementById('scan_out');
-      out.textContent = `Running ${mode} scan (may take 1-2 mins for daily)...`;
-      const at = encodeURIComponent(document.getElementById('orb_time').value);
-      const res = await api(`/api/scan/${mode}?at_time=${at}`, { method: 'POST' });
-      out.textContent = (res.stdout || '') + (res.stderr ? '\n' + res.stderr : '');
-      btn.disabled = false;
-      refreshState();
-    }
-
-    async function runResearch(btn) {
-      const sym = document.getElementById('ticker').value.trim();
-      if (!sym) return alert('Enter a ticker first');
-      btn.disabled = true;
-      const out = document.getElementById('research_out');
-      out.textContent = `Fetching news, SEC 8-Ks & 5-min entry bars for ${sym}...`;
-      const res = await api(`/api/research/${encodeURIComponent(sym)}`, { method: 'POST' });
-      out.textContent = `=== NEWS ===\n${res.news.stdout}\n=== ENTRY ===\n${res.entry.stdout}\n${res.entry.stderr}`;
-      btn.disabled = false;
-    }
-
-    async function runPlanSize(btn) {
-      btn.disabled = true;
-      const r = document.getElementById('target_r').value;
-      const out = document.getElementById('plan_out');
-      out.textContent = 'Running Exit → 10k Time Machine → Position Size → Risk Check...';
-      const res = await api(`/api/plan-and-size?target_r=${r}`, { method: 'POST' });
-      out.textContent =
-        `=== EXIT PLAN ===\n${res.exit.stdout}\n` +
-        `=== TIME MACHINE ===\n${res.timemachine.stdout}\n` +
-        `=== BUDGET SIZE ===\n${res.budget.stdout}\n` +
-        `=== RISK GATE ===\n${res.risk.stdout}`;
-      btn.disabled = false;
-      refreshState();
-    }
-
-    async function runAlert(action, btn) {
-      btn.disabled = true;
-      const res = await api(`/api/alerts/${action}`, { method: 'POST' });
-      document.getElementById('exec_out').textContent = res.stdout || res.stderr;
-      btn.disabled = false;
-    }
-
-    async function executeOrder(btn) {
-      if (!confirm('Send paper bracket order to Alpaca?')) return;
-      btn.disabled = true;
-      const res = await api('/api/execute-paper', { method: 'POST' });
-      document.getElementById('exec_out').textContent = JSON.stringify(res, null, 2);
-      btn.disabled = false;
-    }
-
-    refreshState();
+    loadState();
   </script>
 </body>
 </html>
