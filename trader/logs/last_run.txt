@@ -1,5 +1,3 @@
-=== Action: daily (2026-12-09 15:34:26 IST) ===
-[2026-12-09 15:34:26 IST] Scanning 92 NSE cash equities on 3-month daily bars
-[2026-12-09 15:34:26 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
-[2026-12-09 15:34:26 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
-[2026-12-09 15:34:27 IST] Daily scan complete: 8 setups; watchlist sorted by turnover (₹ Cr)
+=== Action: research (2026-12-09 15:34:55 IST) ===
+[2026-12-09 15:34:56 IST] Researching OLAELEC: NSE announcements, India news, and 5-minute opening range
+[2026-12-09 15:35:16 IST] Research saved for OLAELEC; OR breakout triggered
