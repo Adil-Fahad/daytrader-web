@@ -1,9 +1,9 @@
-=== Action: plan-and-size (2026-12-09 16:31:58 IST) ===
-=== PLAN & TIME MACHINE (KOTYARK | 5-15d CNC Swing) ===
-Entry: ₹169.11 | Stop-Loss: ₹37.50 | Target (2R): ₹432.33
-CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹3,027.03 | Risk Gate: BLOCK
-5,000 Replays: 0.0% Target (+₹6,054.06) vs 0.0% Stop (-₹3,027.03) | Expected P&L: ₹+148.66 -> Negative/flat edge (₹148.66/trade)
-=== PLAN & TIME MACHINE (KOTYARK | 5-15d CNC Swing) ===
-Entry: ₹169.11 | Stop-Loss: ₹37.50 | Target (2R): ₹432.33
-CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹3,027.03 | Risk Gate: BLOCK
-5,000 Replays: 0.0% Target (+₹6,054.06) vs 0.0% Stop (-₹3,027.03) | Expected P&L: ₹+148.66 -> Negative/flat edge (₹148.66/trade)
+=== Action: plan-and-size (2026-12-09 16:36:02 IST) ===
+=== PLAN & TIME MACHINE (MOTHERSON | 5-15d CNC Swing) ===
+Entry: ₹35.00 | Stop-Loss: ₹33.95 | Target (2R): ₹37.10
+CNC Qty: 23 sh | Capital: ₹805.00 | Max Loss: ₹24.15 | Risk Gate: PASS
+5,000 Replays: 41.6% Target (+₹48.30) vs 51.1% Stop (-₹24.15) | Expected P&L: ₹+8.49 -> Negative/flat edge (₹8.49/trade)
+=== PLAN & TIME MACHINE (MOTHERSON | 5-15d CNC Swing) ===
+Entry: ₹35.00 | Stop-Loss: ₹33.95 | Target (2R): ₹37.10
+CNC Qty: 23 sh | Capital: ₹805.00 | Max Loss: ₹24.15 | Risk Gate: PASS
+5,000 Replays: 41.6% Target (+₹48.30) vs 51.1% Stop (-₹24.15) | Expected P&L: ₹+8.49 -> Negative/flat edge (₹8.49/trade)

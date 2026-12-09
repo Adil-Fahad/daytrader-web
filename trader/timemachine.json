@@ -1,16 +1,16 @@
 {
-  "symbol": "KOTYARK",
+  "symbol": "MOTHERSON",
   "strategy": "5-15d CNC Swing",
   "replays": 5000,
-  "entry_price": 169.11,
-  "stop_loss": 37.5,
-  "target_price": 432.33,
+  "entry_price": 35.0,
+  "stop_loss": 33.95,
+  "target_price": 37.1,
   "qty": 23,
-  "target_first_pct": 0.0,
-  "stop_first_pct": 0.0,
-  "neither_pct": 100.0,
-  "win_profit_inr": 6054.06,
-  "stop_loss_inr": 3027.03,
-  "expected_pnl_inr": 148.66,
-  "verdict": "Negative/flat edge (\u20b9148.66/trade)"
+  "target_first_pct": 41.6,
+  "stop_first_pct": 51.1,
+  "neither_pct": 7.3,
+  "win_profit_inr": 48.3,
+  "stop_loss_inr": 24.15,
+  "expected_pnl_inr": 8.49,
+  "verdict": "Negative/flat edge (\u20b98.49/trade)"
 }

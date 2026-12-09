@@ -1,8 +1,8 @@
 {
-  "symbol": "KOTYARK",
-  "entry_price": 169.11,
-  "stop_loss": 37.5,
-  "target_price": 432.33,
-  "risk_per_share": 131.61,
+  "symbol": "MOTHERSON",
+  "entry_price": 35.0,
+  "stop_loss": 33.95,
+  "target_price": 37.1,
+  "risk_per_share": 1.05,
   "reward_risk": 2.0
 }
