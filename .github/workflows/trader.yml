@@ -1,13 +1,10 @@
 name: NSE Cash-Equity Trader
 
 on:
-  schedule:
-    - cron: "30 3 * * 1-5"
-    - cron: "15 4 * * 1-5"
   workflow_dispatch:
     inputs:
       action:
-        description: "NSE pipeline action"
+        description: "Action (universe, daily, orb, research, plan-and-size, alerts)"
         required: true
         default: "daily"
         type: choice
@@ -19,23 +16,44 @@ on:
           - plan-and-size
           - alerts
       ticker:
-        description: "NSE symbol for research"
+        description: "NSE ticker symbol (e.g. MOTHERSON, TCS, RELIANCE)"
         required: false
         default: ""
         type: string
       at_time:
-        description: "Opening-range scan cutoff (IST, HH:MM)"
+        description: "IST time for ORB scan (HH:MM)"
         required: false
         default: "09:45"
         type: string
       target_r:
-        description: "Reward/risk target"
+        description: "Reward multiple (1R or 2R)"
         required: false
         default: "2R"
         type: choice
         options:
-          - 1R
           - 2R
+          - 1R
+      custom_entry:
+        description: "Optional custom entry price (INR)"
+        required: false
+        default: "0"
+        type: string
+      custom_qty:
+        description: "Optional custom share quantity"
+        required: false
+        default: "0"
+        type: string
+      sim_mode:
+        description: "Time Machine strategy mode (swing or orb)"
+        required: false
+        default: "swing"
+        type: string
+
+  schedule:
+    # Mon-Fri at 09:45 IST (04:15 UTC) for ORB check
+    - cron: "15 4 * * 1-5"
+    # Mon-Fri at 15:45 IST (10:15 UTC) for post-close daily scan
+    - cron: "15 10 * * 1-5"
 
 permissions:
   contents: write
@@ -43,50 +61,76 @@ permissions:
   id-token: write
 
 concurrency:
-  group: nse-trader-${{ github.ref }}
+  group: "pages"
   cancel-in-progress: false
 
 jobs:
-  run-trader:
+  run-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - name: Checkout main
+      - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          ref: main
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Create runtime INR risk configuration
+      - name: Build temporary INR trader config from secrets
         env:
-          TRADER_BUDGET_INR: ${{ secrets.TRADER_BUDGET_INR }}
-          TRADER_MAX_LOSS_INR: ${{ secrets.TRADER_MAX_LOSS_INR }}
+          BUDGET: ${{ secrets.TRADER_BUDGET_INR }}
+          MAX_LOSS: ${{ secrets.TRADER_MAX_LOSS_INR }}
         run: |
-          mkdir -p trader/state trader/logs
+          mkdir -p trader trader/state trader/logs
           python - <<'PY'
           import json, os
-          config = {
-              "budget_inr": float(os.getenv("TRADER_BUDGET_INR") or "100000"),
-              "max_loss_per_trade_inr": float(os.getenv("TRADER_MAX_LOSS_INR") or "1000"),
-              "cash_buffer_pct": 10
+          budget = float(os.environ.get("BUDGET") or 100000)
+          max_loss = float(os.environ.get("MAX_LOSS") or 1000)
+          cfg = {
+              "budget_inr": budget,
+              "max_loss_per_trade_inr": max_loss,
+              "cash_buffer_pct": 10.0
           }
-          with open("trader/config.json", "w", encoding="utf-8") as output:
-              json.dump(config, output, indent=2)
+          with open("trader/config.json", "w", encoding="utf-8") as f:
+              json.dump(cfg, f, indent=2)
           PY
 
       - name: Run requested NSE action
         env:
-          ACTION: ${{ github.event.inputs.action || (github.event.schedule == '15 4 * * 1-5' && 'orb' || 'daily') }}
-          TICKER: ${{ github.event.inputs.ticker }}
-          AT_TIME: ${{ github.event.inputs.at_time || '09:45' }}
-          TARGET_R: ${{ github.event.inputs.target_r || '2R' }}
+          EVENT_NAME: ${{ github.event_name }}
+          IN_ACTION: ${{ github.event.inputs.action }}
+          IN_TICKER: ${{ github.event.inputs.ticker }}
+          IN_TIME: ${{ github.event.inputs.at_time }}
+          IN_TARGET: ${{ github.event.inputs.target_r }}
+          IN_ENTRY: ${{ github.event.inputs.custom_entry }}
+          IN_QTY: ${{ github.event.inputs.custom_qty }}
+          IN_MODE: ${{ github.event.inputs.sim_mode }}
         run: |
-          set -euo pipefail
+          ACTION="${IN_ACTION:-daily}"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            UTC_HR=$(date -u +%H)
+            if [ "$UTC_HR" = "04" ]; then
+              ACTION="orb"
+            else
+              ACTION="daily"
+            fi
+          fi
+
+          TICKER=$(echo "${IN_TICKER}" | tr '[:lower:]' '[:upper:]' | xargs)
+          AT_TIME="${IN_TIME:-09:45}"
+          TARGET_R="${IN_TARGET:-2R}"
+          CUSTOM_ENTRY="${IN_ENTRY:-0}"
+          CUSTOM_QTY="${IN_QTY:-0}"
+          SIM_MODE="${IN_MODE:-swing}"
+
           log_file="trader/logs/last_run.txt"
-          printf '=== Action: %s (%s IST) ===\n' "$ACTION" "$(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M:%S')" > "$log_file"
+          NOW_IST=$(TZ="Asia/Kolkata" date "+%Y-%m-%d %H:%M:%S IST")
+          echo "=== Action: ${ACTION} (${NOW_IST}) ===" > "$log_file"
+
           case "$ACTION" in
             universe)
               python skills/nse_engine.py universe 2>&1 | tee -a "$log_file"
@@ -98,53 +142,42 @@ jobs:
               python skills/nse_engine.py orb --at "$AT_TIME" 2>&1 | tee -a "$log_file"
               ;;
             research)
-              if [ -z "${TICKER// }" ]; then
-                echo "A ticker is required for research." | tee -a "$log_file"
-                exit 2
-              fi
               python skills/nse_engine.py research "$TICKER" 2>&1 | tee -a "$log_file"
               ;;
             plan-and-size)
-              python skills/nse_engine.py plan --target "$TARGET_R" 2>&1 | tee -a "$log_file"
+              python skills/nse_engine.py plan --target "$TARGET_R" --ticker "$TICKER" --entry "$CUSTOM_ENTRY" --qty "$CUSTOM_QTY" --mode "$SIM_MODE" 2>&1 | tee -a "$log_file"
               ;;
             alerts)
               python skills/nse_engine.py alerts 2>&1 | tee -a "$log_file"
               ;;
             *)
-              echo "Unsupported action: $ACTION" | tee -a "$log_file"
-              exit 2
+              echo "Unknown action: $ACTION" | tee -a "$log_file"
+              exit 1
               ;;
           esac
 
-      - name: Remove runtime configuration
-        if: always()
-        run: rm -f trader/config.json
-
-      - name: Commit updated trader state
-        if: success()
+      - name: Remove temporary config and commit updated NSE data
         run: |
+          rm -f trader/config.json
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add trader/
           if ! git diff --cached --quiet; then
-            git commit -m "Update NSE trader state [skip ci]"
+            git commit -m "chore(trader): update NSE state [skip ci]"
             git pull --rebase origin main
-            git push origin HEAD:main
+            git push origin main
           fi
 
-      - name: Configure GitHub Pages
-        if: success()
+      - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
 
-      - name: Upload Pages artifact
-        if: success()
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
 
       - name: Deploy to GitHub Pages
-        if: success()
         id: deployment
         uses: actions/deploy-pages@v4
