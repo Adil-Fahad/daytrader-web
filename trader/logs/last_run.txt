@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-09 14:50:06 IST) ===
-[2026-12-09 14:50:07 IST] Scanning 92 NSE cash equities on 3-month daily bars
-[2026-12-09 14:50:08 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
-[2026-12-09 14:50:08 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
-[2026-12-09 14:50:09 IST] Daily scan complete: 9 setups; watchlist sorted by turnover (₹ Cr)
+=== Action: daily (2026-12-09 14:58:35 IST) ===
+[2026-12-09 14:58:35 IST] Scanning 92 NSE cash equities on 3-month daily bars
+[2026-12-09 14:58:36 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
+[2026-12-09 14:58:37 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
+[2026-12-09 14:58:37 IST] Daily scan complete: 9 setups; watchlist sorted by turnover (₹ Cr)
