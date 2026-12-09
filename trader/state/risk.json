@@ -1,8 +1,10 @@
 {
-  "verdict": "PASS",
-  "symbol": "MOTHERSON",
+  "verdict": "BLOCK",
+  "symbol": "KOTYARK",
   "qty": 23,
   "capital_required_inr": 3889.53,
-  "max_loss_inr": 129.03,
-  "reasons": []
+  "max_loss_inr": 3027.03,
+  "reasons": [
+    "Max loss \u20b93,027.03 exceeds cap \u20b91,000.00"
+  ]
 }

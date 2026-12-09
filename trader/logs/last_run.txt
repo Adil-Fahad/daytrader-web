@@ -1,3 +1,9 @@
-=== Action: research (2026-12-09 16:27:01 IST) ===
-Research saved for KOTYARK: LTP ₹39.75 | OR ₹37.61–₹39.00 | Triggered=True
-Research saved for KOTYARK: LTP ₹39.75 | OR ₹37.61–₹39.00 | Triggered=True
+=== Action: plan-and-size (2026-12-09 16:30:06 IST) ===
+=== PLAN & TIME MACHINE (KOTYARK | 5-15d CNC Swing) ===
+Entry: ₹169.11 | Stop-Loss: ₹37.50 | Target (2R): ₹432.33
+CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹3,027.03 | Risk Gate: BLOCK
+5,000 Replays: 0.0% Target (+₹6,054.06) vs 0.0% Stop (-₹3,027.03) | Expected P&L: ₹+148.66 -> Negative/flat edge (₹148.66/trade)
+=== PLAN & TIME MACHINE (KOTYARK | 5-15d CNC Swing) ===
+Entry: ₹169.11 | Stop-Loss: ₹37.50 | Target (2R): ₹432.33
+CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹3,027.03 | Risk Gate: BLOCK
+5,000 Replays: 0.0% Target (+₹6,054.06) vs 0.0% Stop (-₹3,027.03) | Expected P&L: ₹+148.66 -> Negative/flat edge (₹148.66/trade)
