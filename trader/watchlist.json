@@ -1,126 +1,102 @@
 {
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:18:34.322394+05:30",
-  "count": 10,
+  "updated_ist": "2026-12-09T15:33:29.509244+05:30",
+  "count": 8,
   "hits": [
-    {
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services",
-      "price": 2707.0,
-      "volume": 4780293,
-      "turnover_cr": 1294.03,
-      "setups": [
-        "20d_breakout"
-      ],
-      "rsi14": 70.81,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ATCS"
-    },
     {
       "symbol": "HCLTECH",
       "name": "HCL Technologies",
-      "price": 1598.2,
-      "volume": 6885095,
-      "turnover_cr": 1100.38,
+      "price": 1602.0,
+      "volume": 7349294,
+      "turnover_cr": 1177.36,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 76.48,
+      "rsi14": 76.66,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
     },
     {
       "symbol": "TECHM",
       "name": "Tech Mahindra",
-      "price": 968.85,
-      "volume": 7381708,
-      "turnover_cr": 715.18,
+      "price": 970.2,
+      "volume": 8000495,
+      "turnover_cr": 776.21,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 66.77,
+      "rsi14": 66.93,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHM"
     },
     {
       "symbol": "NAUKRI",
       "name": "Info Edge India",
-      "price": 1300.2,
-      "volume": 3711128,
-      "turnover_cr": 482.52,
+      "price": 1299.0,
+      "volume": 3900533,
+      "turnover_cr": 506.68,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 74.49,
+      "rsi14": 74.39,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANAUKRI"
     },
     {
       "symbol": "NYKAA",
       "name": "FSN E-Commerce Ventures",
-      "price": 381.25,
-      "volume": 9744222,
-      "turnover_cr": 371.5,
+      "price": 380.8,
+      "volume": 10028659,
+      "turnover_cr": 381.89,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 67.46,
+      "rsi14": 67.29,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
     },
     {
       "symbol": "MOTHERSON",
       "name": "Samvardhana Motherson International",
-      "price": 169.31,
-      "volume": 19760029,
-      "turnover_cr": 334.56,
+      "price": 169.3,
+      "volume": 20806979,
+      "turnover_cr": 352.26,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 62.34,
+      "rsi14": 62.33,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "name": "Cholamandalam Investment and Finance",
-      "price": 1761.0,
-      "volume": 1874718,
-      "turnover_cr": 330.14,
-      "setups": [
-        "oversold_bounce"
-      ],
-      "rsi14": 29.69,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ACHOLAFIN"
-    },
-    {
-      "symbol": "DMART",
-      "name": "Avenue Supermarts",
-      "price": 3576.0,
-      "volume": 778605,
-      "turnover_cr": 278.43,
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "rsi14": 58.15,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
     },
     {
       "symbol": "WIPRO",
       "name": "Wipro",
-      "price": 203.54,
-      "volume": 13618984,
-      "turnover_cr": 277.2,
+      "price": 203.41,
+      "volume": 15054917,
+      "turnover_cr": 306.23,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 73.02,
+      "rsi14": 72.93,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
+    },
+    {
+      "symbol": "DMART",
+      "name": "Avenue Supermarts",
+      "price": 3580.0,
+      "volume": 852547,
+      "turnover_cr": 305.21,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "rsi14": 58.39,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
     },
     {
       "symbol": "POWERGRID",
       "name": "Power Grid Corporation of India",
-      "price": 266.15,
-      "volume": 9328534,
-      "turnover_cr": 248.28,
+      "price": 267.4,
+      "volume": 10226705,
+      "turnover_cr": 273.46,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 56.17,
+      "rsi14": 57.11,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
     }
   ]
