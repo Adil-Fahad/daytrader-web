@@ -125,16 +125,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add trader/
           if ! git diff --cached --quiet; then
             git commit -m "Update NSE trader state [skip ci]"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
 
       - name: Configure GitHub Pages
         if: success()
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload Pages artifact
         if: success()
