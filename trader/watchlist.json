@@ -1,103 +1,115 @@
 {
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:34:27.238500+05:30",
-  "count": 8,
+  "updated_ist": "2026-12-09T15:51:10.930045+05:30",
+  "count": 9,
   "hits": [
     {
       "symbol": "HCLTECH",
       "name": "HCL Technologies",
-      "price": 1602.0,
-      "volume": 7349294,
-      "turnover_cr": 1177.36,
+      "price": 1604.6,
+      "volume": 8026363,
+      "turnover_cr": 1287.91,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 76.66,
+      "rsi14": 76.79,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
-    },
-    {
-      "symbol": "TECHM",
-      "name": "Tech Mahindra",
-      "price": 970.2,
-      "volume": 8000495,
-      "turnover_cr": 776.21,
-      "setups": [
-        "20d_breakout"
-      ],
-      "rsi14": 66.93,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHM"
     },
     {
       "symbol": "NAUKRI",
       "name": "Info Edge India",
-      "price": 1299.0,
-      "volume": 3900533,
-      "turnover_cr": 506.68,
+      "price": 1300.0,
+      "volume": 4040973,
+      "turnover_cr": 525.33,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 74.39,
+      "rsi14": 74.48,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANAUKRI"
     },
     {
       "symbol": "NYKAA",
       "name": "FSN E-Commerce Ventures",
-      "price": 380.8,
-      "volume": 10028659,
-      "turnover_cr": 381.89,
+      "price": 381.4,
+      "volume": 10385122,
+      "turnover_cr": 396.09,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 67.29,
+      "rsi14": 67.52,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
     },
     {
       "symbol": "MOTHERSON",
       "name": "Samvardhana Motherson International",
-      "price": 169.3,
-      "volume": 20806979,
-      "turnover_cr": 352.26,
+      "price": 169.8,
+      "volume": 21679590,
+      "turnover_cr": 368.12,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 62.33,
+      "rsi14": 62.71,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corporation of India",
+      "price": 269.0,
+      "volume": 13412949,
+      "turnover_cr": 360.81,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "rsi14": 58.25,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "name": "Cholamandalam Investment and Finance",
+      "price": 1767.7,
+      "volume": 1965212,
+      "turnover_cr": 347.39,
+      "setups": [
+        "oversold_bounce"
+      ],
+      "rsi14": 31.33,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ACHOLAFIN"
     },
     {
       "symbol": "WIPRO",
       "name": "Wipro",
-      "price": 203.41,
-      "volume": 15054917,
-      "turnover_cr": 306.23,
+      "price": 204.29,
+      "volume": 16511307,
+      "turnover_cr": 337.31,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 72.93,
+      "rsi14": 73.52,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
     },
     {
       "symbol": "DMART",
       "name": "Avenue Supermarts",
-      "price": 3580.0,
-      "volume": 852547,
-      "turnover_cr": 305.21,
+      "price": 3585.0,
+      "volume": 887877,
+      "turnover_cr": 318.3,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 58.39,
+      "rsi14": 58.67,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ADMART"
     },
     {
-      "symbol": "POWERGRID",
-      "name": "Power Grid Corporation of India",
-      "price": 267.4,
-      "volume": 10226705,
-      "turnover_cr": 273.46,
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports and Special Economic Zone",
+      "price": 1909.0,
+      "volume": 1491346,
+      "turnover_cr": 284.7,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 57.11,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
+      "rsi14": 51.67,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AADANIPORTS"
     }
   ]
 }
