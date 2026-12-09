@@ -1,4 +1,4 @@
-=== Action: plan-and-size (2026-12-09 16:30:06 IST) ===
+=== Action: plan-and-size (2026-12-09 16:31:58 IST) ===
 === PLAN & TIME MACHINE (KOTYARK | 5-15d CNC Swing) ===
 Entry: ₹169.11 | Stop-Loss: ₹37.50 | Target (2R): ₹432.33
 CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹3,027.03 | Risk Gate: BLOCK
