@@ -1,34 +1,70 @@
 {
-  "symbol": "KOTYARK",
+  "symbol": "NYKAA",
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T16:27:01.861059+05:30",
+  "updated_ist": "2026-12-09T16:38:54.750930+05:30",
   "session_date": "2026-12-09",
   "opening_range": {
-    "high": 39.0,
-    "low": 37.61,
-    "midpoint": 38.31
+    "high": 376.05,
+    "low": 370.6,
+    "midpoint": 373.32
   },
   "triggered": true,
-  "triggered_at_ist": "2026-12-09 15:25 IST",
-  "trigger_price": 39.75,
-  "latest_price": 39.75,
+  "triggered_at_ist": "2026-12-09 10:15 IST",
+  "trigger_price": 378.6,
+  "latest_price": 381.4,
   "news": {
     "google_news_india": {
       "items": [
         {
-          "title": "Kotyark Industries promoter reduces stake to 5.47% - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV0JGT3VnU3RCR3c2a2VhVXFOS19rYTF3NHFpRGJHbTR2dUhsQ3NTRHNvMV9hMEp0b29QQ0FKMlJiWnZJRzBNR3ZfSmQ2LWJpdHl3SHJUQXprWkxsdEJLdGViNjE1U2pqYVVVcnE3TlNhYmJvWnNVZXJEdFhZb2QyQlFweUFPWmQtUnVIcUE4ZV9mY2FWMm1NTGlWM0ZycG9UbURnd0tPM2c4UmFmQllldG9UU3dSb0NzSEpVTlo1NjYzQnZQbGJXSg?oc=5",
-          "published": "Sun, 29 Nov 2026 08:15:16 GMT",
+          "title": "Nykaa Outpaces Tira and Purplle in Pink Friday Sale as Weekly Active Users Rise by 4.5 Million - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGlUVDVlMmtWREhvTHZsUlhHWjg0d21ndVBieEZMeTl0TGVhVzVlYUt1X1hvNjZiM0s1bEhlVEwzMHc3LVJfNzhiQnFsQnc5ajlqaDZ4c3c1MkprYW9XMF9wNy16VnRhaFdFRGtJYnlTYWpBSWwzUlJOOV92cExwNzluZmZkSldla0FZV3dfUzBTQThzeDNvbDlHLXNiUQ?oc=5",
+          "published": "Wed, 02 Dec 2026 10:54:08 GMT",
+          "source": "Kotak Neo"
+        },
+        {
+          "title": "FSN E-Commerce Ventures (NSEI:NYKAA) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhwOTYwZ3U3MFlOS25EOUN0UUtsV0d2Q1RVa3A5YUxiQUdxdE9zT1RTa01NdUVwbWFvRUJZdHJGWi1yZWdJX0MweGV1Ui12UTh4UGdyNGpNUS11T0ZiTHI3RXhOa3Nod080VnJEN2J4enhEQnJxc0wxRER1elMtTFFxeklmWmY5czY2MEF1aw?oc=5",
+          "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "source": "Simply Wall St"
+        },
+        {
+          "title": "Nykaa raises stake in Dot & Key from 51% to 90% for \u20b9265.3 crore - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkg5eXUxOUNxcFRHS2w3LVFqaDg2UGZsRmU3NnRMT3k3cWJBXzY1OGRJMVJlNTlzWmxLTGdlSXNoUVlfVkFRNkxjMnZHaWNMN0pfeDg0aUlxZVZDeVkzVHh1Z0lCX2hjNVhMZTN3UV8zMEdBUHYtV1V4SEgzY25VYmtRVEtObmF2SWNzNExwNFNOU25QVFZzczA1aFh4ZlVpYVE5YjVoczZjTGxkUi1aSjNUNlZfei1uSVk4T0NRUzhiMWI1bnBsWmdn?oc=5",
+          "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+          "source": "Upstox"
+        },
+        {
+          "title": "Why Nykaa Fell After Its Blockbuster IPO - HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlpJVW9rUDF1ZmRxUzlnbnF0Wm0tSDVTZU54VlRMV25sMlRBOWxPcWZpemxTaTN1bTRHNE1DbE1hQzhVMmYzME92QVZPVEVBVWxFX015NURWMUVRNTJoeWZCUEQxcWFzWW1ucXM2RUV1RkdGdEJYZVJKZDFVN05UenEyQnB3RFdpZW0wNExYUS1Rdw?oc=5",
+          "published": "Sat, 05 Dec 2026 04:30:23 GMT",
+          "source": "HDFC Sky"
+        },
+        {
+          "title": "Nykaa Share Price News Today: FSN E-Commerce Ventures Lower - Univest",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTMwT2hyREVlM2RMcEw3bWFtbjlwRHA4VjRSNUtBcUlHekgzOEcyV2tpWlhJVnpPTGdET0NCQlh1NFN0QWcydjhDRUwzcHZLOFJUT2MzeEludjlObUF6NWo5ek0zQmlhWGtDWThVUmt3dVdibUhISHZPSlZGSGhMM3RFeExRNUE?oc=5",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source": "Univest"
+        },
+        {
+          "title": "Nykaa targets $5 Bn GMV by FY30, aims for 40% ROCE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFJNQ2ZZVzZ6bGl1ckVRV2xSaElrWXJsRmJHN0U3TE9qZjRTQUExeWJMTVVUblhRREdHaTNKNm02Y2lrTzNndjFnc3IxUS1sZ3FxWHVncXFnOUhxRnNBT0NqalFfVGF6V3hnM2t1ejBYLWIwMUpmV2Vkc0JKVzN5czU4aENneE9BajdWRUNRMWxTdDNvNFZrNXAyVkZWNzhv?oc=5",
+          "published": "Sat, 28 Nov 2026 06:02:25 GMT",
           "source": "scanx.trade"
         },
         {
-          "title": "Kotyark Industries IPO Date, Price Band, Issue Size - IPO Watch",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04WDhrRE1XOElNZWdCMU5YN1lid0tHb3FFb1RlaW5jaXlqY3BNMFlGb19KQm85aEh1XzRTWVFNTGF6bjZRTGp1bmlDYnQ4WGhmYlBaR2N2LUJoZFBOUEdHaQ?oc=5",
-          "published": "Wed, 09 Dec 2026 04:59:10 GMT",
-          "source": "IPO Watch"
+          "title": "FSN E-Commerce Ventures (NSE:NYKAA) December 2026 ESOP Share Allotment Explained - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmpyTDNTMG5kVGxNYlRGOTh1dGE1Vl9WcThKaU9OMEF2VDFQQ1JwUVRLQXZsUnRIRE9fSzVOMERhQWxGZ0ZDVkVUbHRIdjZSd0ZyNUhhc2VSU2MyVVhwSVJzMENRZDB3WVdqM2RPbVY3ZkNhY1NlUVdZTTZBXzRLenBpQW9DdlJzemlUR2YzcnFnREhSQkZjLVJsTFlGNHJJSGNiMEVmckZRTEZVQ3lnVkxkZ08zanFVTTQ0NzdZU3Y2dw?oc=5",
+          "published": "Wed, 09 Dec 2026 04:30:00 GMT",
+          "source": "Kalkine Media"
+        },
+        {
+          "title": "Nykaa, Lodha, Biocon among 7 midcaps looking strong on charts: Systematix - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPak5IQXN5WEI4YndybFpLdVFDYnNwcFE0dm9PYzFNaXBXZ0FZcW5XNldBNGtZc3BsQU5zZWJJZlNGTGhZS1QzSzBZaFhxUVJUOVZTWDBNeFFEYnJtNlVGMURMQ2pRa0dnLTgxQVZKeDc2VDBVZ0RiSHh5LTNvdjU2NTBONFZPTnJxd2MzZWNvU0ZETGdXemJsNUhYTUdRZ2JwVDhoZEFDeHdIUnNyT1d4aDgyREUtQTBZNTFVa1I0bFdYN0p4YXA1bGdEMkJrdFdHY2N1MjBIdjEzcHFZcE85VVVIYkdoaDBxWDRuZ0Y2S3lsWVpHd3hSRnln0gH_AUFVX3lxTFBEdGZDQmljVG9zNEtPWmZtbFBzM29SZVUzTENzaU9VUXVoS1laa1k2ckIwSllDclAtQk5Id0Q1YlRndW81UkRERk8wRHJPQk9zYmxiZDFqbVNfV0dIaEVKUmtmbmo2d1M2X2ktTHlqZEEwdUtvX2lLenRVQU16MkpkZmpTdjhGSE00R0E2R0JLdzRrWW1SVU1CMDFYa0wyN3BrQTVjRlRuWS1ZU0VFTjRXVWRWSEp4dTV0NDRNcEg0RElYRXFZYkhJU0poWTBlZlVzcjJobExETlM5VEZRNWtkakpNcEZEdHY5M05IeVg4bHhUT0lTZ1lyR2M4X3l0aw?oc=5",
+          "published": "Tue, 01 Dec 2026 05:59:30 GMT",
+          "source": "Business Standard"
         }
       ]
     }
   },
-  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AKOTYARK"
+  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
 }
