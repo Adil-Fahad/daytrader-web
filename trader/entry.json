@@ -1,117 +1,70 @@
 {
-  "symbol": "OLAELEC",
+  "symbol": "MOTHERSON",
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:35:16.338981+05:30",
+  "updated_ist": "2026-12-09T16:18:45.037940+05:30",
   "session_date": "2026-12-09",
+  "opening_range": {
+    "high": 165.55,
+    "low": 163.99,
+    "midpoint": 164.77
+  },
+  "triggered": true,
+  "triggered_at_ist": "2026-12-09 10:00 IST",
+  "trigger_price": 165.8,
+  "latest_price": 169.8,
   "news": {
-    "nse_corporate_announcements": {
-      "items": [],
-      "error": "The read operation timed out"
-    },
     "google_news_india": {
       "items": [
         {
-          "title": "Ola Electric Mobility (NSEI:OLAELEC) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSms1ZlZvMTREaTlUS2FnOFE1RDBmTWtSOS00SmlIUU5OX0dWcmZ0WWhKa1NPU1Y5UHRZanh5WGoxdTFlN01RS2czSm1pV1V3YlYwdTdPNDlJeHBGNHFNUHc0SlVqVkRHbnRXdEl5Z2FaUjh6bDUtRnlpR3d2cldGWEQ3SkI2M1RHZ0Y3dlRDS0MzMGYtMmc?oc=5",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "title": "Samvardhana Motherson International (NSEI:MOTHERSON) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHN5RkNaby1fVzAtZThWWlNzd3k1ODJRMnQ2ekl4ZnJ2RDFJcElNNmJWaEtKcDlsWmNnUGVVRTB0LWN4RUVRVnBIOHFBTl9mLS1PRTlMM19PbDRnYmpRXzk4U3Q3QTJLYk5SOWNtdV9nc2U3dXF3VWZzYkNsdGtaTG5wMmVXcDVSZlJhX0tDc2ZBSGxLazRrZ0xweE03ZHc0V1ViYVRnT1prcE0?oc=5",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
           "source": "Simply Wall St"
         },
         {
-          "title": "OLAELEC Forecast — Price Target — Prediction for 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Sc2MyTDdBaC1mWFlfUjZZQk9Ic01pMlpEdF83M2VfWEl1ZVhJR25TaWVyMWZLTHJ0bmt6SVpBbjRQMW9YZ1RYaW1FRTdtazMzd05SbXhNVGU2WU5fWDJ2bVd1ZXVWbzhfb3MxeHRqYkU2WVhpSHpGZGp3?oc=5",
-          "published": "Thu, 25 Jun 2026 19:06:47 GMT",
-          "source": "TradingView"
+          "title": "Samvardhana Motherson cancels Nov 26 board meet, reopens trading window - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTBJTENNMmlrR2ZJdWdxcjl4cW9rYlRfR0RQNW00c3hWNTFWMzBHNEJfOEZmTm1rTkhpbjZpcEg5NlJEVmRqMmdnRzNwdWlnRHl4V25CM2kzVzFiWDVsRzVicHZhUlZJU3pmcC1KYndfUEpoYWZXalJMUmk0QkVjeG1tdEtfckEteFl0UVB6b1V5emRZMzVXRHdOLTZjWkdFWHhHUHF1ZW1kZWZoNDlVUy03WGx6dDhNaGVjdl9Sb1VGRENpN3c?oc=5",
+          "published": "Thu, 26 Nov 2026 07:52:13 GMT",
+          "source": "scanx.trade"
         },
         {
-          "title": "Ola Electric Mobility Ltd (NSE: OLAELEC) Declines 7.86% as Stock Draws Market Attention - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0lGU3d0VHpkV3ZZMGlJeFRSQWNxazJ0bkNaQ0stNWM4d3FuV2pud1hUUWx2YkFJcnV4QVZ3M3UzYUNfUWZvVHJ6MVJ5TER0X3lIQmlZcEtJVjlMeUkyNzJPMEtCbkJkTFExT3lGS0c2SFRUdDVvaGF5M29lZDFjUTM4Q0stTHpCT0NlXzVFN3l3X1BUdi05VEpsQl9rYk5XU2xhWDREbjlJOGc1OE55c0h4U0RtaHk0eUJRNEVJMkpxdw?oc=5",
-          "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+          "title": "Motherson NSE:MOTHERSON Analyst Meetings December 2026 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG1BVEl1YTdpV3I5RFdHT2ZZNzdvX012blRIRGp1N0FGMG8yQ3l6di1MTE1ZcHpmaVJSQkxYbGgteUJYWFRwVWowa1FENzI0VVNwUGZ3UElwOTNDbVBaaS04QVFkLXNQeWZ0VVRiN05KVmEtVWlSblRBdFVnSWx1d2M5NWVNYVM3bFNJWWNnUFNKVWxxNzZXRG8yTXVUQ09YRmRiUkI4WlNNOHE4YXZrWHpxN1dpc1ZydDBrSzhJVFZhU09ucF9VN1ZGS3lZVTFQ?oc=5",
+          "published": "Tue, 08 Dec 2026 14:11:00 GMT",
           "source": "Kalkine India"
         },
         {
-          "title": "Ola Electric Mobility Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUx0elNleEgycm1ZZkItVUJDbjRIV0VvY3pkOE9WWmE0MTlSbld5UGoyRlA0V1ZxX2VBT21UMVQ1Y0QtT1drQWxacHU0Q0QzamhkU2pxLWdydy1SYWh5Ml9ZRkhMdHE0S1VFaVJxMmg0OEJaOThUTzNkemdaZ1JobVNia0NkUQ?oc=5",
-          "published": "Wed, 20 May 2026 17:26:40 GMT",
-          "source": "NDTV Profit"
+          "title": "J.P. Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026 - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWRmQXRtWGtJcjVxUnJtb3JhWHItaTMtanZUcll1emlBaUFzZU1Eay11ZV9neGRlVnRKMXlMNDVnTDkwMDdjeHVMcUJhRldlUnVzZy11Q2ZYT05Mb3ZZWGRYSDFKT0dtM0t4Z2IweGpmZDZKR2pOSjRHSW5KRE1JQXpWX1VBRlpWTDgtdllpNFprV3RjTUYwWkZFSGo4cEJ3dDlaeUNYU0s4dm9DYUNhWV9qdGRfTUFqUkpDaA?oc=5",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "source": "Reuters"
         },
         {
-          "title": "Ola Electric Mobility Ltd (NSE:OLAELEC) Q2 2027: Everything You Need To Know Ahead Of Earnings - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTdnNHZ1dlowUjQ3Ty1ZelhhY0I4ajBnMWNZME4zRkVBRDZiTkk1X0NEOHdLNVRIYnEzbnBKZWhFNGowNG5ua2ZpbTFKLVFLNXl5WFpscFZydGtLanNBVnRKV05nOEhqT3VBVzN2M05iUHJKTjhjRnU2b1BBSnhfd2lSMVRreW5rckFoSWhFM0RQMVkxQnNhUmVzWUxVRFpiQmhxR0tUVmNRYVJSYndxcUJzMmNNWVlrSWFNYlBtcTFyeHVETzltbg?oc=5",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "source": "GuruFocus"
+          "title": "Samvardhana Motherson Share Price News and Fundamental View - Univest",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2RDWXhLVHpaTnYxWjh2WDFLNjkta3ZyMmZJZzhENi1KZXRZNTFzd0pGLTBjS0x3cnFNNGxMOHYxVE1yUGY2Y280enFLT1M5bXd6d1M0aWFRRHJocmxtckFwR3NpQkZEd0lnY21mVUNaaFhheWtQZjdvWi0xTlc4UEdfQkJUQjYzcEhrUTN6b2Nsc3hGbkJtb3RWZ2Y?oc=5",
+          "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "source": "Univest"
         },
         {
-          "title": "Ola Electric rights issue: partly paid share obligations - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0xYMHpLb25ETURzY3BWMUt5R084ekJtdm8zOUdlS29oMnJHVzNxUzBmZDhQTFZVWXJwMS1nZ2xIdHZLbFpuYTF5eVExMHVDYVRJVDBjZVBaNDVUWk44eUNzcG9wQ0k5X0tFMjBpNGxLcTQ5SWlpTU9lMFMtWGxxNmR5aVcxNVhCVzBsakFfVV9TUHZYUHc2eFJxWlE4ajZUZ1lKbW1pR0ZlNDF6ekVTUDVoYVpCRVRZdGozRg?oc=5",
-          "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-          "source": "Kalkine India"
+          "title": "Airtel, Laurus among 6 large, mid & small-cap stock ideas by Motilal Oswal - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTVqMG1uOXBQajRRTkg2Zm40MWVoMUFQUXFuYXM0ZkYyc0ZwN0xqeTVYYTBFOHFDM1lId0tMRUtxYWFUNzBOOHgzTm1MUTZRaWlnLU1SdDlac2RsVUpwbXBraFU5YTR0MWd6X0JWR1pHUFdTTWpHZElzRDRXMHUxeHNOa3VYcm5FOWpxc19pMG9ocWs1VmR6M1cxaExNQWd6RFVfOGhMUWZyVzJRZmhpODU2M0RhTWl1SlB1V01ZMHJURVZGbnVhX1ZfYzRubE13OS1LV2dyYXFGQTFrVFZ4N0psLVByM3g1Q3hTNHdB0gHzAUFVX3lxTE1RNmdSZ19vTlNOdi1BeXdFSi1yaWFmc1EtQVlLbVowdFBnNHhCZFZnS29lM21HaDlPbWZUM0cwVUJmQWV2TF9uVlRKQXZBSlFKSlRFODlfTzdOYnp1RUNwdHk1YjVKS2RKOWtVT2lhdVJERFRTa3V4ZE0wOXo2aGh3VkJ5LTlZYXRDbUJnaE9mYW5jclZoTlFsM0Q0cW84NHdkWFVOOGJ2cjlMdVJqRFZFUXFYU19xcWVtam52cmhXM21MXzVtNGFTWWxsbjc0ZDF6SnFEbXBpMl9pTnVIeHREc25CZ3ZUUkhTR1o4Y1RHU2Zucw?oc=5",
+          "published": "Fri, 27 Nov 2026 02:14:10 GMT",
+          "source": "Business Standard"
         },
         {
-          "title": "Ola Electric Mobility Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSQmJUa0xVX0VHN01pTEFMeG13ekhCMEF4eUc0NGRtdFBpS3d0OGlIX3FzRUdsZVdScWNCQ2Y1dndwQW8tSmZ6TXN5Mk9vZXpWWFBmSmI5SmRyX2Y2OFNjcTRWb0RCeVRhYVB5NUNZbmVsUFRnT0Vpa3p2VQ?oc=5",
-          "published": "Wed, 26 Aug 2026 04:17:58 GMT",
-          "source": "Alice Blue"
+          "title": "AUTOMOTIVE STAMP Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWXNOR05vUTgtemNlcXEzX0JaUndGakRwMXAyaWxKTVVwcGU5ZXZ3VHIyOUZCeE1zVW5EamVxeXgycVNtbXpvS0M3ekxVa2Q0Q1UxZ1pJdnhqSUZIWUdWVjZrUE5udzAyWlZoaUtRWThvaURUdlJhYVdqbkhwdDZENWMybTFyLWtZcXZKRzk4WjdqSFpQSGJ3ME92THFkd09ZVmNsemJ2bWN1eGdFNXJvN1BIcDlJaWQxRTcxNEFqQllnUUItT3BCM1hDME1BN2lFTnY5am1JSlVRQkZuVW8tS0lRV2c3cEh4b2pwMTVTcmIxRHNEcVpCeEVHWEYwSjRFMFJzRUpjMXhaSVZGMnJMVzc1STlSQnFWM095ZjctaEs4b3JwM2ZWWE4wemIyS201dXNERW85bDNZXzBJb1BMX2JCVXk0ZmFBQWlsZDVZX3kxdw?oc=5",
+          "published": "Fri, 04 Dec 2026 16:18:41 GMT",
+          "source": "Equitymaster"
         },
         {
-          "title": "Ola Electric shares fall up to 9%, snap 4-day run, ahead of board meeting to consider fundraise - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdWs3bERHcmN2RDFWNlV4X1l6UkRrZTAzODJEZDc1S2I1VDhScU5yYWw2QnI1dVVNUWYtM09CcWJHVmcxVzZBbF9qVzhkRHNuYUNTWnQ2Y2VZa0I3LUNFMldwTGthV3M3NE1Fblo0TnVjbE44b1lDLU5hM3NmTkxjWFViT0ROX0JxYnluOGVWYU1ybzRnVFh0TXNiNDF6dmhGZW9qUGQtR2VabUprcHBLbDB6R212SHJ2bjB2ZGJvaWV1d2lCQXVLN05BakxvdlpkeTh3SE5VUXMxSW9SdnpiUkdQRXBCUmVyWU5B?oc=5",
-          "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "The Ola Electric Mobility Limited (NSE:OLAELEC) Analysts Have Been Trimming Their Sales Forecasts - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcXU2a0JVRnFTRUFqeG5jbDJoWWpleVA0R2ZkZDl5MmRFMzVQWk5GV09HNWR2VUx1OHVjV3RUdUhCdDhVbS1PajFSTWU1YU1ZM19kLVNhMDZpQjFiRy14YWhhbGVJemVwOEZXRW1JeDhaOVdFQTkzSjlPbjEyUXpUb0FWaVA0ZU9wQkl1QjVQTmZocTFrRXNqYzFaVmlPU0xSNUxPYUpNN1dSVnN6YThwYlFUZDdXWTNWZGJpWExFeHpuYzIzNmRlajJhcXV4bkZJaHdwcFNVUnczZ2NyblRySGktc3bSAeoBQVVfeXFMTWhxLUt4U0h5cFZvSUpra3hFRXRmXzUyT2tudHpNZHhTUXpwMlE5TUFSWHN2d2daalhLS2xaZTBsZi1KWWJxem9GREJ0ZG5RaUJJeEczdF84U19pMzZwNkFScjNicmo4Nm5nY1FvZ2NqUktDZkxHZ19GT2luYlhKQ3N6c0otZzNWWlBHZE11cXlPZm1EOXlvX2pOTXhISy1MLVZJcjIyazlfX0Raa2VZTFpsRlBOQnJYU21wTXN0dGd1Ql9MOWliUDNmZk5jUGdfWVdkVVBmVjNqV1loc1F0YlNRNWJsRDA4TWZn?oc=5",
-          "published": "Tue, 26 May 2026 07:00:00 GMT",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "Ola Electric Mobility Limited (OLAELEC.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13RkVMNmU3N19lUTIzZEJEUUM2Q0c5SFp0WHlYWW54dUZWakh4MDBseElFWjE2VXF4YVl1OXpaUnRIcjVjSGZtMlZrRlBMUENval9NQnhDVXpGUQ?oc=5",
-          "published": "Sun, 27 Oct 2024 10:34:10 GMT",
-          "source": "Yahoo Finance Singapore"
-        },
-        {
-          "title": "Ola Electric Mobility share price hits 20% upper circuit, up 56% in a month - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkFXc2xfUE1HUVFxdXdxS25pLWdpcWtEWUc3cVc3by1BTDFnbm8xRVNacHBCa2w1QWhFdlJua2NOY1JLYUxmd2J1R3p6cm9mY1pmUUlNWlZobVRyaTc1V2h3WUowR08zZlBxLVp6LUV4WElhTUU4YjR2b0d4YzQ2a0FLUTJzRlpld0E4Qjg3UDNmcnlzNmktRWdSNzJidmFxaHA5VmRSLWZmcWRPVzVkdzd6V3VtVzhBMGtVYXJiM1ZSWWpLLWFxMzAtMA?oc=5",
-          "published": "Thu, 09 Apr 2026 07:00:00 GMT",
+          "title": "Wheels India Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SUh6MEtjQzh6cnhIbWxFZGE2VEFZT2xaTWhSLUljSWNNN05sQmxmTWotOFItV1pBWUY2SUh1UE1vbjRJZFBlTE51eW4xVE1hajE4Z2E0Y21ieE1KV0RTWEw3MWMzZw?oc=5",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
           "source": "Upstox"
-        },
-        {
-          "title": "Ola Electric shares gain 3% as new S1Z scooter brings in-house Bharat Cell to mass market - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOHA1WGs2UGZmcmNkMXNGUHQyQXhMSUVjck9HQjg1UG0tbUE1S0EtME9RVm9JWHdpRFpsOEhiV2NlNWxGRVZ5RTRiQ1JHTUdvTWxBS1lheWJNOFR2VlVTYmdLYWJtd2ZSS3lfRDEyM0RUWXZlR3hzdVFFLVdFTFV5bDBqaHpNUDZ0TW80NC1NY1NRMWNSZTVQZ1ZWUEJ5QXgtQ0w5ZFFKd3M3WE9ZSm5RZ2lncjVaVkQzcTZQSGtIM3pISFBQNXZ3RUU1S3dTOFZhSTN5QkNpSVZUcGdCM3A5OUExbmdndw?oc=5",
-          "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Earnings Update: Ola Electric Mobility Limited (NSE:OLAELEC) Just Reported And Analysts Are Trimming Their Forecasts - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUHctQTFHQkU0MngzemxVTXgwd3AxUlR2LTBkdHpVRU13ekx6X25oajIzb3lsYkxBa1FoZHZKMWljb1BmWkNuMzgxc3R3a1lscGVUa0JaNU1kVUE0Qno5dTMtRFppWk5fT2NKWTFCdlRGYTlLTkExOEJsUFdaYXJkRXFZb2RkWGVkX0tWb0ZmT3JfUFBvT1NBVEtIdVB6SzNIZEoybWRzbkpUUVNFTEYxYm5PU3BEdjdudTlVUlNrS1l5Z0pzTlZVYkFoVllpRXJZMV9MZFJfcjlXTDBUTXFYdTNlYlrSAeoBQVVfeXFMTmZOOEhTRUVuOWVBT2lHX2NrRUdSVjczT0RZSTUwVFY3N013XzJGV1lQTC1oV3B0R0p2Q3EtYi1BYjdXQzBaS3JDN2pVQUtJZlFPQ2tfQjN3SUVQZTczbjdfeHd5eEM5YjFaWG5Sd3JrUjY0RVZkallEblRCNTJoZXJxZHYzLXVfUW96V1I0OF85SUtTSllkYmNUbDRraTRKOTdyMUdKZ3pmMEVKRW9wTkd5X01ieXFIbFVUcUl2dG9LM29zb3o4TEtCc3o4Umw3Z1dhdWVnNVBGRFJ6elBnaEQwTHJSbHBBX1R3?oc=5",
-          "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "Ola Electric (NSE: OLAELEC) Shares Fall 9%: Brokerage Views and Key Risks - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTlSTGdHd0pmYkZfTUhWNlpQSTcyX19oZFVjQ3ViS1VXOGJ4bmU1YUFJc3dPZTNlVnE2eHkyTTY5QXhobS00SUZxMVVvNEFyczV1Wk9GU01LdHFOSnQxUHNNX1dEQlo5RVRhclVjc19XX0tyY0c1VTVBdG9ZY011U25wSno0SWJIZGtGY2VZZEhqd2JHZGxBRUkxMzUzNmZTT1hZN2ZHaVdFb3NiNTl3REh3VGJiUFRlNGJ3NHQ5SjUxTTZFMlE?oc=5",
-          "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-          "source": "Kalkine India"
-        },
-        {
-          "title": "Ola Electric Mobility Limited (OLAELEC.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04ZGw2TjZDMVBEVVgydk1ibGUwMFJidUduUW85d254ckdNUHAwVTVGY3hIY2ZvZjV0ODluYTNuekRaSlFvQVZiZkRkYXZJbnNRV1d6VEhIcDBtdw?oc=5",
-          "published": "Sat, 31 Aug 2024 10:10:48 GMT",
-          "source": "Yahoo! Finance Canada"
         }
-      ],
-      "error": null
+      ]
     }
   },
-  "opening_range": {
-    "high": 33.84,
-    "low": 31.65,
-    "midpoint": 32.74
-  },
-  "triggered": true,
-  "triggered_at_ist": "2026-12-09T15:05:00+05:30",
-  "trigger_price": 33.85,
-  "latest_price": 34.0,
-  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AOLAELEC"
+  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
 }
