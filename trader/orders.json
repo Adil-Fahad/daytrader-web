@@ -2,16 +2,16 @@
   "currency": "INR",
   "orders": [
     {
-      "symbol": "KOTYARK",
+      "symbol": "MOTHERSON",
       "exchange": "NSE",
       "side": "BUY",
       "product": "CNC",
-      "quantity": 0,
-      "capital_required_inr": 0.0,
-      "entry_price_inr": 37.54,
-      "estimated_max_loss_inr": 0,
+      "quantity": 542,
+      "capital_required_inr": 89863.6,
+      "entry_price_inr": 165.8,
+      "estimated_max_loss_inr": 558.26,
       "cash_only": true,
-      "status": "BLOCKED"
+      "status": "READY"
     }
   ]
 }

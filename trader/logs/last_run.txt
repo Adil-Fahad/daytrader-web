@@ -1,3 +1,2 @@
-=== Action: research (2026-12-09 15:22:05 IST) ===
-[2026-12-09 15:22:06 IST] Researching MOTHERSON: NSE announcements, India news, and 5-minute opening range
-[2026-12-09 15:22:26 IST] Research saved for MOTHERSON; OR breakout triggered
+=== Action: plan-and-size (2026-12-09 15:24:04 IST) ===
+[2026-12-09 15:24:05 IST] Plan saved for MOTHERSON: PASS; 542 CNC shares, capital ₹89,863.60
