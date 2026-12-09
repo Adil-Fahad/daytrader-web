@@ -1,50 +1,50 @@
 {
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:15:24.069220+05:30",
+  "updated_ist": "2026-12-09T15:18:34.322394+05:30",
   "count": 10,
   "hits": [
     {
       "symbol": "TCS",
       "name": "Tata Consultancy Services",
-      "price": 2709.0,
-      "volume": 4738539,
-      "turnover_cr": 1283.67,
+      "price": 2707.0,
+      "volume": 4780293,
+      "turnover_cr": 1294.03,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 70.88,
+      "rsi14": 70.81,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ATCS"
     },
     {
       "symbol": "HCLTECH",
       "name": "HCL Technologies",
-      "price": 1597.9,
-      "volume": 6807707,
-      "turnover_cr": 1087.8,
+      "price": 1598.2,
+      "volume": 6885095,
+      "turnover_cr": 1100.38,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 76.46,
+      "rsi14": 76.48,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
     },
     {
       "symbol": "TECHM",
       "name": "Tech Mahindra",
-      "price": 969.25,
-      "volume": 7267603,
-      "turnover_cr": 704.41,
+      "price": 968.85,
+      "volume": 7381708,
+      "turnover_cr": 715.18,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 66.82,
+      "rsi14": 66.77,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHM"
     },
     {
       "symbol": "NAUKRI",
       "name": "Info Edge India",
-      "price": 1300.1,
-      "volume": 3658373,
-      "turnover_cr": 475.63,
+      "price": 1300.2,
+      "volume": 3711128,
+      "turnover_cr": 482.52,
       "setups": [
         "20d_breakout"
       ],
@@ -54,45 +54,45 @@
     {
       "symbol": "NYKAA",
       "name": "FSN E-Commerce Ventures",
-      "price": 381.2,
-      "volume": 9682853,
-      "turnover_cr": 369.11,
+      "price": 381.25,
+      "volume": 9744222,
+      "turnover_cr": 371.5,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 67.44,
+      "rsi14": 67.46,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
     },
     {
       "symbol": "MOTHERSON",
       "name": "Samvardhana Motherson International",
-      "price": 169.33,
-      "volume": 19521519,
-      "turnover_cr": 330.56,
+      "price": 169.31,
+      "volume": 19760029,
+      "turnover_cr": 334.56,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 62.35,
+      "rsi14": 62.34,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
     },
     {
       "symbol": "CHOLAFIN",
       "name": "Cholamandalam Investment and Finance",
-      "price": 1761.5,
-      "volume": 1860634,
-      "turnover_cr": 327.75,
+      "price": 1761.0,
+      "volume": 1874718,
+      "turnover_cr": 330.14,
       "setups": [
         "oversold_bounce"
       ],
-      "rsi14": 29.81,
+      "rsi14": 29.69,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ACHOLAFIN"
     },
     {
       "symbol": "DMART",
       "name": "Avenue Supermarts",
       "price": 3576.0,
-      "volume": 763253,
-      "turnover_cr": 272.94,
+      "volume": 778605,
+      "turnover_cr": 278.43,
       "setups": [
         "reclaim_ma20"
       ],
@@ -102,25 +102,25 @@
     {
       "symbol": "WIPRO",
       "name": "Wipro",
-      "price": 203.66,
-      "volume": 13347836,
-      "turnover_cr": 271.84,
+      "price": 203.54,
+      "volume": 13618984,
+      "turnover_cr": 277.2,
       "setups": [
         "20d_breakout"
       ],
-      "rsi14": 73.1,
+      "rsi14": 73.02,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AWIPRO"
     },
     {
       "symbol": "POWERGRID",
       "name": "Power Grid Corporation of India",
-      "price": 265.55,
-      "volume": 9155764,
-      "turnover_cr": 243.13,
+      "price": 266.15,
+      "volume": 9328534,
+      "turnover_cr": 248.28,
       "setups": [
         "reclaim_ma20"
       ],
-      "rsi14": 55.7,
+      "rsi14": 56.17,
       "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
     }
   ]
