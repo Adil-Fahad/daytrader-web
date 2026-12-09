@@ -1,17 +1,10 @@
 {
-  "currency": "INR",
-  "orders": [
-    {
-      "symbol": "OLAELEC",
-      "exchange": "NSE",
-      "side": "BUY",
-      "product": "CNC",
-      "quantity": 904,
-      "capital_required_inr": 30600.4,
-      "entry_price_inr": 33.85,
-      "estimated_max_loss_inr": 998.92,
-      "cash_only": true,
-      "status": "READY"
-    }
-  ]
+  "symbol": "MOTHERSON",
+  "product": "CNC",
+  "quantity": 23,
+  "entry_price": 169.11,
+  "stop_loss": 163.5,
+  "target_price": 180.33,
+  "capital_required_inr": 3889.53,
+  "max_loss_inr": 129.03
 }

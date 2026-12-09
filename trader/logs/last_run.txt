@@ -1,3 +1,9 @@
-=== Action: research (2026-12-09 16:18:44 IST) ===
-Research saved for MOTHERSON: LTP ₹169.80 | OR ₹163.99–₹165.55 | Triggered=True
-Research saved for MOTHERSON: LTP ₹169.80 | OR ₹163.99–₹165.55 | Triggered=True
+=== Action: plan-and-size (2026-12-09 16:21:32 IST) ===
+=== PLAN & TIME MACHINE (MOTHERSON | 5-15d CNC Swing) ===
+Entry: ₹169.11 | Stop-Loss: ₹163.50 | Target (2R): ₹180.33
+CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹129.03 | Risk Gate: PASS
+5,000 Replays: 40.2% Target (+₹258.06) vs 49.0% Stop (-₹129.03) | Expected P&L: ₹+46.82 -> Negative/flat edge (₹46.82/trade)
+=== PLAN & TIME MACHINE (MOTHERSON | 5-15d CNC Swing) ===
+Entry: ₹169.11 | Stop-Loss: ₹163.50 | Target (2R): ₹180.33
+CNC Qty: 23 sh | Capital: ₹3,889.53 | Max Loss: ₹129.03 | Risk Gate: PASS
+5,000 Replays: 40.2% Target (+₹258.06) vs 49.0% Stop (-₹129.03) | Expected P&L: ₹+46.82 -> Negative/flat edge (₹46.82/trade)

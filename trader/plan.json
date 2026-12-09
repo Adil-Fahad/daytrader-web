@@ -1,18 +1,8 @@
 {
-  "symbol": "OLAELEC",
-  "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T15:53:12.413456+05:30",
-  "side": "BUY",
-  "product": "CNC",
-  "settlement": "delivery",
-  "entry_price_inr": 33.85,
-  "stop_loss_inr": 32.75,
-  "target_r": "2R",
-  "target_price_inr": 36.06,
-  "risk_per_share_inr": 1.1,
-  "cash_only": true,
-  "margin": false,
-  "leverage": false,
-  "short_selling": false,
-  "fno": false
+  "symbol": "MOTHERSON",
+  "entry_price": 169.11,
+  "stop_loss": 163.5,
+  "target_price": 180.33,
+  "risk_per_share": 5.61,
+  "reward_risk": 2.0
 }

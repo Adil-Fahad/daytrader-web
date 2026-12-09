@@ -1,12 +1,8 @@
 {
   "verdict": "PASS",
-  "symbol": "OLAELEC",
-  "updated_ist": "2026-12-09T15:53:12.413489+05:30",
-  "reasons": [],
-  "budget_inr": 100000.0,
-  "max_loss_per_trade_inr": 1000.0,
-  "cash_buffer_pct": 10.0,
-  "available_cash_inr": 90000.0,
-  "quantity": 904,
-  "estimated_max_loss_inr": 998.92
+  "symbol": "MOTHERSON",
+  "qty": 23,
+  "capital_required_inr": 3889.53,
+  "max_loss_inr": 129.03,
+  "reasons": []
 }
