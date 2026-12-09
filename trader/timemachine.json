@@ -1,16 +1,16 @@
 {
-  "symbol": "MOTHERSON",
+  "symbol": "NYKAA",
   "strategy": "5-15d CNC Swing",
   "replays": 5000,
-  "entry_price": 35.0,
-  "stop_loss": 33.95,
-  "target_price": 37.1,
-  "qty": 23,
-  "target_first_pct": 41.6,
-  "stop_first_pct": 51.1,
-  "neither_pct": 7.3,
-  "win_profit_inr": 48.3,
-  "stop_loss_inr": 24.15,
-  "expected_pnl_inr": 8.49,
-  "verdict": "Negative/flat edge (\u20b98.49/trade)"
+  "entry_price": 381.0,
+  "stop_loss": 369.49,
+  "target_price": 404.02,
+  "qty": 12,
+  "target_first_pct": 38.6,
+  "stop_first_pct": 43.2,
+  "neither_pct": 18.3,
+  "win_profit_inr": 276.24,
+  "stop_loss_inr": 138.12,
+  "expected_pnl_inr": 60.7,
+  "verdict": "Negative/flat edge (\u20b960.7/trade)"
 }

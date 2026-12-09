@@ -1,8 +1,8 @@
 {
-  "symbol": "MOTHERSON",
-  "entry_price": 35.0,
-  "stop_loss": 33.95,
-  "target_price": 37.1,
-  "risk_per_share": 1.05,
+  "symbol": "NYKAA",
+  "entry_price": 381.0,
+  "stop_loss": 369.49,
+  "target_price": 404.02,
+  "risk_per_share": 11.51,
   "reward_risk": 2.0
 }

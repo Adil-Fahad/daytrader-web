@@ -1,3 +1,9 @@
-=== Action: research (2026-12-09 16:38:53 IST) ===
-Research saved for NYKAA: LTP ₹381.40 | OR ₹370.60–₹376.05 | Triggered=True
-Research saved for NYKAA: LTP ₹381.40 | OR ₹370.60–₹376.05 | Triggered=True
+=== Action: plan-and-size (2026-12-09 16:40:18 IST) ===
+=== PLAN & TIME MACHINE (NYKAA | 5-15d CNC Swing) ===
+Entry: ₹381.00 | Stop-Loss: ₹369.49 | Target (2R): ₹404.02
+CNC Qty: 12 sh | Capital: ₹4,572.00 | Max Loss: ₹138.12 | Risk Gate: PASS
+5,000 Replays: 38.6% Target (+₹276.24) vs 43.2% Stop (-₹138.12) | Expected P&L: ₹+60.70 -> Negative/flat edge (₹60.7/trade)
+=== PLAN & TIME MACHINE (NYKAA | 5-15d CNC Swing) ===
+Entry: ₹381.00 | Stop-Loss: ₹369.49 | Target (2R): ₹404.02
+CNC Qty: 12 sh | Capital: ₹4,572.00 | Max Loss: ₹138.12 | Risk Gate: PASS
+5,000 Replays: 38.6% Target (+₹276.24) vs 43.2% Stop (-₹138.12) | Expected P&L: ₹+60.70 -> Negative/flat edge (₹60.7/trade)

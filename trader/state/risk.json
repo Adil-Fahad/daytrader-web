@@ -1,8 +1,8 @@
 {
   "verdict": "PASS",
-  "symbol": "MOTHERSON",
-  "qty": 23,
-  "capital_required_inr": 805.0,
-  "max_loss_inr": 24.15,
+  "symbol": "NYKAA",
+  "qty": 12,
+  "capital_required_inr": 4572.0,
+  "max_loss_inr": 138.12,
   "reasons": []
 }
