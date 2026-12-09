@@ -1,0 +1,16 @@
+{
+  "verdict": "BLOCK",
+  "symbol": "KOTYARK",
+  "updated_ist": "2026-12-09T15:20:17.369886+05:30",
+  "reasons": [
+    "opening-range breakout is not triggered",
+    "entry price must be above the opening-range midpoint stop",
+    "whole-share quantity is zero within cash and risk limits"
+  ],
+  "budget_inr": 100000.0,
+  "max_loss_per_trade_inr": 1000.0,
+  "cash_buffer_pct": 10.0,
+  "available_cash_inr": 90000.0,
+  "quantity": 0,
+  "estimated_max_loss_inr": 0
+}

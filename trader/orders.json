@@ -1,0 +1,17 @@
+{
+  "currency": "INR",
+  "orders": [
+    {
+      "symbol": "KOTYARK",
+      "exchange": "NSE",
+      "side": "BUY",
+      "product": "CNC",
+      "quantity": 0,
+      "capital_required_inr": 0.0,
+      "entry_price_inr": 37.54,
+      "estimated_max_loss_inr": 0,
+      "cash_only": true,
+      "status": "BLOCKED"
+    }
+  ]
+}

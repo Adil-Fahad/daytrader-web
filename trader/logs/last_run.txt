@@ -1,5 +1,2 @@
-=== Action: daily (2026-12-09 15:18:32 IST) ===
-[2026-12-09 15:18:32 IST] Scanning 92 NSE cash equities on 3-month daily bars
-[2026-12-09 15:18:33 IST] daily TATAMOTORS skipped: HTTP Error 404: Not Found
-[2026-12-09 15:18:33 IST] daily ZOMATO skipped: HTTP Error 404: Not Found
-[2026-12-09 15:18:34 IST] Daily scan complete: 10 setups; watchlist sorted by turnover (₹ Cr)
+=== Action: plan-and-size (2026-12-09 15:20:16 IST) ===
+[2026-12-09 15:20:17 IST] Plan saved for KOTYARK: BLOCK; 0 CNC shares, capital ₹0.00

@@ -1,0 +1,18 @@
+{
+  "symbol": "KOTYARK",
+  "market": "NSE cash-equity",
+  "updated_ist": "2026-12-09T15:20:17.369867+05:30",
+  "side": "BUY",
+  "product": "CNC",
+  "settlement": "delivery",
+  "entry_price_inr": 37.54,
+  "stop_loss_inr": 38.3,
+  "target_r": "2R",
+  "target_price_inr": 36.01,
+  "risk_per_share_inr": -0.77,
+  "cash_only": true,
+  "margin": false,
+  "leverage": false,
+  "short_selling": false,
+  "fno": false
+}

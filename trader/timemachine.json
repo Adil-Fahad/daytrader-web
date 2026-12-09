@@ -1,0 +1,6 @@
+{
+  "replays": 5000,
+  "sample_bars": 3789,
+  "horizon_sessions": 60,
+  "probability_target_first_pct": 99.92
+}
