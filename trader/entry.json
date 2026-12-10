@@ -1,70 +1,70 @@
 {
-  "symbol": "NYKAA",
+  "symbol": "MOTHERSON",
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-09T16:38:54.750930+05:30",
-  "session_date": "2026-12-09",
+  "updated_ist": "2026-12-10T09:52:54.526965+05:30",
+  "session_date": "2026-12-10",
   "opening_range": {
-    "high": 376.05,
-    "low": 370.6,
-    "midpoint": 373.32
+    "high": 174.22,
+    "low": 170.74,
+    "midpoint": 172.48
   },
-  "triggered": true,
-  "triggered_at_ist": "2026-12-09 10:15 IST",
-  "trigger_price": 378.6,
-  "latest_price": 381.4,
+  "triggered": false,
+  "triggered_at_ist": null,
+  "trigger_price": null,
+  "latest_price": 170.66,
   "news": {
     "google_news_india": {
       "items": [
         {
-          "title": "Nykaa Outpaces Tira and Purplle in Pink Friday Sale as Weekly Active Users Rise by 4.5 Million - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGlUVDVlMmtWREhvTHZsUlhHWjg0d21ndVBieEZMeTl0TGVhVzVlYUt1X1hvNjZiM0s1bEhlVEwzMHc3LVJfNzhiQnFsQnc5ajlqaDZ4c3c1MkprYW9XMF9wNy16VnRhaFdFRGtJYnlTYWpBSWwzUlJOOV92cExwNzluZmZkSldla0FZV3dfUzBTQThzeDNvbDlHLXNiUQ?oc=5",
-          "published": "Wed, 02 Dec 2026 10:54:08 GMT",
-          "source": "Kotak Neo"
-        },
-        {
-          "title": "FSN E-Commerce Ventures (NSEI:NYKAA) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhwOTYwZ3U3MFlOS25EOUN0UUtsV0d2Q1RVa3A5YUxiQUdxdE9zT1RTa01NdUVwbWFvRUJZdHJGWi1yZWdJX0MweGV1Ui12UTh4UGdyNGpNUS11T0ZiTHI3RXhOa3Nod080VnJEN2J4enhEQnJxc0wxRER1elMtTFFxeklmWmY5czY2MEF1aw?oc=5",
-          "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "Nykaa raises stake in Dot & Key from 51% to 90% for \u20b9265.3 crore - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkg5eXUxOUNxcFRHS2w3LVFqaDg2UGZsRmU3NnRMT3k3cWJBXzY1OGRJMVJlNTlzWmxLTGdlSXNoUVlfVkFRNkxjMnZHaWNMN0pfeDg0aUlxZVZDeVkzVHh1Z0lCX2hjNVhMZTN3UV8zMEdBUHYtV1V4SEgzY25VYmtRVEtObmF2SWNzNExwNFNOU25QVFZzczA1aFh4ZlVpYVE5YjVoczZjTGxkUi1aSjNUNlZfei1uSVk4T0NRUzhiMWI1bnBsWmdn?oc=5",
-          "published": "Sun, 06 Dec 2026 08:00:00 GMT",
-          "source": "Upstox"
-        },
-        {
-          "title": "Why Nykaa Fell After Its Blockbuster IPO - HDFC Sky",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlpJVW9rUDF1ZmRxUzlnbnF0Wm0tSDVTZU54VlRMV25sMlRBOWxPcWZpemxTaTN1bTRHNE1DbE1hQzhVMmYzME92QVZPVEVBVWxFX015NURWMUVRNTJoeWZCUEQxcWFzWW1ucXM2RUV1RkdGdEJYZVJKZDFVN05UenEyQnB3RFdpZW0wNExYUS1Rdw?oc=5",
-          "published": "Sat, 05 Dec 2026 04:30:23 GMT",
-          "source": "HDFC Sky"
-        },
-        {
-          "title": "Nykaa Share Price News Today: FSN E-Commerce Ventures Lower - Univest",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTMwT2hyREVlM2RMcEw3bWFtbjlwRHA4VjRSNUtBcUlHekgzOEcyV2tpWlhJVnpPTGdET0NCQlh1NFN0QWcydjhDRUwzcHZLOFJUT2MzeEludjlObUF6NWo5ek0zQmlhWGtDWThVUmt3dVdibUhISHZPSlZGSGhMM3RFeExRNUE?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "source": "Univest"
-        },
-        {
-          "title": "Nykaa targets $5 Bn GMV by FY30, aims for 40% ROCE - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFJNQ2ZZVzZ6bGl1ckVRV2xSaElrWXJsRmJHN0U3TE9qZjRTQUExeWJMTVVUblhRREdHaTNKNm02Y2lrTzNndjFnc3IxUS1sZ3FxWHVncXFnOUhxRnNBT0NqalFfVGF6V3hnM2t1ejBYLWIwMUpmV2Vkc0JKVzN5czU4aENneE9BajdWRUNRMWxTdDNvNFZrNXAyVkZWNzhv?oc=5",
-          "published": "Sat, 28 Nov 2026 06:02:25 GMT",
+          "title": "Samvardhana Motherson cancels Nov 26 board meet, reopens trading window - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTBJTENNMmlrR2ZJdWdxcjl4cW9rYlRfR0RQNW00c3hWNTFWMzBHNEJfOEZmTm1rTkhpbjZpcEg5NlJEVmRqMmdnRzNwdWlnRHl4V25CM2kzVzFiWDVsRzVicHZhUlZJU3pmcC1KYndfUEpoYWZXalJMUmk0QkVjeG1tdEtfckEteFl0UVB6b1V5emRZMzVXRHdOLTZjWkdFWHhHUHF1ZW1kZWZoNDlVUy03WGx6dDhNaGVjdl9Sb1VGRENpN3c?oc=5",
+          "published": "Thu, 26 Nov 2026 07:52:13 GMT",
           "source": "scanx.trade"
         },
         {
-          "title": "FSN E-Commerce Ventures (NSE:NYKAA) December 2026 ESOP Share Allotment Explained - Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmpyTDNTMG5kVGxNYlRGOTh1dGE1Vl9WcThKaU9OMEF2VDFQQ1JwUVRLQXZsUnRIRE9fSzVOMERhQWxGZ0ZDVkVUbHRIdjZSd0ZyNUhhc2VSU2MyVVhwSVJzMENRZDB3WVdqM2RPbVY3ZkNhY1NlUVdZTTZBXzRLenBpQW9DdlJzemlUR2YzcnFnREhSQkZjLVJsTFlGNHJJSGNiMEVmckZRTEZVQ3lnVkxkZ08zanFVTTQ0NzdZU3Y2dw?oc=5",
-          "published": "Wed, 09 Dec 2026 04:30:00 GMT",
-          "source": "Kalkine Media"
+          "title": "Samvardhana Motherson International (NSEI:MOTHERSON) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHN5RkNaby1fVzAtZThWWlNzd3k1ODJRMnQ2ekl4ZnJ2RDFJcElNNmJWaEtKcDlsWmNnUGVVRTB0LWN4RUVRVnBIOHFBTl9mLS1PRTlMM19PbDRnYmpRXzk4U3Q3QTJLYk5SOWNtdV9nc2U3dXF3VWZzYkNsdGtaTG5wMmVXcDVSZlJhX0tDc2ZBSGxLazRrZ0xweE03ZHc0V1ViYVRnT1prcE0?oc=5",
+          "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+          "source": "Simply Wall St"
         },
         {
-          "title": "Nykaa, Lodha, Biocon among 7 midcaps looking strong on charts: Systematix - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPak5IQXN5WEI4YndybFpLdVFDYnNwcFE0dm9PYzFNaXBXZ0FZcW5XNldBNGtZc3BsQU5zZWJJZlNGTGhZS1QzSzBZaFhxUVJUOVZTWDBNeFFEYnJtNlVGMURMQ2pRa0dnLTgxQVZKeDc2VDBVZ0RiSHh5LTNvdjU2NTBONFZPTnJxd2MzZWNvU0ZETGdXemJsNUhYTUdRZ2JwVDhoZEFDeHdIUnNyT1d4aDgyREUtQTBZNTFVa1I0bFdYN0p4YXA1bGdEMkJrdFdHY2N1MjBIdjEzcHFZcE85VVVIYkdoaDBxWDRuZ0Y2S3lsWVpHd3hSRnln0gH_AUFVX3lxTFBEdGZDQmljVG9zNEtPWmZtbFBzM29SZVUzTENzaU9VUXVoS1laa1k2ckIwSllDclAtQk5Id0Q1YlRndW81UkRERk8wRHJPQk9zYmxiZDFqbVNfV0dIaEVKUmtmbmo2d1M2X2ktTHlqZEEwdUtvX2lLenRVQU16MkpkZmpTdjhGSE00R0E2R0JLdzRrWW1SVU1CMDFYa0wyN3BrQTVjRlRuWS1ZU0VFTjRXVWRWSEp4dTV0NDRNcEg0RElYRXFZYkhJU0poWTBlZlVzcjJobExETlM5VEZRNWtkakpNcEZEdHY5M05IeVg4bHhUT0lTZ1lyR2M4X3l0aw?oc=5",
-          "published": "Tue, 01 Dec 2026 05:59:30 GMT",
+          "title": "Motherson NSE:MOTHERSON Analyst Meetings December 2026 - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG1BVEl1YTdpV3I5RFdHT2ZZNzdvX012blRIRGp1N0FGMG8yQ3l6di1MTE1ZcHpmaVJSQkxYbGgteUJYWFRwVWowa1FENzI0VVNwUGZ3UElwOTNDbVBaaS04QVFkLXNQeWZ0VVRiN05KVmEtVWlSblRBdFVnSWx1d2M5NWVNYVM3bFNJWWNnUFNKVWxxNzZXRG8yTXVUQ09YRmRiUkI4WlNNOHE4YXZrWHpxN1dpc1ZydDBrSzhJVFZhU09ucF9VN1ZGS3lZVTFQ?oc=5",
+          "published": "Tue, 08 Dec 2026 14:11:00 GMT",
+          "source": "Kalkine India"
+        },
+        {
+          "title": "Airtel, Laurus among 6 large, mid & small-cap stock ideas by Motilal Oswal - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTVqMG1uOXBQajRRTkg2Zm40MWVoMUFQUXFuYXM0ZkYyc0ZwN0xqeTVYYTBFOHFDM1lId0tMRUtxYWFUNzBOOHgzTm1MUTZRaWlnLU1SdDlac2RsVUpwbXBraFU5YTR0MWd6X0JWR1pHUFdTTWpHZElzRDRXMHUxeHNOa3VYcm5FOWpxc19pMG9ocWs1VmR6M1cxaExNQWd6RFVfOGhMUWZyVzJRZmhpODU2M0RhTWl1SlB1V01ZMHJURVZGbnVhX1ZfYzRubE13OS1LV2dyYXFGQTFrVFZ4N0psLVByM3g1Q3hTNHdB0gHzAUFVX3lxTE1RNmdSZ19vTlNOdi1BeXdFSi1yaWFmc1EtQVlLbVowdFBnNHhCZFZnS29lM21HaDlPbWZUM0cwVUJmQWV2TF9uVlRKQXZBSlFKSlRFODlfTzdOYnp1RUNwdHk1YjVKS2RKOWtVT2lhdVJERFRTa3V4ZE0wOXo2aGh3VkJ5LTlZYXRDbUJnaE9mYW5jclZoTlFsM0Q0cW84NHdkWFVOOGJ2cjlMdVJqRFZFUXFYU19xcWVtam52cmhXM21MXzVtNGFTWWxsbjc0ZDF6SnFEbXBpMl9pTnVIeHREc25CZ3ZUUkhTR1o4Y1RHU2Zucw?oc=5",
+          "published": "Fri, 27 Nov 2026 02:14:10 GMT",
           "source": "Business Standard"
+        },
+        {
+          "title": "Adroit Industries (India) Ltd Share Price Today,, ADROITIND Share Price NSE, BSE - Business Today",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnhoZjZlYnVDNk5HekRCZXRIN0JMTkoxTXA0YkFycnVySi1JeVhhelk5X2x1RWhmbFFCY3R5ZzhwY01uN1hPZHZYRk1PUHA2MjkzZUVoODNJcXdpSjFCdDRJTnBSR215TS1fNExOTGt3OGR1X3Y0SFAxNWhjY3I5QmFEeGc4OWJkSml2eXpKSDNqRXAycTFZ?oc=5",
+          "published": "Wed, 09 Dec 2026 10:46:16 GMT",
+          "source": "Business Today"
+        },
+        {
+          "title": "AUTOMOTIVE STAMP Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWXNOR05vUTgtemNlcXEzX0JaUndGakRwMXAyaWxKTVVwcGU5ZXZ3VHIyOUZCeE1zVW5EamVxeXgycVNtbXpvS0M3ekxVa2Q0Q1UxZ1pJdnhqSUZIWUdWVjZrUE5udzAyWlZoaUtRWThvaURUdlJhYVdqbkhwdDZENWMybTFyLWtZcXZKRzk4WjdqSFpQSGJ3ME92THFkd09ZVmNsemJ2bWN1eGdFNXJvN1BIcDlJaWQxRTcxNEFqQllnUUItT3BCM1hDME1BN2lFTnY5am1JSlVRQkZuVW8tS0lRV2c3cEh4b2pwMTVTcmIxRHNEcVpCeEVHWEYwSjRFMFJzRUpjMXhaSVZGMnJMVzc1STlSQnFWM095ZjctaEs4b3JwM2ZWWE4wemIyS201dXNERW85bDNZXzBJb1BMX2JCVXk0ZmFBQWlsZDVZX3kxdw?oc=5",
+          "published": "Fri, 04 Dec 2026 16:18:41 GMT",
+          "source": "Equitymaster"
+        },
+        {
+          "title": "Wheels India Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SUh6MEtjQzh6cnhIbWxFZGE2VEFZT2xaTWhSLUljSWNNN05sQmxmTWotOFItV1pBWUY2SUh1UE1vbjRJZFBlTE51eW4xVE1hajE4Z2E0Y21ieE1KV0RTWEw3MWMzZw?oc=5",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "source": "Upstox"
+        },
+        {
+          "title": "Best Auto Ancillary Stocks in India 2027: Bosch, Motherson and More - Univest",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY1RpT2FqVFg0YXkxeURLc21xVmZ3MW9WdW9oSnZwWFAtdndjRDRkMjF0Z3pybGI5b2d4cGgwbXNBQW5VUG5zQkYzb0NGay12X2RqOTNJUmhTQmR0eG5sVDlkQVF4Z3Q4YVhKTQ?oc=5",
+          "published": "Fri, 04 Dec 2026 06:40:00 GMT",
+          "source": "Univest"
         }
       ]
     }
   },
-  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3ANYKAA"
+  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
 }
