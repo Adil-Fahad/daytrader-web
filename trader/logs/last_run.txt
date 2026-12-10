@@ -1,3 +1,11 @@
-=== Action: orb (2026-12-10 13:36:32 IST) ===
-ORB scan (01:35 IST): 0 breakouts found.
-ORB scan (01:35 IST): 0 breakouts found.
+=== Action: orb (2026-12-10 13:40:08 IST) ===
+ORB scan (09:45 IST): 4 breakouts found.
+  09:45 IST  HAL          ₹ 5660.50  OR 5458.50-5629.50  (+0.55%)
+  09:45 IST  PIDILITIND   ₹ 1606.10  OR 1563.00-1599.40  (+0.42%)
+  09:45 IST  MARICO       ₹  937.35  OR 926.40-934.35  (+0.32%)
+  09:45 IST  ADANIPOWER   ₹  191.50  OR 187.55-191.20  (+0.16%)
+ORB scan (09:45 IST): 4 breakouts found.
+  09:45 IST  HAL          ₹ 5660.50  OR 5458.50-5629.50  (+0.55%)
+  09:45 IST  PIDILITIND   ₹ 1606.10  OR 1563.00-1599.40  (+0.42%)
+  09:45 IST  MARICO       ₹  937.35  OR 926.40-934.35  (+0.32%)
+  09:45 IST  ADANIPOWER   ₹  191.50  OR 187.55-191.20  (+0.16%)

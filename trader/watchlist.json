@@ -1,6 +1,55 @@
 {
   "mode": "orb",
-  "at_time_ist": "01:35",
-  "updated_ist": "2026-12-10 13:36 IST",
-  "hits": []
+  "at_time_ist": "09:45",
+  "updated_ist": "2026-12-10 13:40 IST",
+  "hits": [
+    {
+      "symbol": "HAL",
+      "price": 5660.5,
+      "or_high": 5629.5,
+      "or_low": 5458.5,
+      "ext_pct": 0.55,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHAL"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "price": 1606.1,
+      "or_high": 1599.4,
+      "or_low": 1563.0,
+      "ext_pct": 0.42,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APIDILITIND"
+    },
+    {
+      "symbol": "MARICO",
+      "price": 937.35,
+      "or_high": 934.35,
+      "or_low": 926.4,
+      "ext_pct": 0.32,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMARICO"
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "price": 191.5,
+      "or_high": 191.2,
+      "or_low": 187.55,
+      "ext_pct": 0.16,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AADANIPOWER"
+    }
+  ]
 }
