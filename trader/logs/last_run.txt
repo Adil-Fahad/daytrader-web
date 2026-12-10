@@ -1,3 +1,11 @@
-=== Action: alerts (2026-12-09 16:42:11 IST) ===
-[16:42 IST] NYKAA LTP: ₹381.40 | Stop ₹369.49 | Target ₹404.02 -> HOLDING
-[16:42 IST] NYKAA LTP: ₹381.40 | Stop ₹369.49 | Target ₹404.02 -> HOLDING
+=== Action: daily (2026-12-10 09:50:39 IST) ===
+Scanning 92 NSE cash equities (2026-12-10 09:50 IST)...
+Daily scan complete (67 liquid stocks): 3 setups found:
+  HAL          ₹ 5652.00 (+3.94%)  RSI 74.6  ₹ 469.0Cr  [20d_breakout]
+  BHEL         ₹  434.20 (+1.27%)  RSI 52.8  ₹  63.4Cr  [reclaim_ma20]
+  PIDILITIND   ₹ 1606.40 (+2.97%)  RSI 57.8  ₹  41.5Cr  [reclaim_ma20]
+Scanning 92 NSE cash equities (2026-12-10 09:50 IST)...
+Daily scan complete (67 liquid stocks): 3 setups found:
+  HAL          ₹ 5649.00 (+3.88%)  RSI 74.6  ₹ 469.7Cr  [20d_breakout]
+  BHEL         ₹  434.35 (+1.31%)  RSI 52.9  ₹  63.4Cr  [reclaim_ma20]
+  PIDILITIND   ₹ 1606.40 (+2.97%)  RSI 57.8  ₹  41.5Cr  [reclaim_ma20]
