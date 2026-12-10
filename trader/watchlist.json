@@ -1,43 +1,6 @@
 {
-  "mode": "daily",
-  "updated_ist": "2026-12-10 09:50 IST",
-  "scanned": 67,
-  "hits": [
-    {
-      "symbol": "HAL",
-      "session_date": "2026-12-10",
-      "price": 5649.0,
-      "chg_pct": 3.88,
-      "rsi": 74.6,
-      "turnover_cr": 469.68,
-      "setups": [
-        "20d_breakout"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHAL"
-    },
-    {
-      "symbol": "BHEL",
-      "session_date": "2026-12-10",
-      "price": 434.35,
-      "chg_pct": 1.31,
-      "rsi": 52.9,
-      "turnover_cr": 63.4,
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABHEL"
-    },
-    {
-      "symbol": "PIDILITIND",
-      "session_date": "2026-12-10",
-      "price": 1606.4,
-      "chg_pct": 2.97,
-      "rsi": 57.8,
-      "turnover_cr": 41.5,
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APIDILITIND"
-    }
-  ]
+  "mode": "orb",
+  "at_time_ist": "01:35",
+  "updated_ist": "2026-12-10 13:36 IST",
+  "hits": []
 }
