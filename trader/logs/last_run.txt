@@ -1,27 +1,11 @@
-=== Action: daily (2026-12-11 01:12:08 IST) ===
-Scanning 92 NSE cash equities (2026-12-11 01:12 IST)...
-Daily scan complete (91 liquid stocks): 11 setups found:
-  ETERNAL      ₹  402.35 (+6.05%)  RSI 72.0  ₹3054.6Cr  [20d_breakout]
-  HCLTECH      ₹ 1604.60 (+3.19%)  RSI 73.4  ₹1233.8Cr  [20d_breakout]
-  SBIN         ₹ 1132.50 (+0.85%)  RSI 60.4  ₹1075.3Cr  [reclaim_ma20]
-  CANBK        ₹  136.00 (+2.29%)  RSI 60.5  ₹ 557.1Cr  [reclaim_ma20]
-  NAUKRI       ₹ 1300.00 (+6.78%)  RSI 66.2  ₹ 516.3Cr  [20d_breakout]
-  NYKAA        ₹  381.40 (+2.97%)  RSI 65.4  ₹ 389.3Cr  [20d_breakout]
+=== Action: daily (2026-12-11 09:04:19 IST) ===
+Scanning 92 NSE cash equities (2026-12-11 09:04 IST)...
+Daily scan complete (91 liquid stocks): 3 setups found:
+  ETERNAL      ₹  406.65 (+1.07%)  RSI 73.4  ₹1368.0Cr  [20d_breakout]
   INDUSINDBK   ₹  978.00 (+4.32%)  RSI 60.5  ₹ 367.6Cr  [reclaim_ma20]
-  MOTHERSON    ₹  169.80 (+2.91%)  RSI 55.8  ₹ 360.8Cr  [reclaim_ma20]
-  WIPRO        ₹  204.29 (+0.95%)  RSI 65.9  ₹ 322.4Cr  [20d_breakout]
-  POWERGRID    ₹  269.00 (+2.44%)  RSI 54.8  ₹ 318.1Cr  [reclaim_ma20]
-  DMART        ₹ 3585.00 (+2.63%)  RSI 57.6  ₹ 312.0Cr  [reclaim_ma20]
-Scanning 92 NSE cash equities (2026-12-11 01:12 IST)...
-Daily scan complete (91 liquid stocks): 11 setups found:
-  ETERNAL      ₹  402.35 (+6.05%)  RSI 72.0  ₹3054.6Cr  [20d_breakout]
-  HCLTECH      ₹ 1604.60 (+3.19%)  RSI 73.4  ₹1233.8Cr  [20d_breakout]
-  SBIN         ₹ 1132.50 (+0.85%)  RSI 60.4  ₹1075.3Cr  [reclaim_ma20]
-  CANBK        ₹  136.00 (+2.29%)  RSI 60.5  ₹ 557.1Cr  [reclaim_ma20]
-  NAUKRI       ₹ 1300.00 (+6.78%)  RSI 66.2  ₹ 516.3Cr  [20d_breakout]
-  NYKAA        ₹  381.40 (+2.97%)  RSI 65.4  ₹ 389.3Cr  [20d_breakout]
+  PIDILITIND   ₹ 1599.80 (+2.55%)  RSI 56.9  ₹ 301.5Cr  [reclaim_ma20]
+Scanning 92 NSE cash equities (2026-12-11 09:04 IST)...
+Daily scan complete (91 liquid stocks): 3 setups found:
+  ETERNAL      ₹  406.65 (+1.07%)  RSI 73.4  ₹1368.0Cr  [20d_breakout]
   INDUSINDBK   ₹  978.00 (+4.32%)  RSI 60.5  ₹ 367.6Cr  [reclaim_ma20]
-  MOTHERSON    ₹  169.80 (+2.91%)  RSI 55.8  ₹ 360.8Cr  [reclaim_ma20]
-  WIPRO        ₹  204.29 (+0.95%)  RSI 65.9  ₹ 322.4Cr  [20d_breakout]
-  POWERGRID    ₹  269.00 (+2.44%)  RSI 54.8  ₹ 318.1Cr  [reclaim_ma20]
-  DMART        ₹ 3585.00 (+2.63%)  RSI 57.6  ₹ 312.0Cr  [reclaim_ma20]
+  PIDILITIND   ₹ 1599.80 (+2.55%)  RSI 56.9  ₹ 301.5Cr  [reclaim_ma20]
