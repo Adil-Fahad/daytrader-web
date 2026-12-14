@@ -1,91 +1,91 @@
 {
-  "mode": "orb",
-  "at_time_ist": "09:45",
-  "updated_ist": "2026-12-14 12:17 IST",
+  "mode": "daily",
+  "updated_ist": "2026-12-14 12:18 IST",
+  "scanned": 91,
   "hits": [
     {
-      "symbol": "DIVISLAB",
-      "price": 12935.0,
-      "or_high": 12833.0,
-      "or_low": 12705.0,
-      "ext_pct": 0.79,
-      "bar_time": "09:45",
+      "symbol": "SUNPHARMA",
+      "session_date": "2026-12-14",
+      "price": 1982.4,
+      "chg_pct": 2.87,
+      "rsi": 64.9,
+      "turnover_cr": 780.65,
       "setups": [
-        "orb_15m"
+        "20d_breakout"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADIVISLAB"
-    },
-    {
-      "symbol": "HCLTECH",
-      "price": 1555.0,
-      "or_high": 1544.0,
-      "or_low": 1526.1,
-      "ext_pct": 0.71,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
-    },
-    {
-      "symbol": "HDFCLIFE",
-      "price": 600.9,
-      "or_high": 597.4,
-      "or_low": 591.65,
-      "ext_pct": 0.59,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHDFCLIFE"
-    },
-    {
-      "symbol": "INFY",
-      "price": 1205.0,
-      "or_high": 1199.8,
-      "or_low": 1189.6,
-      "ext_pct": 0.43,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AINFY"
-    },
-    {
-      "symbol": "TECHM",
-      "price": 960.95,
-      "or_high": 957.55,
-      "or_low": 947.0,
-      "ext_pct": 0.36,
-      "bar_time": "09:45",
-      "setups": [
-        "orb_15m"
-      ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHM"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ASUNPHARMA"
     },
     {
       "symbol": "MPHASIS",
-      "price": 2436.0,
-      "or_high": 2430.3,
-      "or_low": 2395.6,
-      "ext_pct": 0.23,
-      "bar_time": "09:45",
+      "session_date": "2026-12-14",
+      "price": 2444.7,
+      "chg_pct": 1.82,
+      "rsi": 49.6,
+      "turnover_cr": 410.44,
       "setups": [
-        "orb_15m"
+        "reclaim_ma20"
       ],
       "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMPHASIS"
     },
     {
-      "symbol": "HINDALCO",
-      "price": 919.45,
-      "or_high": 918.5,
-      "or_low": 909.15,
-      "ext_pct": 0.1,
-      "bar_time": "09:45",
+      "symbol": "BAJAJ-AUTO",
+      "session_date": "2026-12-14",
+      "price": 10536.0,
+      "chg_pct": 0.82,
+      "rsi": 51.8,
+      "turnover_cr": 363.37,
       "setups": [
-        "orb_15m"
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABAJAJ-AUTO"
+    },
+    {
+      "symbol": "HINDALCO",
+      "session_date": "2026-12-14",
+      "price": 923.4,
+      "chg_pct": 1.98,
+      "rsi": 51.5,
+      "turnover_cr": 256.86,
+      "setups": [
+        "reclaim_ma20"
       ],
       "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHINDALCO"
+    },
+    {
+      "symbol": "LICI",
+      "session_date": "2026-12-14",
+      "price": 412.55,
+      "chg_pct": 1.43,
+      "rsi": 58.4,
+      "turnover_cr": 114.63,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ALICI"
+    },
+    {
+      "symbol": "POWERGRID",
+      "session_date": "2026-12-14",
+      "price": 267.0,
+      "chg_pct": 0.58,
+      "rsi": 53.0,
+      "turnover_cr": 97.94,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
+    },
+    {
+      "symbol": "SIEMENS",
+      "session_date": "2026-12-14",
+      "price": 3662.0,
+      "chg_pct": 0.86,
+      "rsi": 52.6,
+      "turnover_cr": 39.65,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ASIEMENS"
     }
   ]
 }
