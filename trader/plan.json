@@ -1,8 +1,8 @@
 {
-  "symbol": "NYKAA",
-  "entry_price": 381.0,
-  "stop_loss": 369.49,
-  "target_price": 404.02,
-  "risk_per_share": 11.51,
+  "symbol": "KOTYARK",
+  "entry_price": 36.9,
+  "stop_loss": 34.4,
+  "target_price": 41.9,
+  "risk_per_share": 2.5,
   "reward_risk": 2.0
 }

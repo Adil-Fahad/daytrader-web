@@ -1,16 +1,16 @@
 {
-  "symbol": "NYKAA",
+  "symbol": "KOTYARK",
   "strategy": "5-15d CNC Swing",
   "replays": 5000,
-  "entry_price": 381.0,
-  "stop_loss": 369.49,
-  "target_price": 404.02,
-  "qty": 12,
-  "target_first_pct": 38.6,
-  "stop_first_pct": 43.2,
-  "neither_pct": 18.3,
-  "win_profit_inr": 276.24,
-  "stop_loss_inr": 138.12,
-  "expected_pnl_inr": 60.7,
-  "verdict": "Negative/flat edge (\u20b960.7/trade)"
+  "entry_price": 36.9,
+  "stop_loss": 34.4,
+  "target_price": 41.9,
+  "qty": 105,
+  "target_first_pct": 31.0,
+  "stop_first_pct": 44.8,
+  "neither_pct": 24.2,
+  "win_profit_inr": 525.0,
+  "stop_loss_inr": 262.5,
+  "expected_pnl_inr": 72.71,
+  "verdict": "Negative/flat edge (\u20b972.71/trade)"
 }

@@ -1,10 +1,10 @@
 {
-  "symbol": "NYKAA",
+  "symbol": "KOTYARK",
   "product": "CNC",
-  "quantity": 12,
-  "entry_price": 381.0,
-  "stop_loss": 369.49,
-  "target_price": 404.02,
-  "capital_required_inr": 4572.0,
-  "max_loss_inr": 138.12
+  "quantity": 105,
+  "entry_price": 36.9,
+  "stop_loss": 34.4,
+  "target_price": 41.9,
+  "capital_required_inr": 3874.5,
+  "max_loss_inr": 262.5
 }
