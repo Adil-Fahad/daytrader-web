@@ -1,70 +1,40 @@
 {
-  "symbol": "MOTHERSON",
+  "symbol": "KOTYARK",
   "market": "NSE cash-equity",
-  "updated_ist": "2026-12-10T09:52:54.526965+05:30",
-  "session_date": "2026-12-10",
+  "updated_ist": "2026-12-14T12:20:57.146314+05:30",
+  "session_date": "2026-12-14",
   "opening_range": {
-    "high": 174.22,
-    "low": 170.74,
-    "midpoint": 172.48
+    "high": 35.97,
+    "low": 34.5,
+    "midpoint": 35.24
   },
   "triggered": false,
   "triggered_at_ist": null,
   "trigger_price": null,
-  "latest_price": 170.66,
+  "latest_price": 34.69,
   "news": {
     "google_news_india": {
       "items": [
         {
-          "title": "Samvardhana Motherson cancels Nov 26 board meet, reopens trading window - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTBJTENNMmlrR2ZJdWdxcjl4cW9rYlRfR0RQNW00c3hWNTFWMzBHNEJfOEZmTm1rTkhpbjZpcEg5NlJEVmRqMmdnRzNwdWlnRHl4V25CM2kzVzFiWDVsRzVicHZhUlZJU3pmcC1KYndfUEpoYWZXalJMUmk0QkVjeG1tdEtfckEteFl0UVB6b1V5emRZMzVXRHdOLTZjWkdFWHhHUHF1ZW1kZWZoNDlVUy03WGx6dDhNaGVjdl9Sb1VGRENpN3c?oc=5",
-          "published": "Thu, 26 Nov 2026 07:52:13 GMT",
+          "title": "Kotyark Industries allots 10.2 crore bonus shares in 10:1 ratio - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOajh4V1MwNG01cjlpeGFQZE0xU09WZV9IMkN6bHhHUFFvTDdiamVfNlRyVEVjM0RCVnFiZDU2NFdIZlZaTUxMNlpQOXRpdnEtMFdqb0RQQUF0VmlhcDRmT25TYkgxVjBXeVoxUlNUM0E0ZHpPdDNxdkdYM2w0NmF0V1hsTE5sYlBUTHNkQnBybG05OVNsZ1ZNdjdWOUNoYXpTYXM4RWYwMzNDUlNpZmRYV0kzcTNfQTQ5TEE?oc=5",
+          "published": "Sun, 13 Dec 2026 02:23:29 GMT",
           "source": "scanx.trade"
         },
         {
-          "title": "Samvardhana Motherson International (NSEI:MOTHERSON) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHN5RkNaby1fVzAtZThWWlNzd3k1ODJRMnQ2ekl4ZnJ2RDFJcElNNmJWaEtKcDlsWmNnUGVVRTB0LWN4RUVRVnBIOHFBTl9mLS1PRTlMM19PbDRnYmpRXzk4U3Q3QTJLYk5SOWNtdV9nc2U3dXF3VWZzYkNsdGtaTG5wMmVXcDVSZlJhX0tDc2ZBSGxLazRrZ0xweE03ZHc0V1ViYVRnT1prcE0?oc=5",
-          "published": "Sat, 05 Dec 2026 08:00:00 GMT",
-          "source": "Simply Wall St"
+          "title": "Kotyark Industries fixes Aug 14 record date for \u20b95 final dividend - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakd2cVZPUFlGRkhzbGpwSVRYc1lPbzhxY0lPMWhDU0lHdWRqVzh5dDNveXJRcTI1RURicklhelZPRnZ3c1BnX0xjaXNvMUFqb0VkaXhoV0NvcHhOTzZrcGdqQnBFYTh6dm13dDdBek5CQVpVYkNISVRZQ3ZOTXhtdVhldGlfYnNaSTZKMXZjU1JfQ1ZScE1vRFFhZFVneEp5eHAxb0IySnpER0xiMjVrdmprZS1TaExhYVpGa1FR?oc=5",
+          "published": "Thu, 10 Dec 2026 03:17:37 GMT",
+          "source": "scanx.trade"
         },
         {
-          "title": "Motherson NSE:MOTHERSON Analyst Meetings December 2026 - Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG1BVEl1YTdpV3I5RFdHT2ZZNzdvX012blRIRGp1N0FGMG8yQ3l6di1MTE1ZcHpmaVJSQkxYbGgteUJYWFRwVWowa1FENzI0VVNwUGZ3UElwOTNDbVBaaS04QVFkLXNQeWZ0VVRiN05KVmEtVWlSblRBdFVnSWx1d2M5NWVNYVM3bFNJWWNnUFNKVWxxNzZXRG8yTXVUQ09YRmRiUkI4WlNNOHE4YXZrWHpxN1dpc1ZydDBrSzhJVFZhU09ucF9VN1ZGS3lZVTFQ?oc=5",
-          "published": "Tue, 08 Dec 2026 14:11:00 GMT",
-          "source": "Kalkine India"
-        },
-        {
-          "title": "Airtel, Laurus among 6 large, mid & small-cap stock ideas by Motilal Oswal - Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTVqMG1uOXBQajRRTkg2Zm40MWVoMUFQUXFuYXM0ZkYyc0ZwN0xqeTVYYTBFOHFDM1lId0tMRUtxYWFUNzBOOHgzTm1MUTZRaWlnLU1SdDlac2RsVUpwbXBraFU5YTR0MWd6X0JWR1pHUFdTTWpHZElzRDRXMHUxeHNOa3VYcm5FOWpxc19pMG9ocWs1VmR6M1cxaExNQWd6RFVfOGhMUWZyVzJRZmhpODU2M0RhTWl1SlB1V01ZMHJURVZGbnVhX1ZfYzRubE13OS1LV2dyYXFGQTFrVFZ4N0psLVByM3g1Q3hTNHdB0gHzAUFVX3lxTE1RNmdSZ19vTlNOdi1BeXdFSi1yaWFmc1EtQVlLbVowdFBnNHhCZFZnS29lM21HaDlPbWZUM0cwVUJmQWV2TF9uVlRKQXZBSlFKSlRFODlfTzdOYnp1RUNwdHk1YjVKS2RKOWtVT2lhdVJERFRTa3V4ZE0wOXo2aGh3VkJ5LTlZYXRDbUJnaE9mYW5jclZoTlFsM0Q0cW84NHdkWFVOOGJ2cjlMdVJqRFZFUXFYU19xcWVtam52cmhXM21MXzVtNGFTWWxsbjc0ZDF6SnFEbXBpMl9pTnVIeHREc25CZ3ZUUkhTR1o4Y1RHU2Zucw?oc=5",
-          "published": "Fri, 27 Nov 2026 02:14:10 GMT",
-          "source": "Business Standard"
-        },
-        {
-          "title": "Adroit Industries (India) Ltd Share Price Today,, ADROITIND Share Price NSE, BSE - Business Today",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnhoZjZlYnVDNk5HekRCZXRIN0JMTkoxTXA0YkFycnVySi1JeVhhelk5X2x1RWhmbFFCY3R5ZzhwY01uN1hPZHZYRk1PUHA2MjkzZUVoODNJcXdpSjFCdDRJTnBSR215TS1fNExOTGt3OGR1X3Y0SFAxNWhjY3I5QmFEeGc4OWJkSml2eXpKSDNqRXAycTFZ?oc=5",
-          "published": "Wed, 09 Dec 2026 10:46:16 GMT",
-          "source": "Business Today"
-        },
-        {
-          "title": "AUTOMOTIVE STAMP Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWXNOR05vUTgtemNlcXEzX0JaUndGakRwMXAyaWxKTVVwcGU5ZXZ3VHIyOUZCeE1zVW5EamVxeXgycVNtbXpvS0M3ekxVa2Q0Q1UxZ1pJdnhqSUZIWUdWVjZrUE5udzAyWlZoaUtRWThvaURUdlJhYVdqbkhwdDZENWMybTFyLWtZcXZKRzk4WjdqSFpQSGJ3ME92THFkd09ZVmNsemJ2bWN1eGdFNXJvN1BIcDlJaWQxRTcxNEFqQllnUUItT3BCM1hDME1BN2lFTnY5am1JSlVRQkZuVW8tS0lRV2c3cEh4b2pwMTVTcmIxRHNEcVpCeEVHWEYwSjRFMFJzRUpjMXhaSVZGMnJMVzc1STlSQnFWM095ZjctaEs4b3JwM2ZWWE4wemIyS201dXNERW85bDNZXzBJb1BMX2JCVXk0ZmFBQWlsZDVZX3kxdw?oc=5",
-          "published": "Fri, 04 Dec 2026 16:18:41 GMT",
-          "source": "Equitymaster"
-        },
-        {
-          "title": "Wheels India Share Price - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SUh6MEtjQzh6cnhIbWxFZGE2VEFZT2xaTWhSLUljSWNNN05sQmxmTWotOFItV1pBWUY2SUh1UE1vbjRJZFBlTE51eW4xVE1hajE4Z2E0Y21ieE1KV0RTWEw3MWMzZw?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "source": "Upstox"
-        },
-        {
-          "title": "Best Auto Ancillary Stocks in India 2027: Bosch, Motherson and More - Univest",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY1RpT2FqVFg0YXkxeURLc21xVmZ3MW9WdW9oSnZwWFAtdndjRDRkMjF0Z3pybGI5b2d4cGgwbXNBQW5VUG5zQkYzb0NGay12X2RqOTNJUmhTQmR0eG5sVDlkQVF4Z3Q4YVhKTQ?oc=5",
-          "published": "Fri, 04 Dec 2026 06:40:00 GMT",
-          "source": "Univest"
+          "title": "Kotyark Industries Q2FY27 Results: Consolidated PAT up 148% YoY to \u20b96.24 crore - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY29VWWFpUV9DOXkwb0RHZEwyR0s1cU14aWRDaHNVaGRIRnVpS1A0N3JmaTNNNVFOTnZNUjdVNW1zLWptODVaT3A0WGhFMm5UYUxMNndJTFM3YTNhZVFodm05dnM4b1BSRndqNTJONENVdGNSUFdKS2FsU1E2cUJqUzU0R1QyNDBVVkJrc1l3N3BTbWFxaENBWnlaYkFWX2xlMmV6amlxczJGMW92Q29PbkJfaFptMW9oNzdMYw?oc=5",
+          "published": "Fri, 11 Dec 2026 22:36:47 GMT",
+          "source": "scanx.trade"
         }
       ]
     }
   },
-  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+  "tradingview": "https://www.tradingview.com/chart/?symbol=NSE%3AKOTYARK"
 }

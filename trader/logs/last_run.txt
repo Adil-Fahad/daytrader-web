@@ -1,19 +1,3 @@
-=== Action: daily (2026-12-14 12:18:41 IST) ===
-Scanning 92 NSE cash equities (2026-12-14 12:18 IST)...
-Daily scan complete (91 liquid stocks): 7 setups found:
-  SUNPHARMA    ₹ 1981.60 (+2.83%)  RSI 64.8  ₹ 780.1Cr  [20d_breakout]
-  MPHASIS      ₹ 2450.00 (+2.04%)  RSI 50.0  ₹ 410.1Cr  [reclaim_ma20]
-  BAJAJ-AUTO   ₹10530.00 (+0.77%)  RSI 51.7  ₹ 363.1Cr  [reclaim_ma20]
-  HINDALCO     ₹  923.50 (+1.99%)  RSI 51.5  ₹ 256.9Cr  [reclaim_ma20]
-  LICI         ₹  412.55 (+1.43%)  RSI 58.4  ₹ 114.6Cr  [reclaim_ma20]
-  POWERGRID    ₹  267.10 (+0.62%)  RSI 53.1  ₹  97.9Cr  [reclaim_ma20]
-  SIEMENS      ₹ 3663.00 (+0.89%)  RSI 52.7  ₹  39.7Cr  [reclaim_ma20]
-Scanning 92 NSE cash equities (2026-12-14 12:18 IST)...
-Daily scan complete (91 liquid stocks): 7 setups found:
-  SUNPHARMA    ₹ 1982.40 (+2.87%)  RSI 64.9  ₹ 780.6Cr  [20d_breakout]
-  MPHASIS      ₹ 2444.70 (+1.82%)  RSI 49.6  ₹ 410.4Cr  [reclaim_ma20]
-  BAJAJ-AUTO   ₹10536.00 (+0.82%)  RSI 51.8  ₹ 363.4Cr  [reclaim_ma20]
-  HINDALCO     ₹  923.40 (+1.98%)  RSI 51.5  ₹ 256.9Cr  [reclaim_ma20]
-  LICI         ₹  412.55 (+1.43%)  RSI 58.4  ₹ 114.6Cr  [reclaim_ma20]
-  POWERGRID    ₹  267.00 (+0.58%)  RSI 53.0  ₹  97.9Cr  [reclaim_ma20]
-  SIEMENS      ₹ 3662.00 (+0.86%)  RSI 52.6  ₹  39.6Cr  [reclaim_ma20]
+=== Action: research (2026-12-14 12:20:56 IST) ===
+Research saved for KOTYARK: LTP ₹34.69 | OR ₹34.50–₹35.97 | Triggered=False
+Research saved for KOTYARK: LTP ₹34.69 | OR ₹34.50–₹35.97 | Triggered=False
