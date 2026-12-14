@@ -1,31 +1,91 @@
 {
-  "mode": "daily",
-  "updated_ist": "2026-12-12 08:56 IST",
-  "scanned": 91,
+  "mode": "orb",
+  "at_time_ist": "09:45",
+  "updated_ist": "2026-12-14 12:17 IST",
   "hits": [
     {
-      "symbol": "ETERNAL",
-      "session_date": "2026-12-10",
-      "price": 406.65,
-      "chg_pct": 1.07,
-      "rsi": 73.3,
-      "turnover_cr": 1368.05,
+      "symbol": "DIVISLAB",
+      "price": 12935.0,
+      "or_high": 12833.0,
+      "or_low": 12705.0,
+      "ext_pct": 0.79,
+      "bar_time": "09:45",
       "setups": [
-        "20d_breakout"
+        "orb_15m"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AETERNAL"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADIVISLAB"
     },
     {
-      "symbol": "PIDILITIND",
-      "session_date": "2026-12-10",
-      "price": 1599.8,
-      "chg_pct": 2.55,
-      "rsi": 56.8,
-      "turnover_cr": 301.53,
+      "symbol": "HCLTECH",
+      "price": 1555.0,
+      "or_high": 1544.0,
+      "or_low": 1526.1,
+      "ext_pct": 0.71,
+      "bar_time": "09:45",
       "setups": [
-        "reclaim_ma20"
+        "orb_15m"
       ],
-      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APIDILITIND"
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHCLTECH"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "price": 600.9,
+      "or_high": 597.4,
+      "or_low": 591.65,
+      "ext_pct": 0.59,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHDFCLIFE"
+    },
+    {
+      "symbol": "INFY",
+      "price": 1205.0,
+      "or_high": 1199.8,
+      "or_low": 1189.6,
+      "ext_pct": 0.43,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AINFY"
+    },
+    {
+      "symbol": "TECHM",
+      "price": 960.95,
+      "or_high": 957.55,
+      "or_low": 947.0,
+      "ext_pct": 0.36,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHM"
+    },
+    {
+      "symbol": "MPHASIS",
+      "price": 2436.0,
+      "or_high": 2430.3,
+      "or_low": 2395.6,
+      "ext_pct": 0.23,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMPHASIS"
+    },
+    {
+      "symbol": "HINDALCO",
+      "price": 919.45,
+      "or_high": 918.5,
+      "or_low": 909.15,
+      "ext_pct": 0.1,
+      "bar_time": "09:45",
+      "setups": [
+        "orb_15m"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHINDALCO"
     }
   ]
 }

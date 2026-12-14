@@ -1,9 +1,17 @@
-=== Action: daily (2026-12-12 08:56:22 IST) ===
-Scanning 92 NSE cash equities (2026-12-12 08:56 IST)...
-Daily scan complete (91 liquid stocks): 2 setups found:
-  ETERNAL      ₹  406.65 (+1.07%)  RSI 73.3  ₹1368.0Cr  [20d_breakout]
-  PIDILITIND   ₹ 1599.80 (+2.55%)  RSI 56.8  ₹ 301.5Cr  [reclaim_ma20]
-Scanning 92 NSE cash equities (2026-12-12 08:56 IST)...
-Daily scan complete (91 liquid stocks): 2 setups found:
-  ETERNAL      ₹  406.65 (+1.07%)  RSI 73.3  ₹1368.0Cr  [20d_breakout]
-  PIDILITIND   ₹ 1599.80 (+2.55%)  RSI 56.8  ₹ 301.5Cr  [reclaim_ma20]
+=== Action: orb (2026-12-14 12:17:35 IST) ===
+ORB scan (09:45 IST): 7 breakouts found.
+  09:45 IST  DIVISLAB     ₹12935.00  OR 12705.00-12833.00  (+0.79%)
+  09:45 IST  HCLTECH      ₹ 1555.00  OR 1526.10-1544.00  (+0.71%)
+  09:45 IST  HDFCLIFE     ₹  600.90  OR 591.65-597.40  (+0.59%)
+  09:45 IST  INFY         ₹ 1205.00  OR 1189.60-1199.80  (+0.43%)
+  09:45 IST  TECHM        ₹  960.95  OR 947.00-957.55  (+0.36%)
+  09:45 IST  MPHASIS      ₹ 2436.00  OR 2395.60-2430.30  (+0.23%)
+  09:45 IST  HINDALCO     ₹  919.45  OR 909.15-918.50  (+0.10%)
+ORB scan (09:45 IST): 7 breakouts found.
+  09:45 IST  DIVISLAB     ₹12935.00  OR 12705.00-12833.00  (+0.79%)
+  09:45 IST  HCLTECH      ₹ 1555.00  OR 1526.10-1544.00  (+0.71%)
+  09:45 IST  HDFCLIFE     ₹  600.90  OR 591.65-597.40  (+0.59%)
+  09:45 IST  INFY         ₹ 1205.00  OR 1189.60-1199.80  (+0.43%)
+  09:45 IST  TECHM        ₹  960.95  OR 947.00-957.55  (+0.36%)
+  09:45 IST  MPHASIS      ₹ 2436.00  OR 2395.60-2430.30  (+0.23%)
+  09:45 IST  HINDALCO     ₹  919.45  OR 909.15-918.50  (+0.10%)
