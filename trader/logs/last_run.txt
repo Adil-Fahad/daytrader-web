@@ -1,3 +1,45 @@
-=== Action: universe (2026-12-14 14:34:18 IST) ===
-NSE Universe ready: 496 cash-equity symbols saved to trader/universe.txt
-NSE Universe ready: 496 cash-equity symbols saved to trader/universe.txt
+=== Action: daily (2026-12-15 02:23:07 IST) ===
+Scanning 496 NSE cash equities (2026-12-15 02:23 IST)...
+Daily scan complete (437 liquid stocks): 48 setups found:
+  SWIGGY       ₹  217.23 (+12.67%)  RSI 65.6  ₹5263.2Cr  [20d_breakout]
+  AXISBANK     ₹ 1467.50 (+3.05%)  RSI 67.0  ₹1313.7Cr  [20d_breakout]
+  M&M          ₹ 3480.00 (+2.17%)  RSI 62.3  ₹ 750.4Cr  [reclaim_ma20]
+  INDIGO       ₹ 5820.00 (+2.75%)  RSI 67.9  ₹ 723.5Cr  [20d_breakout]
+  KOTAKBANK    ₹  520.50 (+2.06%)  RSI 62.6  ₹ 696.3Cr  [reclaim_ma20]
+  TMPV         ₹  266.65 (+3.35%)  RSI 49.5  ₹ 679.8Cr  [reclaim_ma20]
+  BAJFINANCE   ₹ 1096.00 (+2.11%)  RSI 55.4  ₹ 654.8Cr  [reclaim_ma20]
+  LT           ₹ 4163.50 (+1.23%)  RSI 58.0  ₹ 651.7Cr  [reclaim_ma20]
+  ITC          ₹  305.50 (+1.46%)  RSI 62.5  ₹ 463.6Cr  [reclaim_ma20]
+  TVSMOTOR     ₹ 4480.00 (+3.70%)  RSI 54.9  ₹ 434.2Cr  [reclaim_ma20]
+  BHEL         ₹  433.75 (+1.04%)  RSI 53.1  ₹ 404.2Cr  [reclaim_ma20]
+  HINDPETRO    ₹  393.50 (+2.26%)  RSI 60.0  ₹ 313.6Cr  [reclaim_ma20]
+  HEROMOTOCO   ₹ 5502.50 (+1.73%)  RSI 53.1  ₹ 312.9Cr  [reclaim_ma20]
+  BPCL         ₹  305.00 (+3.11%)  RSI 53.7  ₹ 297.0Cr  [reclaim_ma20]
+  BANKBARODA   ₹  300.75 (+2.02%)  RSI 75.1  ₹ 285.9Cr  [20d_breakout]
+  CRAFTSMAN    ₹13606.00 (+6.81%)  RSI 79.9  ₹ 283.0Cr  [20d_breakout]
+  APOLLOTYRE   ₹  456.80 (+4.84%)  RSI 71.0  ₹ 223.0Cr  [20d_breakout]
+  MARICO       ₹  952.80 (+1.52%)  RSI 64.1  ₹ 206.4Cr  [20d_breakout]
+  DLF          ₹  798.80 (+1.31%)  RSI 62.5  ₹ 205.2Cr  [reclaim_ma20]
+  MAHABANK     ₹  107.16 (+1.63%)  RSI 73.6  ₹ 198.8Cr  [20d_breakout]
+Scanning 496 NSE cash equities (2026-12-15 02:24 IST)...
+Daily scan complete (438 liquid stocks): 48 setups found:
+  SWIGGY       ₹  217.23 (+12.67%)  RSI 65.6  ₹5263.2Cr  [20d_breakout]
+  AXISBANK     ₹ 1467.50 (+3.05%)  RSI 67.0  ₹1313.7Cr  [20d_breakout]
+  M&M          ₹ 3480.00 (+2.17%)  RSI 62.3  ₹ 750.4Cr  [reclaim_ma20]
+  INDIGO       ₹ 5820.00 (+2.75%)  RSI 67.9  ₹ 723.5Cr  [20d_breakout]
+  KOTAKBANK    ₹  520.50 (+2.06%)  RSI 62.6  ₹ 696.3Cr  [reclaim_ma20]
+  TMPV         ₹  266.65 (+3.35%)  RSI 49.5  ₹ 679.8Cr  [reclaim_ma20]
+  BAJFINANCE   ₹ 1096.00 (+2.11%)  RSI 55.4  ₹ 654.8Cr  [reclaim_ma20]
+  LT           ₹ 4163.50 (+1.23%)  RSI 58.0  ₹ 651.7Cr  [reclaim_ma20]
+  ITC          ₹  305.50 (+1.46%)  RSI 62.5  ₹ 463.6Cr  [reclaim_ma20]
+  TVSMOTOR     ₹ 4480.00 (+3.70%)  RSI 54.9  ₹ 434.2Cr  [reclaim_ma20]
+  BHEL         ₹  433.75 (+1.04%)  RSI 53.1  ₹ 404.2Cr  [reclaim_ma20]
+  HINDPETRO    ₹  393.50 (+2.26%)  RSI 60.0  ₹ 313.6Cr  [reclaim_ma20]
+  HEROMOTOCO   ₹ 5502.50 (+1.73%)  RSI 53.1  ₹ 312.9Cr  [reclaim_ma20]
+  BPCL         ₹  305.00 (+3.11%)  RSI 53.7  ₹ 297.0Cr  [reclaim_ma20]
+  BANKBARODA   ₹  300.75 (+2.02%)  RSI 75.1  ₹ 285.9Cr  [20d_breakout]
+  CRAFTSMAN    ₹13606.00 (+6.81%)  RSI 79.9  ₹ 283.0Cr  [20d_breakout]
+  APOLLOTYRE   ₹  456.80 (+4.84%)  RSI 71.0  ₹ 223.0Cr  [20d_breakout]
+  MARICO       ₹  952.80 (+1.52%)  RSI 64.1  ₹ 206.4Cr  [20d_breakout]
+  DLF          ₹  798.80 (+1.31%)  RSI 62.5  ₹ 205.2Cr  [reclaim_ma20]
+  MAHABANK     ₹  107.16 (+1.63%)  RSI 73.6  ₹ 198.8Cr  [20d_breakout]

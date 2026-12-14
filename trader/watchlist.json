@@ -1,6 +1,583 @@
 {
-  "mode": "orb",
-  "at_time_ist": "01",
-  "updated_ist": "2026-12-14 13:59 IST",
-  "hits": []
+  "mode": "daily",
+  "updated_ist": "2026-12-15 02:24 IST",
+  "scanned": 438,
+  "hits": [
+    {
+      "symbol": "SWIGGY",
+      "session_date": "2026-12-11",
+      "price": 217.23,
+      "chg_pct": 12.67,
+      "rsi": 65.6,
+      "turnover_cr": 5263.25,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ASWIGGY"
+    },
+    {
+      "symbol": "AXISBANK",
+      "session_date": "2026-12-11",
+      "price": 1467.5,
+      "chg_pct": 3.05,
+      "rsi": 67.0,
+      "turnover_cr": 1313.74,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AAXISBANK"
+    },
+    {
+      "symbol": "M&M",
+      "session_date": "2026-12-11",
+      "price": 3480.0,
+      "chg_pct": 2.17,
+      "rsi": 62.3,
+      "turnover_cr": 750.37,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AM%26M"
+    },
+    {
+      "symbol": "INDIGO",
+      "session_date": "2026-12-11",
+      "price": 5820.0,
+      "chg_pct": 2.75,
+      "rsi": 67.9,
+      "turnover_cr": 723.5,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AINDIGO"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "session_date": "2026-12-11",
+      "price": 520.5,
+      "chg_pct": 2.06,
+      "rsi": 62.6,
+      "turnover_cr": 696.29,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AKOTAKBANK"
+    },
+    {
+      "symbol": "TMPV",
+      "session_date": "2026-12-11",
+      "price": 266.65,
+      "chg_pct": 3.35,
+      "rsi": 49.5,
+      "turnover_cr": 679.82,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATMPV"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "session_date": "2026-12-11",
+      "price": 1096.0,
+      "chg_pct": 2.11,
+      "rsi": 55.4,
+      "turnover_cr": 654.76,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABAJFINANCE"
+    },
+    {
+      "symbol": "LT",
+      "session_date": "2026-12-11",
+      "price": 4163.5,
+      "chg_pct": 1.23,
+      "rsi": 58.0,
+      "turnover_cr": 651.7,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ALT"
+    },
+    {
+      "symbol": "ITC",
+      "session_date": "2026-12-11",
+      "price": 305.5,
+      "chg_pct": 1.46,
+      "rsi": 62.5,
+      "turnover_cr": 463.63,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AITC"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "session_date": "2026-12-11",
+      "price": 4480.0,
+      "chg_pct": 3.7,
+      "rsi": 54.9,
+      "turnover_cr": 434.25,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATVSMOTOR"
+    },
+    {
+      "symbol": "BHEL",
+      "session_date": "2026-12-11",
+      "price": 433.75,
+      "chg_pct": 1.04,
+      "rsi": 53.1,
+      "turnover_cr": 404.21,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABHEL"
+    },
+    {
+      "symbol": "HINDPETRO",
+      "session_date": "2026-12-11",
+      "price": 393.5,
+      "chg_pct": 2.26,
+      "rsi": 60.0,
+      "turnover_cr": 313.59,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHINDPETRO"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "session_date": "2026-12-11",
+      "price": 5502.5,
+      "chg_pct": 1.73,
+      "rsi": 53.1,
+      "turnover_cr": 312.93,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHEROMOTOCO"
+    },
+    {
+      "symbol": "BPCL",
+      "session_date": "2026-12-11",
+      "price": 305.0,
+      "chg_pct": 3.11,
+      "rsi": 53.7,
+      "turnover_cr": 297.04,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABPCL"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "session_date": "2026-12-11",
+      "price": 300.75,
+      "chg_pct": 2.02,
+      "rsi": 75.1,
+      "turnover_cr": 285.91,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABANKBARODA"
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "session_date": "2026-12-11",
+      "price": 13606.0,
+      "chg_pct": 6.81,
+      "rsi": 79.9,
+      "turnover_cr": 282.98,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACRAFTSMAN"
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "session_date": "2026-12-11",
+      "price": 456.8,
+      "chg_pct": 4.84,
+      "rsi": 71.0,
+      "turnover_cr": 223.04,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AAPOLLOTYRE"
+    },
+    {
+      "symbol": "MARICO",
+      "session_date": "2026-12-11",
+      "price": 952.8,
+      "chg_pct": 1.52,
+      "rsi": 64.1,
+      "turnover_cr": 206.37,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMARICO"
+    },
+    {
+      "symbol": "DLF",
+      "session_date": "2026-12-11",
+      "price": 798.8,
+      "chg_pct": 1.31,
+      "rsi": 62.5,
+      "turnover_cr": 205.15,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADLF"
+    },
+    {
+      "symbol": "MAHABANK",
+      "session_date": "2026-12-11",
+      "price": 107.16,
+      "chg_pct": 1.63,
+      "rsi": 73.6,
+      "turnover_cr": 198.77,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMAHABANK"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "session_date": "2026-12-11",
+      "price": 1254.9,
+      "chg_pct": 0.47,
+      "rsi": 64.1,
+      "turnover_cr": 191.27,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AZYDUSLIFE"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session_date": "2026-12-11",
+      "price": 2616.6,
+      "chg_pct": 1.71,
+      "rsi": 60.4,
+      "turnover_cr": 188.26,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AASIANPAINT"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "session_date": "2026-12-11",
+      "price": 1638.0,
+      "chg_pct": 2.39,
+      "rsi": 62.5,
+      "turnover_cr": 180.24,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APIDILITIND"
+    },
+    {
+      "symbol": "POWERGRID",
+      "session_date": "2026-12-11",
+      "price": 265.45,
+      "chg_pct": 0.59,
+      "rsi": 51.5,
+      "turnover_cr": 179.92,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOWERGRID"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "session_date": "2026-12-11",
+      "price": 169.25,
+      "chg_pct": 2.58,
+      "rsi": 54.7,
+      "turnover_cr": 176.72,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTHERSON"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "session_date": "2026-12-11",
+      "price": 1865.0,
+      "chg_pct": 1.61,
+      "rsi": 55.8,
+      "turnover_cr": 175.03,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABAJAJFINSV"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "session_date": "2026-12-11",
+      "price": 1295.4,
+      "chg_pct": 0.97,
+      "rsi": 72.1,
+      "turnover_cr": 158.07,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMOTILALOFS"
+    },
+    {
+      "symbol": "CEATLTD",
+      "session_date": "2026-12-11",
+      "price": 3715.5,
+      "chg_pct": 4.07,
+      "rsi": 65.6,
+      "turnover_cr": 122.15,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACEATLTD"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "session_date": "2026-12-11",
+      "price": 591.85,
+      "chg_pct": 1.91,
+      "rsi": 57.4,
+      "turnover_cr": 119.11,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHDFCLIFE"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "session_date": "2026-12-11",
+      "price": 1146.1,
+      "chg_pct": 1.25,
+      "rsi": 58.0,
+      "turnover_cr": 110.38,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATATACONSUM"
+    },
+    {
+      "symbol": "DEVYANI",
+      "session_date": "2026-12-11",
+      "price": 128.29,
+      "chg_pct": 2.7,
+      "rsi": 55.0,
+      "turnover_cr": 96.68,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADEVYANI"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session_date": "2026-12-11",
+      "price": 4959.0,
+      "chg_pct": 1.31,
+      "rsi": 54.0,
+      "turnover_cr": 87.22,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABRITANNIA"
+    },
+    {
+      "symbol": "LICI",
+      "session_date": "2026-12-11",
+      "price": 406.75,
+      "chg_pct": 0.36,
+      "rsi": 53.0,
+      "turnover_cr": 77.04,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ALICI"
+    },
+    {
+      "symbol": "MSUMI",
+      "session_date": "2026-12-11",
+      "price": 41.12,
+      "chg_pct": 2.19,
+      "rsi": 58.3,
+      "turnover_cr": 62.0,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMSUMI"
+    },
+    {
+      "symbol": "LGEINDIA",
+      "session_date": "2026-12-11",
+      "price": 1757.3,
+      "chg_pct": 1.25,
+      "rsi": 53.0,
+      "turnover_cr": 45.22,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ALGEINDIA"
+    },
+    {
+      "symbol": "JKTYRE",
+      "session_date": "2026-12-11",
+      "price": 386.55,
+      "chg_pct": 2.36,
+      "rsi": 65.2,
+      "turnover_cr": 44.05,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AJKTYRE"
+    },
+    {
+      "symbol": "ENDURANCE",
+      "session_date": "2026-12-11",
+      "price": 2757.8,
+      "chg_pct": 3.48,
+      "rsi": 67.1,
+      "turnover_cr": 35.33,
+      "setups": [
+        "20d_breakout"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AENDURANCE"
+    },
+    {
+      "symbol": "POONAWALLA",
+      "session_date": "2026-12-11",
+      "price": 508.1,
+      "chg_pct": 1.18,
+      "rsi": 57.7,
+      "turnover_cr": 34.76,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3APOONAWALLA"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "session_date": "2026-12-11",
+      "price": 1888.0,
+      "chg_pct": 1.13,
+      "rsi": 55.6,
+      "turnover_cr": 32.55,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AOBEROIRLTY"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "session_date": "2026-12-11",
+      "price": 2357.0,
+      "chg_pct": 2.1,
+      "rsi": 56.1,
+      "turnover_cr": 28.38,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ABALKRISIND"
+    },
+    {
+      "symbol": "HOMEFIRST",
+      "session_date": "2026-12-11",
+      "price": 929.25,
+      "chg_pct": 1.32,
+      "rsi": 27.1,
+      "turnover_cr": 21.82,
+      "setups": [
+        "oversold_bounce"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AHOMEFIRST"
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "session_date": "2026-12-11",
+      "price": 1459.8,
+      "chg_pct": 0.63,
+      "rsi": 57.3,
+      "turnover_cr": 19.16,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ADEEPAKFERT"
+    },
+    {
+      "symbol": "MINDACORP",
+      "session_date": "2026-12-11",
+      "price": 723.8,
+      "chg_pct": 2.04,
+      "rsi": 57.2,
+      "turnover_cr": 16.06,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AMINDACORP"
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "session_date": "2026-12-11",
+      "price": 1422.0,
+      "chg_pct": 2.39,
+      "rsi": 53.7,
+      "turnover_cr": 15.75,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ACHOLAHLDNG"
+    },
+    {
+      "symbol": "JAINREC",
+      "session_date": "2026-12-11",
+      "price": 283.55,
+      "chg_pct": 0.64,
+      "rsi": 52.6,
+      "turnover_cr": 12.63,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3AJAINREC"
+    },
+    {
+      "symbol": "TECHNOE",
+      "session_date": "2026-12-11",
+      "price": 943.4,
+      "chg_pct": 1.87,
+      "rsi": 52.3,
+      "turnover_cr": 10.75,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ATECHNOE"
+    },
+    {
+      "symbol": "NSLNISP",
+      "session_date": "2026-12-11",
+      "price": 36.65,
+      "chg_pct": 0.11,
+      "rsi": 31.9,
+      "turnover_cr": 8.23,
+      "setups": [
+        "oversold_bounce"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANSLNISP"
+    },
+    {
+      "symbol": "NUVOCO",
+      "session_date": "2026-12-11",
+      "price": 362.65,
+      "chg_pct": 2.39,
+      "rsi": 59.1,
+      "turnover_cr": 6.1,
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "tv_url": "https://www.tradingview.com/chart/?symbol=NSE%3ANUVOCO"
+    }
+  ]
 }
