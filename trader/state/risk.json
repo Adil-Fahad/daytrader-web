@@ -1,8 +1,8 @@
 {
   "verdict": "PASS",
-  "symbol": "KOTYARK",
-  "qty": 105,
-  "capital_required_inr": 3874.5,
-  "max_loss_inr": 262.5,
+  "symbol": "LT",
+  "qty": 1,
+  "capital_required_inr": 4290.0,
+  "max_loss_inr": 128.7,
   "reasons": []
 }

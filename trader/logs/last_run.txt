@@ -1,3 +1,9 @@
-=== Action: research (2026-12-16 14:52:23 IST) ===
-Research saved for LT: LTP ₹4294.00 | OR ₹4265.00–₹4349.80 | Triggered=True
-Research saved for LT: LTP ₹4292.80 | OR ₹4265.00–₹4349.80 | Triggered=True
+=== Action: plan-and-size (2026-12-16 14:53:52 IST) ===
+=== PLAN & TIME MACHINE (LT | 5-15d CNC Swing) ===
+Entry: ₹4290.00 | Stop-Loss: ₹4161.30 | Target (2R): ₹4547.40
+CNC Qty: 1 sh | Capital: ₹4,290.00 | Max Loss: ₹128.70 | Risk Gate: PASS
+5,000 Replays: 27.6% Target (+₹257.40) vs 45.7% Stop (-₹128.70) | Expected P&L: ₹+29.78 -> Negative/flat edge (₹29.78/trade)
+=== PLAN & TIME MACHINE (LT | 5-15d CNC Swing) ===
+Entry: ₹4290.00 | Stop-Loss: ₹4161.30 | Target (2R): ₹4547.40
+CNC Qty: 1 sh | Capital: ₹4,290.00 | Max Loss: ₹128.70 | Risk Gate: PASS
+5,000 Replays: 27.6% Target (+₹257.40) vs 45.7% Stop (-₹128.70) | Expected P&L: ₹+29.78 -> Negative/flat edge (₹29.78/trade)
