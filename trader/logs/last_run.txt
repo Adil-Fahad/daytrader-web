@@ -1,9 +1,45 @@
-=== Action: plan-and-size (2026-12-16 14:53:52 IST) ===
-=== PLAN & TIME MACHINE (LT | 5-15d CNC Swing) ===
-Entry: ₹4290.00 | Stop-Loss: ₹4161.30 | Target (2R): ₹4547.40
-CNC Qty: 1 sh | Capital: ₹4,290.00 | Max Loss: ₹128.70 | Risk Gate: PASS
-5,000 Replays: 27.6% Target (+₹257.40) vs 45.7% Stop (-₹128.70) | Expected P&L: ₹+29.78 -> Negative/flat edge (₹29.78/trade)
-=== PLAN & TIME MACHINE (LT | 5-15d CNC Swing) ===
-Entry: ₹4290.00 | Stop-Loss: ₹4161.30 | Target (2R): ₹4547.40
-CNC Qty: 1 sh | Capital: ₹4,290.00 | Max Loss: ₹128.70 | Risk Gate: PASS
-5,000 Replays: 27.6% Target (+₹257.40) vs 45.7% Stop (-₹128.70) | Expected P&L: ₹+29.78 -> Negative/flat edge (₹29.78/trade)
+=== Action: daily (2026-12-16 20:53:31 IST) ===
+Scanning 496 NSE cash equities (2026-12-16 20:53 IST)...
+Daily scan complete (438 liquid stocks): 24 setups found:
+  DATAPATTNS   ₹ 5049.00 (+8.70%)  RSI 71.3  ₹2138.3Cr  [20d_breakout]
+  LT           ₹ 4290.00 (+0.68%)  RSI 67.5  ₹1668.3Cr  [20d_breakout]
+  SUNPHARMA    ₹ 2084.30 (+2.04%)  RSI 73.8  ₹1002.8Cr  [20d_breakout]
+  BLS          ₹  248.37 (+5.21%)  RSI 68.7  ₹ 884.1Cr  [20d_breakout]
+  PATANJALI    ₹  330.00 (+0.15%)  RSI 30.5  ₹ 685.3Cr  [oversold_bounce]
+  GLENMARK     ₹ 3125.20 (+1.37%)  RSI 71.9  ₹ 552.0Cr  [20d_breakout]
+  TORNTPHARM   ₹ 5184.50 (+1.53%)  RSI 66.7  ₹ 292.7Cr  [20d_breakout]
+  CRISIL       ₹ 3886.00 (+0.13%)  RSI 28.1  ₹ 273.4Cr  [oversold_bounce]
+  MEESHO       ₹  261.90 (+1.10%)  RSI 55.6  ₹ 249.3Cr  [reclaim_ma20]
+  NESTLEIND    ₹ 1315.00 (+2.03%)  RSI 55.6  ₹ 234.2Cr  [reclaim_ma20]
+  PVRINOX      ₹ 1721.90 (+2.94%)  RSI 61.5  ₹ 191.4Cr  [reclaim_ma20]
+  ASTERDM      ₹  872.85 (+1.96%)  RSI 74.4  ₹ 185.4Cr  [20d_breakout]
+  RUBICON      ₹ 2130.80 (+3.88%)  RSI 76.8  ₹ 179.8Cr  [20d_breakout]
+  CHOICEIN     ₹  789.85 (+1.51%)  RSI 70.4  ₹ 168.2Cr  [20d_breakout]
+  PFOCUS       ₹  246.29 (+2.17%)  RSI 47.6  ₹ 154.9Cr  [reclaim_ma20]
+  CARTRADE     ₹ 2627.40 (+2.93%)  RSI 52.5  ₹ 144.0Cr  [reclaim_ma20]
+  BRITANNIA    ₹ 4935.00 (+1.57%)  RSI 52.5  ₹ 109.4Cr  [reclaim_ma20]
+  RRKABEL      ₹ 1616.70 (+1.04%)  RSI 31.5  ₹ 105.3Cr  [oversold_bounce]
+  DMART        ₹ 3538.00 (+1.74%)  RSI 53.0  ₹  97.7Cr  [reclaim_ma20]
+  ZENTEC       ₹ 1859.40 (+0.42%)  RSI 51.8  ₹  80.2Cr  [reclaim_ma20]
+Scanning 496 NSE cash equities (2026-12-16 20:54 IST)...
+Daily scan complete (438 liquid stocks): 24 setups found:
+  DATAPATTNS   ₹ 5049.00 (+8.70%)  RSI 71.3  ₹2138.3Cr  [20d_breakout]
+  LT           ₹ 4290.00 (+0.68%)  RSI 67.5  ₹1668.3Cr  [20d_breakout]
+  SUNPHARMA    ₹ 2084.30 (+2.04%)  RSI 73.8  ₹1002.8Cr  [20d_breakout]
+  BLS          ₹  248.37 (+5.21%)  RSI 68.7  ₹ 884.1Cr  [20d_breakout]
+  PATANJALI    ₹  330.00 (+0.15%)  RSI 30.5  ₹ 685.3Cr  [oversold_bounce]
+  GLENMARK     ₹ 3125.20 (+1.37%)  RSI 71.9  ₹ 552.0Cr  [20d_breakout]
+  TORNTPHARM   ₹ 5184.50 (+1.53%)  RSI 66.7  ₹ 292.7Cr  [20d_breakout]
+  CRISIL       ₹ 3886.00 (+0.13%)  RSI 28.1  ₹ 273.4Cr  [oversold_bounce]
+  MEESHO       ₹  261.90 (+1.10%)  RSI 55.6  ₹ 249.3Cr  [reclaim_ma20]
+  NESTLEIND    ₹ 1315.00 (+2.03%)  RSI 55.6  ₹ 234.2Cr  [reclaim_ma20]
+  PVRINOX      ₹ 1721.90 (+2.94%)  RSI 61.5  ₹ 191.4Cr  [reclaim_ma20]
+  ASTERDM      ₹  872.85 (+1.96%)  RSI 74.4  ₹ 185.4Cr  [20d_breakout]
+  RUBICON      ₹ 2130.80 (+3.88%)  RSI 76.8  ₹ 179.8Cr  [20d_breakout]
+  CHOICEIN     ₹  789.85 (+1.51%)  RSI 70.4  ₹ 168.2Cr  [20d_breakout]
+  PFOCUS       ₹  246.29 (+2.17%)  RSI 47.6  ₹ 154.9Cr  [reclaim_ma20]
+  CARTRADE     ₹ 2627.40 (+2.93%)  RSI 52.5  ₹ 144.0Cr  [reclaim_ma20]
+  BRITANNIA    ₹ 4935.00 (+1.57%)  RSI 52.5  ₹ 109.4Cr  [reclaim_ma20]
+  RRKABEL      ₹ 1616.70 (+1.04%)  RSI 31.5  ₹ 105.3Cr  [oversold_bounce]
+  DMART        ₹ 3538.00 (+1.74%)  RSI 53.0  ₹  97.7Cr  [reclaim_ma20]
+  ZENTEC       ₹ 1859.40 (+0.42%)  RSI 51.8  ₹  80.2Cr  [reclaim_ma20]
