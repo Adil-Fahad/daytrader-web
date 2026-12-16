@@ -1,45 +1,27 @@
-=== Action: daily (2026-12-16 05:52:13 IST) ===
-Scanning 496 NSE cash equities (2026-12-16 05:52 IST)...
-Daily scan complete (438 liquid stocks): 54 setups found:
-  AVANTIFEED   ₹  798.70 (+11.09%)  RSI 68.2  ₹2230.2Cr  [20d_breakout]
-  ANGELONE     ₹  406.00 (+4.72%)  RSI 74.4  ₹1135.6Cr  [20d_breakout]
-  PARADEEP     ₹  148.45 (+7.64%)  RSI 62.2  ₹1056.7Cr  [20d_breakout, reclaim_ma20]
-  SUNPHARMA    ₹ 1991.00 (+3.32%)  RSI 65.8  ₹1022.1Cr  [20d_breakout]
-  ENDURANCE    ₹ 2970.40 (+7.71%)  RSI 76.1  ₹ 953.9Cr  [20d_breakout, gap_up_hold]
-  PATANJALI    ₹  353.95 (+6.13%)  RSI 36.6  ₹ 836.5Cr  [gap_up_hold]
-  BAJAJ-AUTO   ₹10633.00 (+1.75%)  RSI 54.3  ₹ 620.4Cr  [reclaim_ma20]
-  HINDALCO     ₹  924.70 (+2.13%)  RSI 51.8  ₹ 552.7Cr  [reclaim_ma20]
-  MINDACORP    ₹  780.60 (+7.85%)  RSI 70.2  ₹ 528.7Cr  [20d_breakout]
-  TATACOMM     ₹ 1884.30 (+8.64%)  RSI 68.1  ₹ 528.6Cr  [20d_breakout, reclaim_ma20]
-  FORCEMOT     ₹25650.00 (+4.18%)  RSI 86.4  ₹ 489.1Cr  [20d_breakout]
-  CAMS         ₹  762.40 (+4.70%)  RSI 63.0  ₹ 415.3Cr  [reclaim_ma20]
-  COFORGE      ₹ 2286.50 (+0.77%)  RSI 68.5  ₹ 408.5Cr  [20d_breakout]
-  LODHA        ₹ 1259.20 (+4.44%)  RSI 60.9  ₹ 376.1Cr  [reclaim_ma20]
-  APOLLOHOSP   ₹ 9440.00 (+0.85%)  RSI 67.4  ₹ 306.1Cr  [20d_breakout]
-  NEULANDLAB   ₹23110.00 (+5.12%)  RSI 70.0  ₹ 260.8Cr  [20d_breakout]
-  KFINTECH     ₹ 1016.00 (+2.95%)  RSI 67.2  ₹ 248.5Cr  [20d_breakout]
-  CROMPTON     ₹  207.72 (+2.47%)  RSI 51.9  ₹ 241.6Cr  [reclaim_ma20]
-  MOTILALOFS   ₹ 1309.50 (+1.09%)  RSI 73.8  ₹ 226.8Cr  [20d_breakout]
-  CGCL         ₹  251.19 (+1.59%)  RSI 66.4  ₹ 225.3Cr  [20d_breakout]
-Scanning 496 NSE cash equities (2026-12-16 05:52 IST)...
-Daily scan complete (438 liquid stocks): 54 setups found:
-  AVANTIFEED   ₹  798.70 (+11.09%)  RSI 68.2  ₹2230.2Cr  [20d_breakout]
-  ANGELONE     ₹  406.00 (+4.72%)  RSI 74.4  ₹1135.6Cr  [20d_breakout]
-  PARADEEP     ₹  148.45 (+7.64%)  RSI 62.2  ₹1056.7Cr  [20d_breakout, reclaim_ma20]
-  SUNPHARMA    ₹ 1991.00 (+3.32%)  RSI 65.8  ₹1022.1Cr  [20d_breakout]
-  ENDURANCE    ₹ 2970.40 (+7.71%)  RSI 76.1  ₹ 953.9Cr  [20d_breakout, gap_up_hold]
-  PATANJALI    ₹  353.95 (+6.13%)  RSI 36.6  ₹ 836.5Cr  [gap_up_hold]
-  BAJAJ-AUTO   ₹10633.00 (+1.75%)  RSI 54.3  ₹ 620.4Cr  [reclaim_ma20]
-  HINDALCO     ₹  924.70 (+2.13%)  RSI 51.8  ₹ 552.7Cr  [reclaim_ma20]
-  MINDACORP    ₹  780.60 (+7.85%)  RSI 70.2  ₹ 528.7Cr  [20d_breakout]
-  TATACOMM     ₹ 1884.30 (+8.64%)  RSI 68.1  ₹ 528.6Cr  [20d_breakout, reclaim_ma20]
-  FORCEMOT     ₹25650.00 (+4.18%)  RSI 86.4  ₹ 489.1Cr  [20d_breakout]
-  CAMS         ₹  762.40 (+4.70%)  RSI 63.0  ₹ 415.3Cr  [reclaim_ma20]
-  COFORGE      ₹ 2286.50 (+0.77%)  RSI 68.5  ₹ 408.5Cr  [20d_breakout]
-  LODHA        ₹ 1259.20 (+4.44%)  RSI 60.9  ₹ 376.1Cr  [reclaim_ma20]
-  APOLLOHOSP   ₹ 9440.00 (+0.85%)  RSI 67.4  ₹ 306.1Cr  [20d_breakout]
-  NEULANDLAB   ₹23110.00 (+5.12%)  RSI 70.0  ₹ 260.8Cr  [20d_breakout]
-  KFINTECH     ₹ 1016.00 (+2.95%)  RSI 67.2  ₹ 248.5Cr  [20d_breakout]
-  CROMPTON     ₹  207.72 (+2.47%)  RSI 51.9  ₹ 241.6Cr  [reclaim_ma20]
-  MOTILALOFS   ₹ 1309.50 (+1.09%)  RSI 73.8  ₹ 226.8Cr  [20d_breakout]
-  CGCL         ₹  251.19 (+1.59%)  RSI 66.4  ₹ 225.3Cr  [20d_breakout]
+=== Action: orb (2026-12-16 10:16:37 IST) ===
+ORB scan (09:45 IST): 12 breakouts found.
+  09:45 IST  DATAPATTNS   ₹ 4960.00  OR 4627.00-4811.40  (+3.09%)
+  09:45 IST  CONCOR       ₹  404.85  OR 398.55-402.90  (+0.48%)
+  09:45 IST  ASTERDM      ₹  870.35  OR 853.60-866.40  (+0.46%)
+  09:45 IST  HBLENGINE    ₹  743.75  OR 733.00-740.85  (+0.39%)
+  09:45 IST  EIHOTEL      ₹  372.05  OR 366.70-371.30  (+0.20%)
+  09:45 IST  ICICILIFE    ₹  468.15  OR 462.55-467.70  (+0.10%)
+  09:45 IST  FIVESTAR     ₹  355.85  OR 351.50-355.55  (+0.08%)
+  09:45 IST  HINDCOPPER   ₹  384.60  OR 381.25-384.30  (+0.08%)
+  09:45 IST  GLENMARK     ₹ 3116.60  OR 3062.20-3114.40  (+0.07%)
+  09:45 IST  EXIDEIND     ₹  394.50  OR 390.30-394.25  (+0.06%)
+  09:45 IST  EMAMILTD     ₹  410.70  OR 408.00-410.55  (+0.04%)
+  09:45 IST  BIOCON       ₹  421.30  OR 418.50-421.20  (+0.02%)
+ORB scan (09:45 IST): 12 breakouts found.
+  09:45 IST  DATAPATTNS   ₹ 4960.00  OR 4627.00-4811.40  (+3.09%)
+  09:45 IST  CONCOR       ₹  404.85  OR 398.55-402.90  (+0.48%)
+  09:45 IST  ASTERDM      ₹  870.35  OR 853.60-866.40  (+0.46%)
+  09:45 IST  HBLENGINE    ₹  743.75  OR 733.00-740.85  (+0.39%)
+  09:45 IST  EIHOTEL      ₹  372.05  OR 366.70-371.30  (+0.20%)
+  09:45 IST  ICICILIFE    ₹  468.15  OR 462.55-467.70  (+0.10%)
+  09:45 IST  FIVESTAR     ₹  355.85  OR 351.50-355.55  (+0.08%)
+  09:45 IST  HINDCOPPER   ₹  384.60  OR 381.25-384.30  (+0.08%)
+  09:45 IST  GLENMARK     ₹ 3116.60  OR 3062.20-3114.40  (+0.07%)
+  09:45 IST  EXIDEIND     ₹  394.50  OR 390.30-394.25  (+0.06%)
+  09:45 IST  EMAMILTD     ₹  410.70  OR 408.00-410.55  (+0.04%)
+  09:45 IST  BIOCON       ₹  421.30  OR 418.50-421.20  (+0.02%)
