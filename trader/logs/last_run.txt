@@ -1,27 +1,45 @@
-=== Action: orb (2026-12-16 14:46:19 IST) ===
-ORB scan (09:45 IST): 12 breakouts found.
-  09:45 IST  DATAPATTNS   ₹ 4960.00  OR 4627.00-4811.40  (+3.09%)
-  09:45 IST  CONCOR       ₹  404.85  OR 398.55-402.90  (+0.48%)
-  09:45 IST  ASTERDM      ₹  870.35  OR 853.60-866.40  (+0.46%)
-  09:45 IST  HBLENGINE    ₹  743.75  OR 733.00-740.85  (+0.39%)
-  09:45 IST  EIHOTEL      ₹  372.05  OR 366.70-371.30  (+0.20%)
-  09:45 IST  ICICILIFE    ₹  468.15  OR 462.55-467.70  (+0.10%)
-  09:45 IST  FIVESTAR     ₹  355.85  OR 351.50-355.55  (+0.08%)
-  09:45 IST  HINDCOPPER   ₹  384.60  OR 381.25-384.30  (+0.08%)
-  09:45 IST  GLENMARK     ₹ 3116.60  OR 3062.20-3114.40  (+0.07%)
-  09:45 IST  EXIDEIND     ₹  394.50  OR 390.30-394.25  (+0.06%)
-  09:45 IST  EMAMILTD     ₹  410.70  OR 408.00-410.55  (+0.04%)
-  09:45 IST  BIOCON       ₹  421.30  OR 418.50-421.20  (+0.02%)
-ORB scan (09:45 IST): 12 breakouts found.
-  09:45 IST  DATAPATTNS   ₹ 4960.00  OR 4627.00-4811.40  (+3.09%)
-  09:45 IST  CONCOR       ₹  404.85  OR 398.55-402.90  (+0.48%)
-  09:45 IST  ASTERDM      ₹  870.35  OR 853.60-866.40  (+0.46%)
-  09:45 IST  HBLENGINE    ₹  743.75  OR 733.00-740.85  (+0.39%)
-  09:45 IST  EIHOTEL      ₹  372.05  OR 366.70-371.30  (+0.20%)
-  09:45 IST  ICICILIFE    ₹  468.15  OR 462.55-467.70  (+0.10%)
-  09:45 IST  FIVESTAR     ₹  355.85  OR 351.50-355.55  (+0.08%)
-  09:45 IST  HINDCOPPER   ₹  384.60  OR 381.25-384.30  (+0.08%)
-  09:45 IST  GLENMARK     ₹ 3116.60  OR 3062.20-3114.40  (+0.07%)
-  09:45 IST  EXIDEIND     ₹  394.50  OR 390.30-394.25  (+0.06%)
-  09:45 IST  EMAMILTD     ₹  410.70  OR 408.00-410.55  (+0.04%)
-  09:45 IST  BIOCON       ₹  421.30  OR 418.50-421.20  (+0.02%)
+=== Action: daily (2026-12-16 14:47:26 IST) ===
+Scanning 496 NSE cash equities (2026-12-16 14:47 IST)...
+Daily scan complete (421 liquid stocks): 21 setups found:
+  SWIGGY       ₹  221.30 (+2.44%)  RSI 63.9  ₹1672.3Cr  [20d_breakout]
+  LT           ₹ 4292.00 (+0.73%)  RSI 67.6  ₹1496.8Cr  [20d_breakout]
+  BLS          ₹  249.75 (+5.79%)  RSI 69.5  ₹ 830.9Cr  [20d_breakout]
+  SUNPHARMA    ₹ 2074.00 (+1.54%)  RSI 73.1  ₹ 800.8Cr  [20d_breakout]
+  GLENMARK     ₹ 3120.70 (+1.22%)  RSI 71.7  ₹ 471.9Cr  [20d_breakout]
+  TORNTPHARM   ₹ 5187.00 (+1.58%)  RSI 66.8  ₹ 249.8Cr  [20d_breakout]
+  CRISIL       ₹ 3885.60 (+0.12%)  RSI 28.0  ₹ 232.6Cr  [oversold_bounce]
+  NESTLEIND    ₹ 1316.30 (+2.13%)  RSI 55.9  ₹ 192.8Cr  [reclaim_ma20]
+  ASTERDM      ₹  875.05 (+2.21%)  RSI 74.6  ₹ 160.8Cr  [20d_breakout]
+  RUBICON      ₹ 2119.90 (+3.35%)  RSI 76.3  ₹ 158.7Cr  [20d_breakout]
+  PVRINOX      ₹ 1713.40 (+2.43%)  RSI 60.6  ₹ 154.6Cr  [reclaim_ma20]
+  CHOICEIN     ₹  793.80 (+2.02%)  RSI 71.7  ₹ 149.9Cr  [20d_breakout]
+  PFOCUS       ₹  248.06 (+2.90%)  RSI 48.5  ₹ 132.8Cr  [reclaim_ma20]
+  CARTRADE     ₹ 2620.60 (+2.66%)  RSI 52.0  ₹ 131.9Cr  [reclaim_ma20]
+  RRKABEL      ₹ 1616.10 (+1.01%)  RSI 31.4  ₹  94.6Cr  [oversold_bounce]
+  ZENTEC       ₹ 1858.20 (+0.36%)  RSI 51.7  ₹  69.8Cr  [reclaim_ma20]
+  SWANCORP     ₹  278.00 (+1.49%)  RSI 71.7  ₹  35.5Cr  [20d_breakout]
+  FIVESTAR     ₹  362.30 (+2.63%)  RSI 30.1  ₹  33.1Cr  [oversold_bounce]
+  IEX          ₹  111.64 (+2.01%)  RSI 53.0  ₹  21.2Cr  [reclaim_ma20]
+  SUMICHEM     ₹  344.45 (+0.97%)  RSI 46.0  ₹   5.4Cr  [reclaim_ma20]
+Scanning 496 NSE cash equities (2026-12-16 14:48 IST)...
+Daily scan complete (421 liquid stocks): 20 setups found:
+  SWIGGY       ₹  221.32 (+2.45%)  RSI 63.9  ₹1677.4Cr  [20d_breakout]
+  LT           ₹ 4290.30 (+0.69%)  RSI 67.5  ₹1497.8Cr  [20d_breakout]
+  BLS          ₹  250.30 (+6.03%)  RSI 69.8  ₹ 833.4Cr  [20d_breakout]
+  SUNPHARMA    ₹ 2074.80 (+1.58%)  RSI 73.1  ₹ 803.5Cr  [20d_breakout]
+  GLENMARK     ₹ 3122.00 (+1.26%)  RSI 71.7  ₹ 474.1Cr  [20d_breakout]
+  TORNTPHARM   ₹ 5182.50 (+1.49%)  RSI 66.7  ₹ 250.3Cr  [20d_breakout]
+  CRISIL       ₹ 3885.70 (+0.12%)  RSI 28.0  ₹ 232.6Cr  [oversold_bounce]
+  NESTLEIND    ₹ 1316.20 (+2.13%)  RSI 55.8  ₹ 193.0Cr  [reclaim_ma20]
+  ASTERDM      ₹  875.05 (+2.21%)  RSI 74.6  ₹ 160.9Cr  [20d_breakout]
+  RUBICON      ₹ 2120.10 (+3.36%)  RSI 76.3  ₹ 158.8Cr  [20d_breakout]
+  PVRINOX      ₹ 1713.00 (+2.40%)  RSI 60.6  ₹ 154.8Cr  [reclaim_ma20]
+  CHOICEIN     ₹  793.95 (+2.04%)  RSI 71.8  ₹ 149.9Cr  [20d_breakout]
+  PFOCUS       ₹  248.27 (+2.99%)  RSI 48.6  ₹ 133.1Cr  [reclaim_ma20]
+  CARTRADE     ₹ 2621.00 (+2.68%)  RSI 52.0  ₹ 132.1Cr  [reclaim_ma20]
+  RRKABEL      ₹ 1615.90 (+0.99%)  RSI 31.4  ₹  94.7Cr  [oversold_bounce]
+  SWANCORP     ₹  277.88 (+1.45%)  RSI 71.6  ₹  35.6Cr  [20d_breakout]
+  FIVESTAR     ₹  362.75 (+2.76%)  RSI 30.4  ₹  33.1Cr  [oversold_bounce]
+  IEX          ₹  111.64 (+2.01%)  RSI 53.0  ₹  21.3Cr  [reclaim_ma20]
+  SUMICHEM     ₹  344.20 (+0.89%)  RSI 45.8  ₹   5.4Cr  [reclaim_ma20]
+  RITES        ₹  177.30 (+0.17%)  RSI 29.5  ₹   3.2Cr  [oversold_bounce]
