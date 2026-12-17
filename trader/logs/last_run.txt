@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-17 16:27:49 IST) ===
-Scanning 496 NSE cash equities (2026-12-17 16:27 IST)...
+=== Action: daily (2026-12-17 22:09:32 IST) ===
+Scanning 496 NSE cash equities (2026-12-17 22:09 IST)...
 Daily scan complete (441 liquid stocks): 58 setups found:
   APLAPOLLO    ₹ 1670.00 (+5.05%)  RSI 42.7  ₹2432.5Cr  [reclaim_ma20]
   ICICIBANK    ₹ 1659.50 (+1.60%)  RSI 59.0  ₹2222.7Cr  [reclaim_ma20]
@@ -21,7 +21,7 @@ Daily scan complete (441 liquid stocks): 58 setups found:
   GVT&D        ₹ 4267.00 (+2.25%)  RSI 51.9  ₹ 298.4Cr  [reclaim_ma20]
   IRCON        ₹  108.64 (+4.04%)  RSI 53.5  ₹ 250.6Cr  [reclaim_ma20]
   BIOCON       ₹  430.00 (+1.84%)  RSI 81.2  ₹ 222.4Cr  [20d_breakout]
-Scanning 496 NSE cash equities (2026-12-17 16:28 IST)...
+Scanning 496 NSE cash equities (2026-12-17 22:10 IST)...
 Daily scan complete (441 liquid stocks): 58 setups found:
   APLAPOLLO    ₹ 1670.00 (+5.05%)  RSI 42.7  ₹2432.5Cr  [reclaim_ma20]
   ICICIBANK    ₹ 1659.50 (+1.60%)  RSI 59.0  ₹2222.7Cr  [reclaim_ma20]
