@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-18 16:03:24 IST) ===
-Scanning 496 NSE cash equities (2026-12-18 16:03 IST)...
+=== Action: daily (2026-12-18 21:47:36 IST) ===
+Scanning 496 NSE cash equities (2026-12-18 21:47 IST)...
 Daily scan complete (459 liquid stocks): 74 setups found:
   BSE          ₹ 4317.10 (+9.21%)  RSI 67.1  ₹6668.0Cr  [20d_breakout, gap_up_hold, reclaim_ma20]
   SUNPHARMA    ₹ 2170.80 (+4.62%)  RSI 78.2  ₹2066.1Cr  [20d_breakout]
@@ -21,7 +21,7 @@ Daily scan complete (459 liquid stocks): 74 setups found:
   GRANULES     ₹  872.05 (+2.62%)  RSI 61.5  ₹ 366.4Cr  [20d_breakout]
   NATIONALUM   ₹  304.05 (+3.05%)  RSI 48.4  ₹ 350.3Cr  [reclaim_ma20]
   BANKINDIA    ₹  171.99 (+4.35%)  RSI 58.2  ₹ 345.2Cr  [reclaim_ma20]
-Scanning 496 NSE cash equities (2026-12-18 16:04 IST)...
+Scanning 496 NSE cash equities (2026-12-18 21:48 IST)...
 Daily scan complete (459 liquid stocks): 74 setups found:
   BSE          ₹ 4317.10 (+9.21%)  RSI 67.1  ₹6668.0Cr  [20d_breakout, gap_up_hold, reclaim_ma20]
   SUNPHARMA    ₹ 2170.80 (+4.62%)  RSI 78.2  ₹2066.1Cr  [20d_breakout]
