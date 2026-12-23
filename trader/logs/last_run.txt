@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-23 16:58:31 IST) ===
-Scanning 496 NSE cash equities (2026-12-23 16:58 IST)...
+=== Action: daily (2026-12-23 22:54:11 IST) ===
+Scanning 496 NSE cash equities (2026-12-23 22:54 IST)...
 Daily scan complete (431 liquid stocks): 61 setups found:
   CGCL         ₹  225.76 (+13.42%)  RSI 46.0  ₹2237.2Cr  [gap_up_hold]
   BOSCHLTD     ₹ 3270.00 (+19.48%)  RSI 75.8  ₹2070.0Cr  [20d_breakout, reclaim_ma20]
@@ -21,7 +21,7 @@ Daily scan complete (431 liquid stocks): 61 setups found:
   SUZLON       ₹   31.30 (+0.90%)  RSI 23.1  ₹ 190.5Cr  [oversold_bounce]
   PREMIERENE   ₹  701.00 (+0.54%)  RSI 25.7  ₹ 189.7Cr  [oversold_bounce]
   ADANIGREEN   ₹ 1054.50 (+0.06%)  RSI 21.2  ₹ 176.4Cr  [oversold_bounce]
-Scanning 496 NSE cash equities (2026-12-23 17:00 IST)...
+Scanning 496 NSE cash equities (2026-12-23 22:54 IST)...
 Daily scan complete (431 liquid stocks): 61 setups found:
   CGCL         ₹  225.76 (+13.42%)  RSI 46.0  ₹2237.2Cr  [gap_up_hold]
   BOSCHLTD     ₹ 3270.00 (+19.48%)  RSI 75.8  ₹2070.0Cr  [20d_breakout, reclaim_ma20]
