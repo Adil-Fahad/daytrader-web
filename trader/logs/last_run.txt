@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-24 16:58:36 IST) ===
-Scanning 496 NSE cash equities (2026-12-24 16:58 IST)...
+=== Action: daily (2026-12-24 22:48:24 IST) ===
+Scanning 496 NSE cash equities (2026-12-24 22:48 IST)...
 Daily scan complete (419 liquid stocks): 23 setups found:
   JUBLINGREA   ₹  662.40 (+14.89%)  RSI 69.8  ₹2212.9Cr  [20d_breakout, gap_up_hold, reclaim_ma20]
   GMDCLTD      ₹  461.85 (+7.46%)  RSI 57.2  ₹1995.3Cr  [reclaim_ma20]
@@ -21,7 +21,7 @@ Daily scan complete (419 liquid stocks): 23 setups found:
   EXIDEIND     ₹  409.75 (+1.39%)  RSI 61.8  ₹  64.5Cr  [20d_breakout]
   SYNGENE      ₹  447.60 (+1.52%)  RSI 53.3  ₹  34.1Cr  [reclaim_ma20]
   VIJAYA       ₹ 1608.10 (+2.81%)  RSI 56.8  ₹  22.1Cr  [reclaim_ma20]
-Scanning 496 NSE cash equities (2026-12-24 16:59 IST)...
+Scanning 496 NSE cash equities (2026-12-24 22:49 IST)...
 Daily scan complete (419 liquid stocks): 23 setups found:
   JUBLINGREA   ₹  662.40 (+14.89%)  RSI 69.8  ₹2212.9Cr  [20d_breakout, gap_up_hold, reclaim_ma20]
   GMDCLTD      ₹  461.85 (+7.46%)  RSI 57.2  ₹1995.3Cr  [reclaim_ma20]
