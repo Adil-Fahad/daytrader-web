@@ -1,6 +1,6 @@
 {
   "mode": "daily",
-  "updated_ist": "2026-12-24 22:49 IST",
+  "updated_ist": "2026-12-25 17:02 IST",
   "scanned": 419,
   "hits": [
     {
@@ -9,7 +9,7 @@
       "price": 662.4,
       "chg_pct": 14.89,
       "rsi": 69.8,
-      "turnover_cr": 2212.95,
+      "turnover_cr": 2213.09,
       "setups": [
         "20d_breakout",
         "gap_up_hold",
@@ -23,7 +23,7 @@
       "price": 461.85,
       "chg_pct": 7.46,
       "rsi": 57.2,
-      "turnover_cr": 1995.27,
+      "turnover_cr": 1995.3,
       "setups": [
         "reclaim_ma20"
       ],
@@ -35,7 +35,7 @@
       "price": 2286.8,
       "chg_pct": 1.19,
       "rsi": 22.5,
-      "turnover_cr": 642.15,
+      "turnover_cr": 641.6,
       "setups": [
         "oversold_bounce"
       ],
@@ -47,7 +47,7 @@
       "price": 51.33,
       "chg_pct": 6.25,
       "rsi": 50.8,
-      "turnover_cr": 629.07,
+      "turnover_cr": 629.08,
       "setups": [
         "reclaim_ma20"
       ],
@@ -59,7 +59,7 @@
       "price": 294.64,
       "chg_pct": 3.47,
       "rsi": 82.9,
-      "turnover_cr": 628.82,
+      "turnover_cr": 628.86,
       "setups": [
         "20d_breakout"
       ],
@@ -71,7 +71,7 @@
       "price": 2916.0,
       "chg_pct": 1.2,
       "rsi": 68.6,
-      "turnover_cr": 586.59,
+      "turnover_cr": 583.12,
       "setups": [
         "20d_breakout"
       ],
@@ -83,7 +83,7 @@
       "price": 1072.2,
       "chg_pct": 1.68,
       "rsi": 26.5,
-      "turnover_cr": 520.51,
+      "turnover_cr": 518.14,
       "setups": [
         "oversold_bounce"
       ],
@@ -95,7 +95,7 @@
       "price": 919.55,
       "chg_pct": 0.2,
       "rsi": 49.3,
-      "turnover_cr": 292.94,
+      "turnover_cr": 285.16,
       "setups": [
         "reclaim_ma20"
       ],
@@ -107,7 +107,7 @@
       "price": 2709.0,
       "chg_pct": 0.56,
       "rsi": 44.8,
-      "turnover_cr": 273.35,
+      "turnover_cr": 272.6,
       "setups": [
         "reclaim_ma20"
       ],
@@ -119,7 +119,7 @@
       "price": 52.83,
       "chg_pct": 3.87,
       "rsi": 49.3,
-      "turnover_cr": 264.24,
+      "turnover_cr": 264.08,
       "setups": [
         "reclaim_ma20"
       ],
@@ -131,7 +131,7 @@
       "price": 10385.0,
       "chg_pct": 0.34,
       "rsi": 47.4,
-      "turnover_cr": 248.02,
+      "turnover_cr": 248.08,
       "setups": [
         "reclaim_ma20"
       ],
@@ -143,7 +143,7 @@
       "price": 1226.6,
       "chg_pct": 1.62,
       "rsi": 58.2,
-      "turnover_cr": 240.79,
+      "turnover_cr": 240.01,
       "setups": [
         "reclaim_ma20"
       ],
@@ -155,7 +155,7 @@
       "price": 3123.4,
       "chg_pct": 0.66,
       "rsi": 51.2,
-      "turnover_cr": 239.91,
+      "turnover_cr": 234.94,
       "setups": [
         "reclaim_ma20"
       ],
@@ -167,7 +167,7 @@
       "price": 703.35,
       "chg_pct": 0.34,
       "rsi": 26.7,
-      "turnover_cr": 219.35,
+      "turnover_cr": 218.98,
       "setups": [
         "oversold_bounce"
       ],
@@ -179,7 +179,7 @@
       "price": 963.0,
       "chg_pct": 6.36,
       "rsi": 50.8,
-      "turnover_cr": 199.4,
+      "turnover_cr": 199.59,
       "setups": [
         "reclaim_ma20"
       ],
@@ -191,7 +191,7 @@
       "price": 2250.6,
       "chg_pct": 1.47,
       "rsi": 76.7,
-      "turnover_cr": 177.67,
+      "turnover_cr": 177.69,
       "setups": [
         "20d_breakout"
       ],
@@ -203,7 +203,7 @@
       "price": 297.35,
       "chg_pct": 0.25,
       "rsi": 23.6,
-      "turnover_cr": 154.6,
+      "turnover_cr": 163.58,
       "setups": [
         "oversold_bounce"
       ],
@@ -263,7 +263,7 @@
       "price": 72.58,
       "chg_pct": 0.23,
       "rsi": 30.8,
-      "turnover_cr": 11.77,
+      "turnover_cr": 11.81,
       "setups": [
         "oversold_bounce"
       ],
@@ -275,7 +275,7 @@
       "price": 335.35,
       "chg_pct": 0.43,
       "rsi": 31.6,
-      "turnover_cr": 10.66,
+      "turnover_cr": 10.74,
       "setups": [
         "oversold_bounce"
       ],
