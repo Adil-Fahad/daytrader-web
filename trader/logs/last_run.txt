@@ -1,5 +1,5 @@
-=== Action: daily (2026-12-31 17:49:28 IST) ===
-Scanning 496 NSE cash equities (2026-12-31 17:49 IST)...
+=== Action: daily (2026-12-31 23:26:33 IST) ===
+Scanning 496 NSE cash equities (2026-12-31 23:26 IST)...
 Daily scan complete (438 liquid stocks): 69 setups found:
   POLYCAB      ₹ 7300.00 (+8.16%)  RSI 48.4  ₹2338.7Cr  [gap_up_hold]
   BSE          ₹ 4149.90 (+4.64%)  RSI 54.1  ₹1228.6Cr  [reclaim_ma20]
@@ -21,7 +21,7 @@ Daily scan complete (438 liquid stocks): 69 setups found:
   SUZLON       ₹   30.80 (+1.05%)  RSI 30.9  ₹ 141.8Cr  [oversold_bounce]
   AEGISLOG     ₹ 1660.60 (+2.59%)  RSI 76.4  ₹ 136.5Cr  [20d_breakout]
   MAXHEALTH    ₹ 1115.80 (+1.24%)  RSI 58.9  ₹ 133.7Cr  [reclaim_ma20]
-Scanning 496 NSE cash equities (2026-12-31 17:50 IST)...
+Scanning 496 NSE cash equities (2026-12-31 23:27 IST)...
 Daily scan complete (438 liquid stocks): 69 setups found:
   POLYCAB      ₹ 7300.00 (+8.16%)  RSI 48.4  ₹2338.7Cr  [gap_up_hold]
   BSE          ₹ 4149.90 (+4.64%)  RSI 54.1  ₹1228.6Cr  [reclaim_ma20]
